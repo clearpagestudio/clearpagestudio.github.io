@@ -6,6 +6,7 @@
 <meta name="robots" content="noindex">
 <meta name="description" content="Clearpage Studio builds simple, fast, interactive websites for small businesses on Oahu. Free concept preview, $150 founding price for the first 5 clients (normally $250), up to 5 pages, hosting included.">
 <title>Clearpage Studio | Simple websites for small businesses — Oahu</title>
+<script>document.documentElement.classList.add('js');</script>
 <style>
 :root{
   --bg:#eef4f2; --bg2:#e2edea; --surface:#ffffff; --ink:#0b1c22; --muted:#3d5560;
@@ -136,14 +137,33 @@ input,select{width:100%;padding:12px;border-radius:12px;border:1.5px solid #cbd8
 .chat-bubble{max-width:85%;padding:10px 14px;border-radius:14px;margin:8px 0;font-size:14px}
 .chat-me{margin-left:auto;background:var(--teal);color:#fff}
 .chat-them{background:#f2f7f5;color:var(--ink)}
+/* pleasure: motion, hover, rhythm */
+html.js .reveal{opacity:0;transform:translateY(16px);transition:opacity .6s ease,transform .6s ease}
+html.js .reveal.in{opacity:1;transform:none}
+section[id]{scroll-margin-top:76px}
+#book{scroll-margin-top:76px}
+section .wrap>p{max-width:64ch}
+.btn{transition:transform .12s ease,box-shadow .18s ease,background-color .18s ease}
+.btn:hover{transform:translateY(-1px)}
+.btn-teal:hover,.btn-coral:hover,.btn-accent:hover,.btn-dark:hover{box-shadow:0 10px 24px rgba(8,47,44,.22)}
+.btn-ghost:hover{border-color:rgba(255,255,255,.8)}
+.card{transition:transform .18s ease,box-shadow .18s ease}
+.card:hover{transform:translateY(-2px);box-shadow:0 16px 40px rgba(8,47,44,.12)}
+.pill{min-height:44px;padding:11px 18px;transition:border-color .15s ease,color .15s ease,background-color .15s ease}
+.pill:hover{border-color:var(--teal);color:var(--ink)}
+.pill[aria-pressed="true"]:hover{color:#fff}
+.swatch{width:44px;height:44px;transition:transform .15s ease}
+.swatch:hover{transform:scale(1.08)}
+.nav-links a:hover{text-decoration:underline;text-underline-offset:4px}
+.cmp-list{columns:2;column-gap:32px}
 @media (max-width:900px){
   .hero-grid{grid-template-columns:1fr}
   .grid3,.grid2{grid-template-columns:1fr}
   .grid4{grid-template-columns:repeat(2,1fr)}
   section{padding:56px 0}
 }
-@media (max-width:480px){.grid4{grid-template-columns:1fr}}
-@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto}}
+@media (max-width:480px){.grid4{grid-template-columns:1fr}.cmp-list{columns:1}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto}.reveal{opacity:1!important;transform:none!important}}
 </style>
 </head>
 <body>
@@ -162,15 +182,16 @@ input,select{width:100%;padding:12px;border-radius:12px;border:1.5px solid #cbd8
   <div>
     <span class="badge"><span class="dot"></span>Founding clients · Ewa Beach, Oahu</span>
     <h1>Your next customer is on their phone. <em>Meet them there.</em></h1>
-    <p class="lede">We build simple, fast, interactive websites for small businesses on Oahu — with booking, tap-to-call, and instant quotes built in, so a visit turns into a call.</p>
+    <p class="lede">We build them with you — simple, fast, interactive websites for small businesses on Oahu, with booking, tap-to-call, and instant quotes built in, so a visit turns into a call.</p>
     <div class="hero-cta">
-      <a class="btn btn-teal" href="#concepts">See a live concept ↓</a>
-      <a class="btn btn-ghost" href="#math">Run the revenue math</a>
+      <a class="btn btn-teal" href="mailto:clearpageoahu@gmail.com?subject=Free%20preview%20for%20my%20business">Get a free preview →</a>
+      <a class="btn btn-ghost" href="#concepts">See a live concept ↓</a>
     </div>
+    <p style="color:rgba(255,255,255,.78);font-size:14px;margin:0 0 14px">Free preview first — you approve everything before it goes live. No pressure.</p>
     <div class="hero-facts">
-      <div><b><s>$250</s> $150</b>founding price</div>
+      <div><b>Free preview</b>first, always</div>
       <div><b>~1 week</b>to launch</div>
-      <div><b>100%</b>phone-first</div>
+      <div><b><s>$250</s> $150</b>founding price</div>
     </div>
   </div>
   <div>
@@ -206,13 +227,14 @@ input,select{width:100%;padding:12px;border-radius:12px;border:1.5px solid #cbd8
     <button class="pill" type="button" aria-pressed="false" onclick="setTrade(2,this)">Barber Shop</button>
     <button class="pill" type="button" aria-pressed="false" onclick="setTrade(3,this)">Landscaping</button>
   </div>
-  <div class="pill-row" aria-label="Accent colour">
+  <div class="pill-row" role="group" aria-label="Accent colour">
     <button class="swatch" type="button" aria-pressed="true" style="background:#0ba888" onclick="setAccent('#0ba888',this)" aria-label="Teal"></button>
     <button class="swatch" type="button" aria-pressed="false" style="background:#c74416" onclick="setAccent('#c74416',this)" aria-label="Sunset orange"></button>
     <button class="swatch" type="button" aria-pressed="false" style="background:#7c3aed" onclick="setAccent('#7c3aed',this)" aria-label="Violet"></button>
     <button class="swatch" type="button" aria-pressed="false" style="background:#b97d0a" onclick="setAccent('#b97d0a',this)" aria-label="Gold"></button>
   </div>
   <div class="card" id="conceptNote"><b>Auto Detailing — sample concept.</b> <span style="color:var(--muted)">A phone-first site with services and prices up front, a real review, and booking in two taps. No menus, no DMs buried, no “call for price.”</span></div>
+  <p style="margin-top:20px"><a href="mailto:clearpageoahu@gmail.com?subject=Free%20preview%20for%20my%20business" style="font-weight:700">Like what you see? Get a free preview of your business →</a></p>
 </div></section>
 
 <!-- FEATURE LAB -->
@@ -228,15 +250,15 @@ input,select{width:100%;padding:12px;border-radius:12px;border:1.5px solid #cbd8
       <select id="qSize" onchange="quote()"><option value="1">Sedan ×1</option><option value="1.25">SUV ×1.25</option><option value="1.5">Truck / large ×1.5</option></select>
       <label for="qPkg">Package</label>
       <select id="qPkg" onchange="quote()"><option value="89">Wash &amp; Wax — $89</option><option value="189">Full Detail — $189</option><option value="599">Ceramic Coating — $599</option></select>
-      <p class="mono" id="qOut" style="font-size:22px;color:var(--ink)">$89 – $107</p>
-      <p class="fine">Sample prices for the demo. Your real prices go on your real site.</p>
+      <p class="mono" id="qOut" aria-live="polite" style="font-size:22px;color:var(--ink)">$89 – $107</p>
+      <p class="fine">Sample prices for the demo. On your real site, your customer sees their price instantly — no “call for price.”</p>
     </div>
     <div class="card">
       <p class="tag">Widget 02 · One-tap calling</p>
       <h3>One tap. No menus.</h3>
       <p>Tap the button — that's the whole experience for your customer. No phone tree, no “press 1 for…”</p>
       <button class="btn btn-teal" type="button" id="callBtn" onclick="demoCall()">☎ Call the business</button>
-      <p class="fine" id="callStatus" style="margin-top:12px">Demo only — this button doesn't place a real call.</p>
+      <p class="fine" id="callStatus" style="margin-top:12px" aria-live="polite">Demo only — this button doesn't place a real call.</p>
     </div>
     <div class="card" id="book">
       <p class="tag">Widget 03 · Answers while you work</p>
@@ -258,7 +280,7 @@ input,select{width:100%;padding:12px;border-radius:12px;border:1.5px solid #cbd8
         <button class="pill" type="button" aria-pressed="false" onclick="pick(this,'bookTime')">1:00 PM</button>
       </div>
       <button class="btn btn-teal" type="button" onclick="confirmBooking()" style="width:100%">Confirm booking →</button>
-      <p class="fine" id="bookOut" style="margin-top:12px">Demo only — no booking is sent.</p>
+      <p class="fine" id="bookOut" style="margin-top:12px" aria-live="polite">Demo only — no booking is sent.</p>
     </div>
   </div>
 </div></section>
@@ -279,9 +301,10 @@ input,select{width:100%;padding:12px;border-radius:12px;border:1.5px solid #cbd8
     </div>
     <div class="calc">
       <p class="tag" style="color:var(--highlight)">Bookings walking away</p>
-      <p class="big" id="calcOut">$2,165 / month</p>
+      <p class="big" id="calcOut" aria-live="polite">$2,165 / month</p>
       <p><span class="mono" id="calcYear">$25,980</span> per year</p>
       <p>Founding site price: <b>$150 one-time</b><br>Jobs to pay the site off: <b id="calcPay">Less than 1</b></p>
+      <p class="fine" id="calcNote" style="margin-top:10px">That is $2,165 a month. A free preview costs nothing — and you approve everything before it goes live.</p>
       <p class="fine">Estimate from the sliders above, not a promise. Your results depend on your trade, prices, and follow-up.</p>
     </div>
   </div>
@@ -295,7 +318,7 @@ input,select{width:100%;padding:12px;border-radius:12px;border:1.5px solid #cbd8
     <button class="pill" type="button" aria-pressed="true" id="cmpA" onclick="compare(false)">Social page only</button>
     <button class="pill" type="button" aria-pressed="false" id="cmpB" onclick="compare(true)">With a Clearpage site</button>
   </div>
-  <div class="card"><ul class="check" id="cmpList" style="columns:2;column-gap:32px">
+  <div class="card"><ul class="check cmp-list" id="cmpList">
     <li>DMs buried, no prices</li><li>Invisible on Google</li><li>Zero proof up front</li><li>Closed after hours</li><li>The algorithm decides who sees you</li><li>No booking, no quote form</li>
   </ul></div>
 </div></section>
@@ -326,7 +349,7 @@ input,select{width:100%;padding:12px;border-radius:12px;border:1.5px solid #cbd8
 <!-- PRICING -->
 <section id="pricing" class="alt"><div class="wrap">
   <p class="eyebrow">Pricing</p>
-  <h2>One price. No monthly fees on the base site.</h2>
+  <h2>One honest price. No monthly fees on the base site.</h2>
   <div class="grid3" style="margin-top:32px;align-items:stretch">
     <div class="card price-card featured">
       <span class="flag">FOUNDING CLIENTS · FIRST 5 ONLY</span>
@@ -375,8 +398,8 @@ input,select{width:100%;padding:12px;border-radius:12px;border:1.5px solid #cbd8
 
 <!-- FINAL CTA -->
 <section class="final"><div class="wrap">
-  <h2>Your competitors' customers are searching tonight.</h2>
-  <p>Claim a founding spot, or just ask for a free preview of your business — no pressure.</p>
+  <h2>Want to see what yours could look like?</h2>
+  <p>We build a free concept preview first — you only pay if you like it and want it as yours. No pressure, no hard sell.</p>
   <div class="hero-cta" style="justify-content:center">
     <a class="btn btn-teal" href="mailto:clearpageoahu@gmail.com?subject=Claim%20a%20founding%20spot">Claim a founding spot →</a>
     <a class="btn btn-ghost" href="mailto:clearpageoahu@gmail.com?subject=Free%20preview%20for%20my%20business">Get a free preview</a>
@@ -389,6 +412,7 @@ input,select{width:100%;padding:12px;border-radius:12px;border:1.5px solid #cbd8
 <footer><div class="wrap">
   <nav aria-label="Legal"><a href="/privacy/">Privacy policy</a><a href="/terms/">Terms of service</a><a href="/cookies/">Cookie policy</a></nav>
   <p style="margin-top:14px">Clearpage Studio · 91-2286 Kanela Street, Ewa Beach, HI 96706 · <a href="mailto:clearpageoahu@gmail.com">clearpageoahu@gmail.com</a> · <a href="tel:+18082090779">(808) 209-0779</a> · <a href="https://clearpagesites.com">clearpagesites.com</a></p>
+  <p style="margin-top:10px">Questions? Email or call — you'll reach Xavier, not a bot.</p>
 </div></footer>
 
 <script>
@@ -439,7 +463,7 @@ function pick(btn,group){
 }
 function chosen(group){const el=document.querySelector('#'+group+' .pill[aria-pressed="true"]');return el?el.textContent:'—';}
 function confirmBooking(){
-  document.getElementById('bookOut').innerHTML='✓ <b>Demo booking confirmed:</b> '+chosen('bookSvc')+' · '+chosen('bookDay')+' · '+chosen('bookTime')+'. No booking was sent — this is a demo.';
+  document.getElementById('bookOut').innerHTML='✓ <b>Demo booking confirmed:</b> '+chosen('bookSvc')+' · '+chosen('bookDay')+' · '+chosen('bookTime')+'. That is the same warm confirmation your customer would get — no booking was sent, this is a demo.';
 }
 function calc(){
   const leads=parseInt(document.getElementById('leads').value,10);
@@ -453,6 +477,7 @@ function calc(){
   document.getElementById('calcYear').textContent='$'+(monthly*12).toLocaleString();
   const pay=150/job;
   document.getElementById('calcPay').textContent=pay<=1?'Less than 1':pay.toFixed(1)+' jobs';
+  document.getElementById('calcNote').textContent=monthly>0?'That is $'+monthly.toLocaleString()+' a month. A free preview costs nothing — and you approve everything before it goes live.':'Even one missed call a week adds up. A free preview shows what yours could look like — no pressure.';
 }
 function compare(withSite){
   document.getElementById('cmpA').setAttribute('aria-pressed',String(!withSite));
@@ -465,6 +490,10 @@ function copyEmail(btn){
   const e='clearpageoahu@gmail.com';
   if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(e).then(()=>{btn.textContent='Copied ✓';setTimeout(()=>btn.textContent='Copy clearpageoahu@gmail.com',2000);});}
   else{btn.textContent=e;}
+}
+const io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}});},{threshold:.12});
+if('IntersectionObserver' in window){
+  document.querySelectorAll('main section, .card, .step').forEach(function(el){el.classList.add('reveal');io.observe(el);});
 }
 calc();
 </script>
