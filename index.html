@@ -4,42 +4,468 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex">
-<title>Clearpage Studio | Simple websites for small businesses</title>
+<meta name="description" content="Clearpage Studio builds simple, fast, interactive websites for small businesses on Oahu. Free concept preview, $150 founding price for the first 5 clients (normally $250), up to 5 pages, hosting included.">
+<title>Clearpage Studio | Simple websites for small businesses — Oahu</title>
 <style>
+:root{
+  --bg:#eef4f2; --bg2:#e2edea; --surface:#ffffff; --ink:#0b1c22; --muted:#3d5560;
+  --teal:#0a7d6c; --teal-bright:#0ba888; --highlight:#2dd4bf; --cyan:#0891b2;
+  --coral:var(--accent); --amber:#b97d0a; --gold:#f5a623;
+  --accent:#c74416; --accent-hover:#a8370f;
+  --hero1:#0b2b33; --hero2:#07332c;
+  --radius:22px; --shadow:0 24px 60px rgba(8,47,44,.16);
+  --wrap:1140px;
+}
 *{box-sizing:border-box}
-body{font-family:system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;max-width:760px;margin:0 auto;padding:32px 20px 64px;color:#1b1f24;line-height:1.65;font-size:16px}
-a{color:#0b4fd6}
-:focus-visible{outline:3px solid #0b4fd6;outline-offset:2px}
-.skip{position:absolute;left:12px;top:-60px;background:#fff;padding:10px 14px;border-radius:8px;font-weight:700}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;background:var(--bg);color:var(--ink);line-height:1.65;font-size:16px}
+h1,h2,h3{font-family:system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;letter-spacing:-.02em;line-height:1.12;margin:0 0 12px}
+h1{font-size:clamp(34px,5vw,56px);font-weight:800}
+h2{font-size:clamp(26px,3.4vw,36px);font-weight:800}
+h3{font-size:20px;font-weight:700}
+p{margin:0 0 14px;color:var(--muted)}
+a{color:var(--teal)}
+:focus-visible{outline:3px solid var(--teal-bright);outline-offset:2px}
+.wrap{max-width:var(--wrap);margin:0 auto;padding:0 20px}
+section{padding:76px 0}
+.mono{font-family:ui-monospace,"SF Mono",Menlo,Consolas,monospace}
+.eyebrow{font-family:ui-monospace,Menlo,Consolas,monospace;text-transform:uppercase;letter-spacing:.12em;font-size:12px;color:var(--teal);font-weight:700;margin-bottom:10px}
+.skip{position:absolute;left:12px;top:-60px;background:#fff;padding:10px 14px;border-radius:8px;font-weight:700;z-index:99}
 .skip:focus{top:12px}
-header a{font-weight:800;text-decoration:none;color:#1b1f24;font-size:18px}
-h1{font-size:clamp(28px,4vw,38px);line-height:1.15;margin:28px 0 8px}
-h2{font-size:21px;margin:30px 0 8px}
-li{margin-bottom:8px}
-footer{margin-top:48px;padding-top:18px;border-top:1px solid #d9dde2;font-size:14px;color:#4b5563}
-footer a{margin-right:14px}
+/* nav */
+header.nav{position:sticky;top:0;z-index:50;background:rgba(238,244,242,.88);backdrop-filter:blur(12px);border-bottom:1px solid rgba(11,28,34,.08)}
+.nav-in{max-width:var(--wrap);margin:0 auto;padding:14px 20px;display:flex;align-items:center;gap:18px;flex-wrap:wrap}
+.logo{font-weight:800;font-size:18px;color:var(--ink);text-decoration:none}
+.logo span{color:var(--teal)}
+.nav-links{display:flex;gap:18px;flex-wrap:wrap;margin-left:auto}
+.nav-links a{color:var(--muted);text-decoration:none;font-size:14px;font-weight:600}
+.nav-links a:hover{color:var(--ink)}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:12px 22px;border-radius:14px;font-weight:700;font-size:15px;text-decoration:none;border:0;cursor:pointer;transition:transform .12s ease}
+.btn:active{transform:scale(.98)}
+.btn-teal{background:var(--teal-bright);color:#fff}
+.btn-teal:hover{background:var(--teal)}
+.btn-ghost{background:transparent;color:#fff;border:1.5px solid rgba(255,255,255,.4)}
+.btn-dark{background:var(--ink);color:#fff}
+.btn-coral{background:var(--accent);color:#fff}
+.btn-coral:hover{background:var(--accent-hover)}
+.btn-accent{background:var(--accent);color:#fff}
+.btn-accent:hover{background:var(--accent-hover)}
+/* hero */
+.hero{background:linear-gradient(135deg,var(--hero1),var(--hero2));color:#fff;padding:76px 0 84px;position:relative;overflow:hidden}
+.hero::before{content:"";position:absolute;inset:0;background-image:linear-gradient(rgba(45,212,191,.07) 1px,transparent 1px),linear-gradient(90deg,rgba(45,212,191,.07) 1px,transparent 1px);background-size:44px 44px;pointer-events:none}
+.hero::after{content:"";position:absolute;width:520px;height:520px;border-radius:50%;background:radial-gradient(circle,rgba(45,212,191,.28),transparent 65%);top:-160px;right:-80px;pointer-events:none}
+.hero-grid{position:relative;display:grid;grid-template-columns:1.05fr .95fr;gap:48px;align-items:center}
+.badge{display:inline-flex;align-items:center;gap:8px;background:rgba(45,212,191,.14);border:1px solid rgba(45,212,191,.4);color:var(--highlight);border-radius:999px;padding:8px 14px;font-size:13px;font-weight:700;margin-bottom:18px}
+.badge .dot{width:8px;height:8px;border-radius:50%;background:var(--highlight);animation:pulse 2s infinite}
+@keyframes pulse{0%,100%{opacity:1}50%{opacity:.35}}
+.hero h1{color:#fff}
+.hero h1 em{font-style:normal;color:var(--highlight)}
+.hero p.lede{color:rgba(255,255,255,.82);font-size:18px}
+.hero-cta{display:flex;gap:12px;flex-wrap:wrap;margin:22px 0}
+.hero-facts{display:flex;gap:24px;flex-wrap:wrap;font-family:ui-monospace,Menlo,Consolas,monospace;font-size:14px;color:rgba(255,255,255,.85)}
+.hero-facts b{color:#fff;font-size:18px;display:block}
+.hero-facts s{color:rgba(255,255,255,.6)}
+/* phone */
+.phone{width:330px;max-width:100%;margin:0 auto;background:#0b1c22;border-radius:44px;padding:12px;box-shadow:var(--shadow)}
+.phone-screen{background:#fff;border-radius:34px;overflow:hidden;color:var(--ink)}
+.phone-status{display:flex;justify-content:space-between;padding:10px 18px 4px;font-size:12px;font-weight:700;color:var(--muted)}
+.phone-head{background:var(--teal);color:#fff;padding:16px 18px}
+.phone-head b{font-size:18px}
+.phone-head .stars{color:var(--gold)}
+.phone-body{padding:16px 18px}
+.svc{display:flex;justify-content:space-between;align-items:center;padding:12px 0;border-bottom:1px solid #e6ecea}
+.svc b{display:block}
+.svc span{color:var(--muted);font-size:14px}
+.svc .price{font-family:ui-monospace,Menlo,Consolas,monospace;font-weight:700}
+.review{background:#f2f7f5;border-radius:12px;padding:12px;margin:14px 0;font-size:14px;color:var(--muted)}
+.review b{color:var(--ink)}
+.phone-actions{display:flex;gap:10px;padding:0 18px 18px}
+.phone-actions .btn{flex:1;min-height:44px;font-size:14px;padding:10px}
+.phone-cap{font-size:12px;color:rgba(255,255,255,.65);text-align:center;margin-top:12px}
+/* sections */
+.alt{background:var(--bg2)}
+.card{background:var(--surface);border-radius:var(--radius);padding:26px;box-shadow:0 10px 30px rgba(8,47,44,.07)}
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.grid2{display:grid;grid-template-columns:repeat(2,1fr);gap:20px}
+.grid4{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.tag{font-family:ui-monospace,Menlo,Consolas,monospace;text-transform:uppercase;letter-spacing:.1em;font-size:11px;color:var(--teal);font-weight:700}
+.pill{display:inline-flex;padding:9px 16px;border-radius:999px;border:1.5px solid #cbd8d3;background:#fff;font-weight:700;font-size:14px;cursor:pointer;color:var(--muted)}
+.pill[aria-pressed="true"]{background:var(--teal);border-color:var(--teal);color:#fff}
+.pill-row{display:flex;gap:10px;flex-wrap:wrap;margin:18px 0}
+.swatch{width:36px;height:36px;border-radius:50%;border:3px solid #fff;box-shadow:0 2px 8px rgba(0,0,0,.18);cursor:pointer}
+.swatch[aria-pressed="true"]{outline:3px solid var(--ink);outline-offset:2px}
+/* calculator */
+.calc{background:var(--ink);color:#fff;border-radius:var(--radius);padding:28px}
+.calc .big{font-family:ui-monospace,Menlo,Consolas,monospace;font-size:clamp(28px,4vw,40px);font-weight:700;color:var(--highlight);line-height:1.1}
+.calc label{display:block;font-weight:700;margin:18px 0 6px}
+.calc input[type=range]{width:100%;accent-color:var(--teal-bright)}
+.fine{font-size:13px;color:var(--muted)}
+.calc .fine{color:rgba(255,255,255,.6)}
+/* pricing */
+.price-card{border:2px solid transparent;position:relative}
+.price-card.featured{border-color:var(--teal);box-shadow:var(--shadow)}
+.flag{position:absolute;top:-14px;left:50%;transform:translateX(-50%);background:var(--accent);color:#fff;font-size:12px;font-weight:800;letter-spacing:.06em;padding:6px 12px;border-radius:999px;white-space:nowrap}
+.price{font-family:ui-monospace,Menlo,Consolas,monospace;font-size:44px;font-weight:700}
+.price small{font-size:16px;color:var(--muted)}
+.check{list-style:none;padding:0;margin:16px 0}
+.check li{padding:6px 0 6px 28px;position:relative;color:var(--muted)}
+.check li::before{content:"✓";position:absolute;left:0;color:var(--teal);font-weight:800}
+.pips{display:flex;gap:6px;margin:10px 0}
+.pips span{width:12px;height:12px;border-radius:50%;background:var(--teal-bright)}
+.pips span.off{background:#d3ddd9}
+/* process / toolkit */
+.step{border-top:3px solid var(--teal);padding-top:16px}
+.step .mono{color:var(--teal);font-weight:700}
+/* faq */
+details{background:#fff;border-radius:14px;padding:18px 20px;margin-bottom:12px;box-shadow:0 6px 18px rgba(8,47,44,.05)}
+summary{font-weight:700;cursor:pointer;list-style:none;display:flex;justify-content:space-between;gap:12px}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";font-size:22px;color:var(--teal);line-height:1}
+details[open ] summary::after{content:"–"}
+details p{margin-top:10px}
+/* final cta */
+.final{background:linear-gradient(135deg,var(--hero1),var(--hero2));color:#fff;text-align:center}
+.final h2{color:#fff}
+.final p{color:rgba(255,255,255,.8)}
+footer{padding:36px 0 48px;font-size:14px;color:var(--muted)}
+footer a{margin-right:14px;color:var(--muted)}
+.chip{display:inline-block;background:#e2edea;border-radius:999px;padding:6px 12px;font-size:13px;font-weight:600;color:var(--muted);margin:0 6px 8px 0}
+.demo-note{background:#fff8e6;border:1px solid #f0d9a0;border-radius:12px;padding:14px 16px;font-size:14px}
+.demo-note b{color:var(--ink)}
+input,select{width:100%;padding:12px;border-radius:12px;border:1.5px solid #cbd8d3;font:inherit;margin:6px 0 12px}
+.chat-bubble{max-width:85%;padding:10px 14px;border-radius:14px;margin:8px 0;font-size:14px}
+.chat-me{margin-left:auto;background:var(--teal);color:#fff}
+.chat-them{background:#f2f7f5;color:var(--ink)}
+@media (max-width:900px){
+  .hero-grid{grid-template-columns:1fr}
+  .grid3,.grid2{grid-template-columns:1fr}
+  .grid4{grid-template-columns:repeat(2,1fr)}
+  section{padding:56px 0}
+}
+@media (max-width:480px){.grid4{grid-template-columns:1fr}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto}}
 </style>
 </head>
 <body>
 <a class="skip" href="#main">Skip to main content</a>
-<header><a href="/">Clearpage Studio</a></header>
-<main id="main" tabindex="-1">
+<header class="nav"><div class="nav-in">
+  <a class="logo" href="/">Clearpage <span>Studio</span></a>
+  <nav class="nav-links" aria-label="Main">
+    <a href="#concepts">Live concepts</a><a href="#features">Try the features</a><a href="#math">Revenue math</a><a href="#pricing">Pricing</a><a href="#faq">FAQ</a>
+  </nav>
+  <a class="btn btn-teal" href="mailto:clearpageoahu@gmail.com?subject=Claim%20a%20founding%20spot" style="min-height:44px;padding:10px 18px">Claim a founding spot</a>
+</div></header>
 
-<h1>Clearpage Studio</h1>
-<p>We build simple, fast websites for small businesses, starting with Oahu.</p>
-<p>This address also hosts free <b>concept previews</b> we make for local businesses from their public information. A preview is a sample. It is <b>not</b> the business's official website, and the business has not endorsed it.</p>
-<h2>Want a preview removed?</h2>
-<p>If you own a business we made a preview for and want it taken down, email <a href="mailto:clearpageoahu@gmail.com?subject=Remove%20my%20preview">clearpageoahu@gmail.com</a>. We'll remove it, usually within 2 business days, and we won't contact you again.</p>
-<h2>Pricing</h2>
-<ul>
-<li>Website: $250 one-time, up to 5 pages, hosting included, no monthly fees.</li>
-<li>Optional Care plan $25/month or Grow plan $59/month. Cancel anytime.</li>
-</ul>
-<p>See the <a href="/terms/">terms of service</a> for full details.</p>
+<main id="main" tabindex="-1">
+<!-- HERO -->
+<section class="hero" style="padding-top:64px"><div class="wrap hero-grid">
+  <div>
+    <span class="badge"><span class="dot"></span>Founding clients · Ewa Beach, Oahu</span>
+    <h1>Your next customer is on their phone. <em>Meet them there.</em></h1>
+    <p class="lede">We build simple, fast, interactive websites for small businesses on Oahu — with booking, tap-to-call, and instant quotes built in, so a visit turns into a call.</p>
+    <div class="hero-cta">
+      <a class="btn btn-teal" href="#concepts">See a live concept ↓</a>
+      <a class="btn btn-ghost" href="#math">Run the revenue math</a>
+    </div>
+    <div class="hero-facts">
+      <div><b><s>$250</s> $150</b>founding price</div>
+      <div><b>~1 week</b>to launch</div>
+      <div><b>100%</b>phone-first</div>
+    </div>
+  </div>
+  <div>
+    <div class="phone" id="phone"><div class="phone-screen">
+      <div class="phone-status"><span>9:41</span><span>5G ▂▄▆</span></div>
+      <div class="phone-head" id="phoneHead" style="background:var(--teal)">
+        <b id="phoneBiz">Island Shine Detailing</b><br>
+        <span class="stars" id="phoneStars">★★★★★ 4.9</span> <span style="opacity:.85" id="phoneTag">Auto detailing · Ewa Beach</span>
+      </div>
+      <div class="phone-body" id="phoneServices">
+        <div class="svc"><div><b>Full Detail</b><span>Inside + out</span></div><span class="price">$189</span></div>
+        <div class="svc"><div><b>Ceramic Coating</b><span>Long-lasting shine</span></div><span class="price">$599</span></div>
+        <div class="svc" style="border:0"><div><b>Interior Reset</b><span>Seats, mats, dash</span></div><span class="price">$129</span></div>
+        <div class="review"><b>Keanu M., Ewa Beach</b> — “Booked in two minutes from my phone. Easiest detail I've ever scheduled.”</div>
+      </div>
+      <div class="phone-actions">
+        <a class="btn btn-dark" href="tel:+18082090779">Call</a>
+        <button class="btn btn-teal" type="button" onclick="document.getElementById('book').scrollIntoView({behavior:'smooth'})">Book online →</button>
+      </div>
+    </div></div>
+    <p class="phone-cap">Live demo — business, rating and review are sample content, not a real client.</p>
+  </div>
+</div></section>
+
+<!-- CONCEPTS -->
+<section id="concepts"><div class="wrap">
+  <p class="eyebrow">Live concepts</p>
+  <h2>One builder. Every trade. Pick yours.</h2>
+  <p>Tap a trade — the phone above changes to show what that business's site could look like. Every concept below is a sample, built from public information.</p>
+  <div class="pill-row" role="group" aria-label="Choose a trade">
+    <button class="pill" type="button" aria-pressed="true" onclick="setTrade(0,this)">Auto Detailing</button>
+    <button class="pill" type="button" aria-pressed="false" onclick="setTrade(1,this)">Plumbing</button>
+    <button class="pill" type="button" aria-pressed="false" onclick="setTrade(2,this)">Barber Shop</button>
+    <button class="pill" type="button" aria-pressed="false" onclick="setTrade(3,this)">Landscaping</button>
+  </div>
+  <div class="pill-row" aria-label="Accent colour">
+    <button class="swatch" type="button" aria-pressed="true" style="background:#0ba888" onclick="setAccent('#0ba888',this)" aria-label="Teal"></button>
+    <button class="swatch" type="button" aria-pressed="false" style="background:#c74416" onclick="setAccent('#c74416',this)" aria-label="Sunset orange"></button>
+    <button class="swatch" type="button" aria-pressed="false" style="background:#7c3aed" onclick="setAccent('#7c3aed',this)" aria-label="Violet"></button>
+    <button class="swatch" type="button" aria-pressed="false" style="background:#b97d0a" onclick="setAccent('#b97d0a',this)" aria-label="Gold"></button>
+  </div>
+  <div class="card" id="conceptNote"><b>Auto Detailing — sample concept.</b> <span style="color:var(--muted)">A phone-first site with services and prices up front, a real review, and booking in two taps. No menus, no DMs buried, no “call for price.”</span></div>
+</div></section>
+
+<!-- FEATURE LAB -->
+<section id="features" class="alt"><div class="wrap">
+  <p class="eyebrow">Try the features</p>
+  <h2>Your website, working while you work.</h2>
+  <p>These are live demos of what goes into a Clearpage site. Try them — nothing here sends anything.</p>
+  <div class="grid3">
+    <div class="card">
+      <p class="tag">Widget 01 · Instant quote</p>
+      <h3>Instant quote estimator</h3>
+      <label for="qSize">Vehicle size</label>
+      <select id="qSize" onchange="quote()"><option value="1">Sedan ×1</option><option value="1.25">SUV ×1.25</option><option value="1.5">Truck / large ×1.5</option></select>
+      <label for="qPkg">Package</label>
+      <select id="qPkg" onchange="quote()"><option value="89">Wash &amp; Wax — $89</option><option value="189">Full Detail — $189</option><option value="599">Ceramic Coating — $599</option></select>
+      <p class="mono" id="qOut" style="font-size:22px;color:var(--ink)">$89 – $107</p>
+      <p class="fine">Sample prices for the demo. Your real prices go on your real site.</p>
+    </div>
+    <div class="card">
+      <p class="tag">Widget 02 · One-tap calling</p>
+      <h3>One tap. No menus.</h3>
+      <p>Tap the button — that's the whole experience for your customer. No phone tree, no “press 1 for…”</p>
+      <button class="btn btn-teal" type="button" id="callBtn" onclick="demoCall()">☎ Call the business</button>
+      <p class="fine" id="callStatus" style="margin-top:12px">Demo only — this button doesn't place a real call.</p>
+    </div>
+    <div class="card" id="book">
+      <p class="tag">Widget 03 · Answers while you work</p>
+      <h3>Book online, in seconds</h3>
+      <p>Pick a service, a day, and a time — then confirm.</p>
+      <div class="pill-row" id="bookSvc">
+        <button class="pill" type="button" aria-pressed="true" onclick="pick(this,'bookSvc')">Full Detail</button>
+        <button class="pill" type="button" aria-pressed="false" onclick="pick(this,'bookSvc')">Interior Reset</button>
+        <button class="pill" type="button" aria-pressed="false" onclick="pick(this,'bookSvc')">Ceramic</button>
+      </div>
+      <div class="pill-row" id="bookDay">
+        <button class="pill" type="button" aria-pressed="true" onclick="pick(this,'bookDay')">Today</button>
+        <button class="pill" type="button" aria-pressed="false" onclick="pick(this,'bookDay')">Tomorrow</button>
+        <button class="pill" type="button" aria-pressed="false" onclick="pick(this,'bookDay')">Saturday</button>
+      </div>
+      <div class="pill-row" id="bookTime">
+        <button class="pill" type="button" aria-pressed="true" onclick="pick(this,'bookTime')">8:00 AM</button>
+        <button class="pill" type="button" aria-pressed="false" onclick="pick(this,'bookTime')">10:30 AM</button>
+        <button class="pill" type="button" aria-pressed="false" onclick="pick(this,'bookTime')">1:00 PM</button>
+      </div>
+      <button class="btn btn-teal" type="button" onclick="confirmBooking()" style="width:100%">Confirm booking →</button>
+      <p class="fine" id="bookOut" style="margin-top:12px">Demo only — no booking is sent.</p>
+    </div>
+  </div>
+</div></section>
+
+<!-- MATH -->
+<section id="math"><div class="wrap">
+  <p class="eyebrow">Revenue math</p>
+  <h2>How many jobs are walking away?</h2>
+  <p>Move the sliders to your numbers. This is an estimate from the sliders, not a promise.</p>
+  <div class="grid2">
+    <div class="card">
+      <label for="leads">People who find you but don't call, per week: <span class="mono" id="leadsVal">5</span></label>
+      <input type="range" id="leads" min="0" max="20" value="5" oninput="calc()">
+      <label for="job">Average job value: $<span class="mono" id="jobVal">250</span></label>
+      <input type="range" id="job" min="50" max="1000" step="10" value="250" oninput="calc()">
+      <label for="share">Share you'd win with a clear site: <span class="mono" id="shareVal">40%</span></label>
+      <input type="range" id="share" min="0" max="100" value="40" oninput="calc()">
+    </div>
+    <div class="calc">
+      <p class="tag" style="color:var(--highlight)">Bookings walking away</p>
+      <p class="big" id="calcOut">$2,165 / month</p>
+      <p><span class="mono" id="calcYear">$25,980</span> per year</p>
+      <p>Founding site price: <b>$150 one-time</b><br>Jobs to pay the site off: <b id="calcPay">Less than 1</b></p>
+      <p class="fine">Estimate from the sliders above, not a promise. Your results depend on your trade, prices, and follow-up.</p>
+    </div>
+  </div>
+</div></section>
+
+<!-- COMPARE -->
+<section class="alt"><div class="wrap">
+  <p class="eyebrow">Why a website, not just Instagram?</p>
+  <h2>Social page only — or a site that works for you?</h2>
+  <div class="pill-row">
+    <button class="pill" type="button" aria-pressed="true" id="cmpA" onclick="compare(false)">Social page only</button>
+    <button class="pill" type="button" aria-pressed="false" id="cmpB" onclick="compare(true)">With a Clearpage site</button>
+  </div>
+  <div class="card"><ul class="check" id="cmpList" style="columns:2;column-gap:32px">
+    <li>DMs buried, no prices</li><li>Invisible on Google</li><li>Zero proof up front</li><li>Closed after hours</li><li>The algorithm decides who sees you</li><li>No booking, no quote form</li>
+  </ul></div>
+</div></section>
+
+<!-- TOOLKIT + PROCESS -->
+<section><div class="wrap">
+  <p class="eyebrow">Small studio. Serious toolkit.</p>
+  <h2>Everything a local business needs. Nothing it doesn't.</h2>
+  <div class="grid4" style="margin-top:20px">
+    <div class="card"><h3>Speed</h3><p>Fast pages that load on a phone, on island data.</p></div>
+    <div class="card"><h3>Scope</h3><p>Up to 5 pages — services, reviews, photos, contact.</p></div>
+    <div class="card"><h3>Hosting</h3><p>Included. No monthly fee on the base site.</p></div>
+    <div class="card"><h3>No lock-in</h3><p>You own your content and design once paid in full.</p></div>
+    <div class="card"><h3>Free first look</h3><p>See a concept preview before you pay anything.</p></div>
+    <div class="card"><h3>Local</h3><p>Built in Ewa Beach, for Oahu businesses.</p></div>
+    <div class="card"><h3>Interactive</h3><p>Booking, tap-to-call, instant quotes, FAQ chat.</p></div>
+    <div class="card"><h3>Founding deal</h3><p>$150 for the first 5 clients. Normally $250.</p></div>
+  </div>
+  <h2 style="margin-top:56px">From chat to live in about a week.</h2>
+  <div class="grid4" style="margin-top:20px">
+    <div class="step"><p class="mono">Day 1</p><h3>Quick chat + free concept</h3><p>We look at your business and build a free preview.</p></div>
+    <div class="step"><p class="mono">Days 2–4</p><h3>We build it</h3><p>Your services, reviews, photos, and booking.</p></div>
+    <div class="step"><p class="mono">Day 5</p><h3>You review, we tweak</h3><p>Small edits until it sounds like you.</p></div>
+    <div class="step"><p class="mono">Launch</p><h3>Live &amp; taking bookings</h3><p>Your site is online, on Google, on phones.</p></div>
+  </div>
+</div></section>
+
+<!-- PRICING -->
+<section id="pricing" class="alt"><div class="wrap">
+  <p class="eyebrow">Pricing</p>
+  <h2>One price. No monthly fees on the base site.</h2>
+  <div class="grid3" style="margin-top:32px;align-items:stretch">
+    <div class="card price-card featured">
+      <span class="flag">FOUNDING CLIENTS · FIRST 5 ONLY</span>
+      <h3>Website</h3>
+      <p class="price"><s style="font-size:22px;color:var(--muted)">$250</s> $150 <small>one-time</small></p>
+      <div class="pips" aria-label="5 founding spots"><span></span><span></span><span></span><span></span><span></span></div>
+      <ul class="check">
+        <li>Up to 5 pages</li><li>Hosting included, no monthly fees</li><li>Booking, tap-to-call &amp; quote form</li><li>Reviews &amp; photos</li><li>Free concept preview first</li><li>Small edits free for 30 days</li>
+      </ul>
+      <a class="btn btn-coral" href="mailto:clearpageoahu@gmail.com?subject=Claim%20a%20founding%20spot" style="width:100%">Claim a founding spot →</a>
+    </div>
+    <div class="card price-card">
+      <h3>Care</h3>
+      <p class="price">$25 <small>/ month</small></p>
+      <ul class="check"><li>Hosting and upkeep</li><li>Unlimited quick edits</li><li>1 improvement per month</li><li>Monthly Google listing check</li></ul>
+      <p class="fine">Optional. Cancel anytime by email.</p>
+    </div>
+    <div class="card price-card">
+      <h3>Grow</h3>
+      <p class="price">$59 <small>/ month</small></p>
+      <ul class="check"><li>Everything in Care</li><li>3 branded social posts / month</li><li>Seasonal updates</li><li>Review QR code + monthly “fix next” note</li></ul>
+      <p class="fine">Optional. Cancel anytime by email.</p>
+    </div>
+  </div>
+  <p class="fine" style="margin-top:18px">See the <a href="/terms/">terms of service</a> for full details. You pay the price shown on your payment link, up front, through Stripe.</p>
+</div></section>
+
+<!-- PREVIEW NOTICE + FAQ -->
+<section id="faq"><div class="wrap">
+  <div class="demo-note" style="margin-bottom:40px">
+    <b>Free concept previews.</b> This address also hosts free concept previews we make for local businesses from their public information. A preview is a sample. It is <b>not</b> the business's official website, and the business has not endorsed it.
+    <br><br><b>Want a preview removed?</b> If you own a business we made a preview for and want it taken down, email <a href="mailto:clearpageoahu@gmail.com?subject=Remove%20my%20preview">clearpageoahu@gmail.com</a>. We'll remove it, usually within 2 business days, and we won't contact you again.
+  </div>
+  <p class="eyebrow">FAQ</p>
+  <h2>Questions, answered.</h2>
+  <div style="margin-top:20px">
+    <details><summary>Is it really $150?</summary><p>Yes — $150 one-time for the first 5 founding clients, normally $250. Up to 5 pages, hosting included, no monthly fees on the base site.</p></details>
+    <details><summary>Are there monthly fees?</summary><p>No, not on the base website. Care ($25/month) and Grow ($59/month) are optional plans. Cancel anytime by email, and your website stays online.</p></details>
+    <details><summary>What do you need from me?</summary><p>Your services, prices, photos, and reviews — or just a quick chat and we'll pull what's public. You approve everything before it goes live.</p></details>
+    <details><summary>How fast is it?</summary><p>About a week from chat to live: Day 1 free concept, Days 2–4 build, Day 5 your review and tweaks, then launch.</p></details>
+    <details><summary>Isn't Instagram enough?</summary><p>Instagram is great for showing work, but it hides your prices, buries DMs, and doesn't show up on Google the way a website does. A site works after hours, takes bookings, and answers questions while you're on a job.</p></details>
+    <details><summary>Do I see mine before paying?</summary><p>Yes. We build a free concept preview first. You only pay if you like it and want it as yours.</p></details>
+  </div>
+</div></section>
+
+<!-- FINAL CTA -->
+<section class="final"><div class="wrap">
+  <h2>Your competitors' customers are searching tonight.</h2>
+  <p>Claim a founding spot, or just ask for a free preview of your business — no pressure.</p>
+  <div class="hero-cta" style="justify-content:center">
+    <a class="btn btn-teal" href="mailto:clearpageoahu@gmail.com?subject=Claim%20a%20founding%20spot">Claim a founding spot →</a>
+    <a class="btn btn-ghost" href="mailto:clearpageoahu@gmail.com?subject=Free%20preview%20for%20my%20business">Get a free preview</a>
+    <a class="btn btn-ghost" href="tel:+18082090779">(808) 209-0779</a>
+  </div>
+  <p><button class="btn btn-ghost" type="button" onclick="copyEmail(this)" style="min-height:44px">Copy clearpageoahu@gmail.com</button></p>
+</div></section>
 </main>
-<footer>
-<nav aria-label="Legal"><a href="/privacy/">Privacy policy</a><a href="/terms/">Terms of service</a><a href="/cookies/">Cookie policy</a></nav>
-<p>Clearpage Studio · 91-2286 Kanela Street, Ewa Beach, HI 96706 · <a href="mailto:clearpageoahu@gmail.com">clearpageoahu@gmail.com</a> · <a href="tel:+18082090779">(808) 209-0779</a></p>
-</footer>
+
+<footer><div class="wrap">
+  <nav aria-label="Legal"><a href="/privacy/">Privacy policy</a><a href="/terms/">Terms of service</a><a href="/cookies/">Cookie policy</a></nav>
+  <p style="margin-top:14px">Clearpage Studio · 91-2286 Kanela Street, Ewa Beach, HI 96706 · <a href="mailto:clearpageoahu@gmail.com">clearpageoahu@gmail.com</a> · <a href="tel:+18082090779">(808) 209-0779</a> · <a href="https://clearpagesites.com">clearpagesites.com</a></p>
+</div></footer>
+
+<script>
+const trades=[
+ {biz:"Island Shine Detailing",tag:"Auto detailing · Ewa Beach",stars:"★★★★★ 4.9",note:"<b>Auto Detailing — sample concept.</b> <span style='color:var(--muted)'>A phone-first site with services and prices up front, a real review, and booking in two taps. No menus, no DMs buried, no “call for price.”</span>",
+  svcs:[["Full Detail","Inside + out","$189"],["Ceramic Coating","Long-lasting shine","$599"],["Interior Reset","Seats, mats, dash","$129"]],
+  review:"<b>Keanu M., Ewa Beach</b> — “Booked in two minutes from my phone. Easiest detail I've ever scheduled.”"},
+ {biz:"Kokua Flow Plumbing",tag:"Plumbing · Oahu",stars:"★★★★★ 5.0",note:"<b>Plumbing — sample concept.</b> <span style='color:var(--muted)'>Emergency number first, services and prices clear, and a booking form that asks what's leaking — not a contact form that goes nowhere.</span>",
+  svcs:[["Drain Clearing","Same-day service","$149"],["Leak Detection","Find it, fix it","$189"],["Water Heater","Repair & replace","$899"]],
+  review:"<b>Malia K., Kapolei</b> — “Called at 7am, fixed by lunch. The site told me the price before anyone came out.”"},
+ {biz:"Sharp Edges Barber Co.",tag:"Barber shop · Honolulu",stars:"★★★★★ 4.9",note:"<b>Barber Shop — sample concept.</b> <span style='color:var(--muted)'>Cuts and prices up front, barber profiles, and booking by day and time — no more “just walk in and hope.”</span>",
+  svcs:[["Classic Cut","Wash + style","$35"],["Fade + Beard","Line-up included","$45"],["Hot Towel Shave","Old-school finish","$40"]],
+  review:"<b>Jordan T., Honolulu</b> — “Booked my fade on my lunch break. Walked in, sat down, done.”"},
+ {biz:"Aina Care Landscaping",tag:"Landscaping · Oahu",stars:"★★★★★ 4.8",note:"<b>Landscaping — sample concept.</b> <span style='color:var(--muted)'>Before-and-after photos first, services by yard size, and a quote form that asks for photos of the yard.</span>",
+  svcs:[["Weekly Mowing","Mow, edge, blow","$70"],["Hedge & Palm Care","Trim + haul","$180"],["Full Cleanup","Yard reset","$450"]],
+  review:"<b>Leilani S., Mililani</b> — “Sent photos of my yard, got a price the same day. No back-and-forth.”"}
+];
+function setTrade(i,btn){
+  document.querySelectorAll('#concepts .pill-row .pill').forEach(p=>p.setAttribute('aria-pressed','false'));
+  btn.setAttribute('aria-pressed','true');
+  const t=trades[i];
+  document.getElementById('phoneBiz').textContent=t.biz;
+  document.getElementById('phoneTag').textContent=t.tag;
+  document.getElementById('phoneStars').textContent=t.stars;
+  document.getElementById('conceptNote').innerHTML=t.note;
+  document.getElementById('phoneServices').innerHTML=t.svcs.map(s=>'<div class="svc"><div><b>'+s[0]+'</b><span>'+s[1]+'</span></div><span class="price">'+s[2]+'</span></div>').join('')+'<div class="review">'+t.review+'</div>';
+  if(window.innerWidth<900) document.getElementById('phone').scrollIntoView({behavior:'smooth',block:'center'});
+}
+function setAccent(c,btn){
+  document.querySelectorAll('.swatch').forEach(s=>s.setAttribute('aria-pressed','false'));
+  btn.setAttribute('aria-pressed','true');
+  document.getElementById('phoneHead').style.background=c;
+}
+function quote(){
+  const size=parseFloat(document.getElementById('qSize').value);
+  const base=parseInt(document.getElementById('qPkg').value,10);
+  const low=Math.round(base*size), high=Math.round(low*1.2);
+  document.getElementById('qOut').textContent='$'+low+' – $'+high;
+}
+function demoCall(){
+  const b=document.getElementById('callBtn'), s=document.getElementById('callStatus');
+  b.textContent='☎ Calling…'; s.textContent='Aloha — thanks for calling! How can we help today?';
+  setTimeout(()=>{b.textContent='☎ Call the business'; s.textContent='One tap. No menus. Demo only — this button doesn\'t place a real call.';},3200);
+}
+function pick(btn,group){
+  document.querySelectorAll('#'+group+' .pill').forEach(p=>p.setAttribute('aria-pressed','false'));
+  btn.setAttribute('aria-pressed','true');
+}
+function chosen(group){const el=document.querySelector('#'+group+' .pill[aria-pressed="true"]');return el?el.textContent:'—';}
+function confirmBooking(){
+  document.getElementById('bookOut').innerHTML='✓ <b>Demo booking confirmed:</b> '+chosen('bookSvc')+' · '+chosen('bookDay')+' · '+chosen('bookTime')+'. No booking was sent — this is a demo.';
+}
+function calc(){
+  const leads=parseInt(document.getElementById('leads').value,10);
+  const job=parseInt(document.getElementById('job').value,10);
+  const share=parseInt(document.getElementById('share').value,10);
+  document.getElementById('leadsVal').textContent=leads;
+  document.getElementById('jobVal').textContent=job;
+  document.getElementById('shareVal').textContent=share+'%';
+  const monthly=Math.round(leads*4.33*(share/100)*job);
+  document.getElementById('calcOut').textContent='$'+monthly.toLocaleString()+' / month';
+  document.getElementById('calcYear').textContent='$'+(monthly*12).toLocaleString();
+  const pay=150/job;
+  document.getElementById('calcPay').textContent=pay<=1?'Less than 1':pay.toFixed(1)+' jobs';
+}
+function compare(withSite){
+  document.getElementById('cmpA').setAttribute('aria-pressed',String(!withSite));
+  document.getElementById('cmpB').setAttribute('aria-pressed',String(withSite));
+  document.getElementById('cmpList').innerHTML=withSite
+    ?'<li>Prices up front</li><li>Found on Google</li><li>Reviews first</li><li>Booking after hours</li><li>You own the page</li><li>Quote form + tap-to-call</li>'
+    :'<li>DMs buried, no prices</li><li>Invisible on Google</li><li>Zero proof up front</li><li>Closed after hours</li><li>The algorithm decides who sees you</li><li>No booking, no quote form</li>';
+}
+function copyEmail(btn){
+  const e='clearpageoahu@gmail.com';
+  if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(e).then(()=>{btn.textContent='Copied ✓';setTimeout(()=>btn.textContent='Copy clearpageoahu@gmail.com',2000);});}
+  else{btn.textContent=e;}
+}
+calc();
+</script>
 </body>
 </html>
