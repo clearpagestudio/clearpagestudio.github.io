@@ -34,7 +34,10 @@ section{padding:76px 0}
 .skip{position:absolute;left:12px;top:-60px;background:#fff;padding:10px 14px;border-radius:8px;font-weight:700;z-index:99}
 .skip:focus{top:12px}
 /* nav */
-header.nav{position:sticky;top:0;z-index:50;background:rgba(238,244,242,.88);backdrop-filter:blur(12px);border-bottom:1px solid rgba(11,28,34,.08)}
+header.nav{position:sticky;top:0;z-index:50;background:rgba(238,244,242,.88);backdrop-filter:blur(12px);border-bottom:1px solid rgba(11,28,34,.08);transition:transform .25s ease}
+header.nav.nav-hidden{transform:translateY(-110%)}
+@media (prefers-reduced-motion:reduce){header.nav{transition:none}}
+@media (max-width:640px){.nav-in{padding:10px 16px;gap:10px}.nav-links{gap:12px}.nav-links a{font-size:13px}}
 .nav-in{max-width:var(--wrap);margin:0 auto;padding:14px 20px;display:flex;align-items:center;gap:18px;flex-wrap:wrap}
 .logo{font-weight:800;font-size:18px;color:var(--ink);text-decoration:none}
 .logo span{color:var(--teal)}
@@ -495,6 +498,14 @@ const io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isInt
 if('IntersectionObserver' in window){
   document.querySelectorAll('main section, .card, .step').forEach(function(el){el.classList.add('reveal');io.observe(el);});
 }
+/* Auto-hide nav: slides away when scrolling down, returns on scroll up */
+var nav=document.querySelector('header.nav'),lastY=window.scrollY||0;
+window.addEventListener('scroll',function(){
+  var y=window.scrollY||0;
+  if(y>140&&y>lastY){nav.classList.add('nav-hidden');}
+  else{nav.classList.remove('nav-hidden');}
+  lastY=y;
+},{passive:true});
 calc();
 </script>
 <!-- Deploy retry Dec 7, 2026: re-trigger Pages build after run #11 startup failure -->
