@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<meta name="description" content="Kahua’s Lawn Services — Serving O’ahu since 2015 — locally owned, not a mainland franchise. 5.0 stars from 16 Google reviews. Free concept preview by Clearpage Studio.">
+<title>Kahua’s Lawn Services — Oahu | Free concept preview</title>
+<style>
+:root{
+  --bg:#eef4f2; --bg2:#e2edea; --surface:#ffffff; --ink:#0b1c22; --muted:#3d5560;
+  --teal:#0a7d6c; --teal-bright:#0ba888; --highlight:#2dd4bf; --cyan:#0891b2;
+  --coral:var(--accent); --amber:#b97d0a; --gold:#f5a623;
+  --accent:#c74416; --accent-hover:#a8370f;
+  --hero1:#0b2b33; --hero2:#07332c;
+  --radius:22px; --shadow:0 24px 60px rgba(8,47,44,.16);
+  --wrap:1140px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;background:var(--bg);color:var(--ink);line-height:1.65;font-size:16px}
+h1,h2,h3{letter-spacing:-.02em;line-height:1.12;margin:0 0 12px}
+h1{font-size:clamp(34px,5vw,54px);font-weight:800}
+h2{font-size:clamp(26px,3.4vw,36px);font-weight:800}
+h3{font-size:20px;font-weight:700}
+p{margin:0 0 14px;color:var(--muted)}
+a{color:var(--teal)}
+:focus-visible{outline:3px solid var(--teal-bright);outline-offset:2px}
+.wrap{max-width:var(--wrap);margin:0 auto;padding:0 20px}
+section{padding:72px 0}
+.mono{font-family:ui-monospace,"SF Mono",Menlo,Consolas,monospace}
+.eyebrow{font-family:ui-monospace,Menlo,Consolas,monospace;text-transform:uppercase;letter-spacing:.12em;font-size:12px;color:var(--teal);font-weight:700;margin-bottom:10px}
+.skip{position:absolute;left:12px;top:-60px;background:#fff;padding:10px 14px;border-radius:8px;font-weight:700;z-index:99}
+.skip:focus{top:12px}
+.preview-bar{background:#fff8e6;border-bottom:1px solid #f0d9a0;color:#5c4a12;font-size:14px;text-align:center;padding:10px 16px}
+.preview-bar b{color:#3d2f00}
+header.nav{position:sticky;top:0;z-index:50;background:rgba(238,244,242,.88);backdrop-filter:blur(12px);border-bottom:1px solid rgba(11,28,34,.08)}
+.nav-in{max-width:var(--wrap);margin:0 auto;padding:14px 20px;display:flex;align-items:center;gap:18px;flex-wrap:wrap}
+.logo{font-weight:800;font-size:18px;color:var(--ink);text-decoration:none}
+.logo span{color:var(--teal)}
+.nav-links{display:flex;gap:18px;flex-wrap:wrap;margin-left:auto}
+.nav-links a{color:var(--muted);text-decoration:none;font-size:14px;font-weight:600}
+.nav-links a:hover{color:var(--ink)}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:12px 22px;border-radius:14px;font-weight:700;font-size:15px;text-decoration:none;border:0;cursor:pointer;transition:transform .12s ease}
+.btn:active{transform:scale(.98)}
+.btn-teal{background:var(--teal-bright);color:#fff}
+.btn-teal:hover{background:var(--teal)}
+.btn-ghost{background:transparent;color:#fff;border:1.5px solid rgba(255,255,255,.4)}
+.btn-dark{background:var(--ink);color:#fff}
+.btn-accent{background:var(--accent);color:#fff}
+.btn-accent:hover{background:var(--accent-hover)}
+.hero{background:linear-gradient(135deg,var(--hero1),var(--hero2));color:#fff;padding:72px 0 80px;position:relative;overflow:hidden}
+.hero::before{content:"";position:absolute;inset:0;background-image:linear-gradient(rgba(45,212,191,.07) 1px,transparent 1px),linear-gradient(90deg,rgba(45,212,191,.07) 1px,transparent 1px);background-size:44px 44px;pointer-events:none}
+.hero::after{content:"";position:absolute;width:520px;height:520px;border-radius:50%;background:radial-gradient(circle,rgba(45,212,191,.28),transparent 65%);top:-160px;right:-80px;pointer-events:none}
+.hero-grid{position:relative;display:grid;grid-template-columns:1.05fr .95fr;gap:48px;align-items:center}
+.badge{display:inline-flex;align-items:center;gap:8px;background:rgba(45,212,191,.14);border:1px solid rgba(45,212,191,.4);color:var(--highlight);border-radius:999px;padding:8px 14px;font-size:13px;font-weight:700;margin-bottom:18px}
+.badge .dot{width:8px;height:8px;border-radius:50%;background:var(--highlight);animation:pulse 2s infinite}
+@keyframes pulse{0%,100%{opacity:1}50%{opacity:.35}}
+.hero h1{color:#fff}
+.hero h1 em{font-style:normal;color:var(--highlight)}
+.hero p.lede{color:rgba(255,255,255,.82);font-size:18px}
+.hero-cta{display:flex;gap:12px;flex-wrap:wrap;margin:22px 0}
+.hero-facts{display:flex;gap:24px;flex-wrap:wrap;font-family:ui-monospace,Menlo,Consolas,monospace;font-size:14px;color:rgba(255,255,255,.85)}
+.hero-facts b{color:#fff;font-size:18px;display:block}
+.stars{color:var(--gold)}
+.alt{background:var(--bg2)}
+.card{background:var(--surface);border-radius:var(--radius);padding:26px;box-shadow:0 10px 30px rgba(8,47,44,.07)}
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.grid2{display:grid;grid-template-columns:repeat(2,1fr);gap:20px}
+.tag{font-family:ui-monospace,Menlo,Consolas,monospace;text-transform:uppercase;letter-spacing:.1em;font-size:11px;color:var(--teal);font-weight:700}
+.pill{display:inline-flex;padding:9px 16px;border-radius:999px;border:1.5px solid #cbd8d3;background:#fff;font-weight:700;font-size:14px;cursor:pointer;color:var(--muted)}
+.pill[aria-pressed="true"]{background:var(--teal);border-color:var(--teal);color:#fff}
+.pill-row{display:flex;gap:10px;flex-wrap:wrap;margin:14px 0}
+.fine{font-size:13px;color:var(--muted)}
+.calc{background:var(--ink);color:#fff;border-radius:var(--radius);padding:28px}
+.calc .big{font-family:ui-monospace,Menlo,Consolas,monospace;font-size:clamp(26px,4vw,36px);font-weight:700;color:var(--highlight);line-height:1.15}
+.calc label{display:block;font-weight:700;margin:16px 0 6px}
+.calc input[type=range]{width:100%;accent-color:var(--teal-bright)}
+.calc .fine{color:rgba(255,255,255,.6)}
+.calc input[type=number]{width:110px;padding:10px;border-radius:12px;border:1.5px solid #cbd8d3;font:inherit}
+.check{list-style:none;padding:0;margin:16px 0}
+.check li{padding:6px 0 6px 28px;position:relative;color:var(--muted)}
+.check li::before{content:"✓";position:absolute;left:0;color:var(--teal);font-weight:800}
+.placeholder{border:2px dashed #9db8b0;border-radius:16px;padding:32px 20px;text-align:center;color:var(--muted);background:#f7faf9}
+.placeholder b{color:var(--ink)}
+input,select,textarea{width:100%;padding:12px;border-radius:12px;border:1.5px solid #cbd8d3;font:inherit;margin:6px 0 12px;background:#fff;color:var(--ink)}
+textarea{min-height:90px;resize:vertical}
+label{font-weight:700}
+.final{background:linear-gradient(135deg,var(--hero1),var(--hero2));color:#fff;text-align:center}
+.final h2{color:#fff}
+.final p{color:rgba(255,255,255,.8)}
+footer{padding:36px 0 48px;font-size:14px;color:var(--muted)}
+footer a{margin-right:14px;color:var(--muted)}
+.demo-note{background:#fff8e6;border:1px solid #f0d9a0;border-radius:12px;padding:14px 16px;font-size:14px}
+.demo-note b{color:var(--ink)}
+@media (max-width:900px){
+  .hero-grid{grid-template-columns:1fr}
+  .grid3,.grid2{grid-template-columns:1fr}
+  section{padding:56px 0}
+}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to main content</a>
+<div class="preview-bar"><b>Free concept preview by Clearpage Studio</b> — sample, not the business's official website. Kahua’s Lawn Services has not endorsed this preview.</div>
+<header class="nav"><div class="nav-in">
+  <a class="logo" href="#top">Kahua’s &lt;span&gt;Lawn Services&lt;/span&gt;</a>
+  <nav class="nav-links" aria-label="Main">
+    <a href="#services">Services</a><a href="#reviews">Reviews</a><a href="#quote">Get a Quote</a>
+  </nav>
+  <a class="btn btn-teal" href="tel:+18082531577" style="min-height:44px;padding:10px 18px">(808) 253-1577</a>
+</div></header>
+<main id="main" tabindex="-1">
+<section class="hero" id="top" style="padding-top:64px"><div class="wrap hero-grid">
+  <div>
+    <span class="badge"><span class="dot"></span>Serving O’ahu since 2015 · 5.0 Google rating</span>
+    <h1>Serving O’ahu <em style='font-style:normal;color:var(--highlight)'>since 2015.</em></h1>
+    <p class="lede">Locally owned and operated — not a mainland franchise — focused on Oahu’s climate, soil and grass types. Weekly and bi-weekly lawn maintenance, cleanups and landscape care, Monday to Saturday, 7am–6pm.</p>
+    <div class="hero-cta">
+      <a class="btn btn-accent" href="#quote">Get a fast quote →</a>
+      <a class="btn btn-ghost" href="tel:+18082531577">Call (808) 253-1577</a>
+    </div>
+    <div class="hero-facts"><div><b>5.0★</b>from 16 Google reviews</div><div><b>Since 2015</b>serving O’ahu</div><div><b>Mon–Sat</b>7am–6pm</div></div>
+  </div>
+  <div><div class="calc"><p class="tag" style="color:var(--highlight)">Pick a schedule — we’ll quote it</p><h2 style="color:#fff;font-size:24px">How often?</h2><div class="pill-row" id="pickRow"><button class="pill" type="button" aria-pressed="true" data-text="Weekly mowing — the regular keep-it-tidy schedule." onclick="pickOpt(this)">Weekly</button><button class="pill" type="button" aria-pressed="false" data-text="Bi-weekly mowing — every two weeks." onclick="pickOpt(this)">Bi-weekly</button><button class="pill" type="button" aria-pressed="false" data-text="A one-time cleanup — hedges, palms and a full tidy." onclick="pickOpt(this)">One-time cleanup</button></div><p class="big" id="pickOut" style="font-size:20px">Weekly mowing — the regular keep-it-tidy schedule.</p><p class="fine">Pick an option above — the summary updates here. Your exact price comes from the business, not from this demo picker.</p><a class="btn btn-accent" href="#quote" style="width:100%;margin-top:10px">Get my quote →</a></div></div>
+</div></section>
+<section id="services"><div class="wrap">
+  <p class="eyebrow">Services</p>
+  <h2>Mowing, cleanups, and hedge &amp; palm care.</h2>
+  <p>Regular lawn care, built around Oahu’s climate, soil and grass.</p>
+  <div class="grid3" style="margin-top:20px"><div class="card"><h3>Weekly mowing</h3><p>Weekly lawn maintenance.</p></div><div class="card"><h3>Bi-weekly mowing</h3><p>Bi-weekly lawn maintenance.</p></div><div class="card"><h3>Cleanups</h3><p>Yard cleanups.</p></div><div class="card"><h3>Hedge care</h3><p>Hedge care.</p></div><div class="card"><h3>Palm care</h3><p>Palm care.</p></div><div class="card"><h3>Landscape care</h3><p>Landscape care.</p></div></div>
+</div></section>
+<section><div class="wrap"><p class="eyebrow">About</p><h2>Local, not a franchise.</h2><p>Kahua’s Lawn Services is locally owned and operated — not a mainland franchise — focused on Oahu’s climate, soil and grass types. Serving O’ahu since 2015. No street address published.</p></div></section>
+<section class="alt"><div class="wrap"><p class="eyebrow">Service area</p><h2>Where we work.</h2><p>Serving all of Oahu.</p><div class="pill-row" style="margin-top:16px"><span class="pill" style="cursor:default">Honolulu</span><span class="pill" style="cursor:default">Kailua</span><span class="pill" style="cursor:default">Kāne’ohe</span><span class="pill" style="cursor:default">Kapolei</span><span class="pill" style="cursor:default">Ewa Beach</span><span class="pill" style="cursor:default">Mililani</span><span class="pill" style="cursor:default">Pearl City</span><span class="pill" style="cursor:default">Aiea</span><span class="pill" style="cursor:default">Wahiawa</span><span class="pill" style="cursor:default">Waipahu</span><span class="pill" style="cursor:default">Hawai’i Kai</span><span class="pill" style="cursor:default">Waikīkī</span></div></div></section>
+<section id="reviews"><div class="wrap"><p class="eyebrow">Reviews</p><h2>5.0★ from 16 Google reviews.</h2><div class="card" style="margin-top:16px"><p>5.0 stars from 16 Google reviews (October 31, 2026 listing).</p></div><div class="placeholder" style="margin-top:20px"><b>Review highlights go here.</b><p style="margin:10px 0 0">Space reserved for the business’s real reviews, added with their approval. No sample quotes are shown.</p></div></div></section>
+
+<section id="quote"><div class="wrap">
+  <p class="eyebrow">Get a quote</p>
+  <h2>Get a fast quote.</h2>
+  <p>Send your address, yard size and how often you’d like us out. Mon–Sat, 7am–6pm.</p>
+  <div class="grid2" style="margin-top:20px;align-items:start">
+    <form class="card" id="quoteForm" onsubmit="return submitQuote(event)">
+      <label for="qName">Name</label>
+      <input id="qName" name="name" type="text" autocomplete="name" required>
+      <label for="qPhone">Phone</label>
+      <input id="qPhone" name="phone" type="tel" autocomplete="tel" required>
+      <label for="qEmail">Email</label>
+      <input id="qEmail" name="email" type="email" autocomplete="email">
+      <label for="qArea">Area / town on Oahu</label>
+      <input id="qArea" name="area" type="text" placeholder="e.g. Honolulu, Kailua, Ewa Beach">
+      <label for="qType">What do you need?</label>
+      <select id="qType" name="type"><option>Weekly mowing</option><option>Bi-weekly mowing</option><option>One-time cleanup</option><option>Hedge / palm care</option><option>Landscape care</option></select>
+      <label for="qNotes">Tell us a little more</label>
+      <textarea id="qNotes" name="notes" placeholder="Anything that helps us quote the job — size, timing, photos you can send later."></textarea>
+      <p class="fine">In the live site, this form goes straight to Kahua’s Lawn Services.</p>
+      <button class="btn btn-accent" type="submit" style="width:100%">Get a fast quote →</button>
+      <p class="fine" id="formOut" style="margin-top:12px">Demo form — this preview sends nothing.</p>
+    </form>
+    <div>
+      <div class="card">
+        <h3>Prefer to call or email?</h3>
+        <p><b>Phone:</b> <a href="tel:+18082531577">(808) 253-1577</a><br>
+        <b>Email:</b> <a href="mailto:info@kahuaslawn.com">info@kahuaslawn.com</a><br>
+        <b>Website:</b> <a href="https://kahuaslawnservices.org/">kahuaslawnservices.org</a><br><b>Location:</b> Serving all of Oahu</p>
+        <p class="fine">No street address published — serving all of Oahu.</p>
+      </div>
+      <div class="card" style="margin-top:20px">
+        <h3>Good to know</h3>
+        <ul class="check"><li>Serving O’ahu since 2015</li><li>Locally owned — not a mainland franchise</li><li>Focused on Oahu’s climate, soil and grass types</li><li>5.0★ from 16 Google reviews</li><li>Mon–Sat 7am–6pm</li></ul>
+      </div>
+    </div>
+  </div>
+</div></section>
+<section class="final"><div class="wrap">
+  <h2>A tidy lawn, every week.</h2>
+  <p>Get a fast quote from Kahua’s Lawn Services.</p>
+  <div style="display:flex;gap:12px;flex-wrap:wrap;justify-content:center;margin-top:22px">
+    <a class="btn btn-accent" href="#quote">Get a fast quote →</a>
+    <a class="btn btn-ghost" href="tel:+18082531577">Call (808) 253-1577</a>
+  </div>
+</div></section>
+</main>
+<footer><div class="wrap">
+  <div class="demo-note" style="margin-bottom:24px">
+    <b>Free concept preview by Clearpage Studio</b> — sample, not the business's official website. Kahua’s Lawn Services has not endorsed this preview. Built from public information. If you own this business and want this preview removed, email <a href="mailto:clearpageoahu@gmail.com?subject=Remove%20my%20preview">clearpageoahu@gmail.com</a> — removal usually within 2 business days.
+  </div>
+  <p>Kahua’s Lawn Services · Serving all of Oahu · <a href="tel:+18082531577">(808) 253-1577</a> · <a href="mailto:info@kahuaslawn.com">info@kahuaslawn.com</a> · <a href="https://kahuaslawnservices.org/">kahuaslawnservices.org</a></p>
+  <p>Concept preview built by Clearpage Studio, Ewa Beach, Oahu · <a href="mailto:clearpageoahu@gmail.com">clearpageoahu@gmail.com</a> · (808) 209-0779</p>
+</div></footer>
+<script>
+function submitQuote(e){e.preventDefault();document.getElementById('formOut').innerHTML='✓ <b>Demo only — nothing was sent.</b> In the live site, this form goes to Kahua’s Lawn Services.';return false;}
+
+function pickOpt(btn){document.querySelectorAll('#pickRow .pill').forEach(function(p){p.setAttribute('aria-pressed','false');});btn.setAttribute('aria-pressed','true');document.getElementById('pickOut').textContent=btn.getAttribute('data-text');}
+
+</script>
+</body>
+</html>
