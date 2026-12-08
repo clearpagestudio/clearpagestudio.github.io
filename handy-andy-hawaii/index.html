@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<meta name="description" content="Handy Andy Hawaii — licensed general contractor, veteran-owned, 1st Place Handyman Service in Hawaii's Best 2019. Carpentry, drywall, paint, fixtures, A/C and electrical repairs, full remodels. Oahu island-wide.">
+<title>Handy Andy Hawaii | One Call Does It All — Oahu Handyman</title>
+<style>
+:root{
+  --bg:#eef4f2; --bg2:#e2edea; --surface:#ffffff; --ink:#0b1c22; --muted:#3d5560;
+  --teal:#0a7d6c; --teal-bright:#0ba888; --highlight:#2dd4bf; --cyan:#0891b2;
+  --coral:var(--accent); --amber:#b97d0a; --gold:#f5a623;
+  --accent:#c74416; --accent-hover:#a8370f;
+  --hero1:#0b2b33; --hero2:#07332c;
+  --radius:22px; --shadow:0 24px 60px rgba(8,47,44,.16);
+  --wrap:1140px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;background:var(--bg);color:var(--ink);line-height:1.65;font-size:16px}
+h1,h2,h3{letter-spacing:-.02em;line-height:1.12;margin:0 0 12px}
+h1{font-size:clamp(34px,5vw,56px);font-weight:800}
+h2{font-size:clamp(26px,3.4vw,36px);font-weight:800}
+h3{font-size:20px;font-weight:700}
+p{margin:0 0 14px;color:var(--muted)}
+a{color:var(--teal)}
+:focus-visible{outline:3px solid var(--teal-bright);outline-offset:2px}
+.wrap{max-width:var(--wrap);margin:0 auto;padding:0 20px}
+section{padding:76px 0}
+.mono{font-family:ui-monospace,"SF Mono",Menlo,Consolas,monospace}
+.eyebrow{font-family:ui-monospace,Menlo,Consolas,monospace;text-transform:uppercase;letter-spacing:.12em;font-size:12px;color:var(--teal);font-weight:700;margin-bottom:10px}
+.skip{position:absolute;left:12px;top:-60px;background:#fff;padding:10px 14px;border-radius:8px;font-weight:700;z-index:99}
+.skip:focus{top:12px}
+.preview-bar{background:#fff8e6;border-bottom:1px solid #f0d9a0;color:#5c4a12;font-size:13px;font-weight:600;text-align:center;padding:10px 16px}
+.preview-bar b{color:#3d2f00}
+/* nav */
+header.nav{position:sticky;top:0;z-index:50;background:rgba(238,244,242,.88);backdrop-filter:blur(12px);border-bottom:1px solid rgba(11,28,34,.08)}
+.nav-in{max-width:var(--wrap);margin:0 auto;padding:14px 20px;display:flex;align-items:center;gap:18px;flex-wrap:wrap}
+.logo{font-weight:800;font-size:18px;color:var(--ink);text-decoration:none}
+.logo span{color:var(--teal)}
+.nav-links{display:flex;gap:18px;flex-wrap:wrap;margin-left:auto}
+.nav-links a{color:var(--muted);text-decoration:none;font-size:14px;font-weight:600}
+.nav-links a:hover{color:var(--ink)}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:12px 22px;border-radius:14px;font-weight:700;font-size:15px;text-decoration:none;border:0;cursor:pointer;transition:transform .12s ease}
+.btn:active{transform:scale(.98)}
+.btn-teal{background:var(--teal-bright);color:#fff}
+.btn-teal:hover{background:var(--teal)}
+.btn-ghost{background:transparent;color:#fff;border:1.5px solid rgba(255,255,255,.4)}
+.btn-dark{background:var(--ink);color:#fff}
+.btn-accent{background:var(--accent);color:#fff}
+.btn-accent:hover{background:var(--accent-hover)}
+/* hero */
+.hero{background:linear-gradient(135deg,var(--hero1),var(--hero2));color:#fff;padding:76px 0 84px;position:relative;overflow:hidden}
+.hero::before{content:"";position:absolute;inset:0;background-image:linear-gradient(rgba(45,212,191,.07) 1px,transparent 1px),linear-gradient(90deg,rgba(45,212,191,.07) 1px,transparent 1px);background-size:44px 44px;pointer-events:none}
+.hero::after{content:"";position:absolute;width:520px;height:520px;border-radius:50%;background:radial-gradient(circle,rgba(45,212,191,.28),transparent 65%);top:-160px;right:-80px;pointer-events:none}
+.hero-grid{position:relative;display:grid;grid-template-columns:1.05fr .95fr;gap:48px;align-items:center}
+.badge{display:inline-flex;align-items:center;gap:8px;background:rgba(245,166,35,.16);border:1px solid rgba(245,166,35,.5);color:var(--gold);border-radius:999px;padding:8px 14px;font-size:13px;font-weight:700;margin-bottom:18px}
+.hero h1{color:#fff}
+.hero h1 em{font-style:normal;color:var(--highlight)}
+.hero p.lede{color:rgba(255,255,255,.82);font-size:18px}
+.hero-cta{display:flex;gap:12px;flex-wrap:wrap;margin:22px 0}
+.hero-facts{display:flex;gap:24px;flex-wrap:wrap;font-family:ui-monospace,Menlo,Consolas,monospace;font-size:14px;color:rgba(255,255,255,.85)}
+.hero-facts b{color:#fff;font-size:18px;display:block}
+/* award card */
+.award-card{background:#fff;color:var(--ink);border-radius:var(--radius);padding:28px;box-shadow:var(--shadow);position:relative}
+.award-card .stars{color:var(--gold);font-size:22px;letter-spacing:2px}
+.award-card h3{color:var(--ink);margin-top:8px}
+.award-row{display:flex;gap:12px;flex-wrap:wrap;margin:16px 0}
+.award-chip{background:#eef4f2;border:1px solid #d3e2dd;border-radius:999px;padding:8px 14px;font-size:13px;font-weight:700;color:var(--teal)}
+.award-card ul{list-style:none;padding:0;margin:16px 0}
+.award-card li{padding:6px 0 6px 28px;position:relative;color:var(--muted)}
+.award-card li::before{content:"✓";position:absolute;left:0;color:var(--teal);font-weight:800}
+/* sections */
+.alt{background:var(--bg2)}
+.card{background:var(--surface);border-radius:var(--radius);padding:26px;box-shadow:0 10px 30px rgba(8,47,44,.07)}
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.grid2{display:grid;grid-template-columns:repeat(2,1fr);gap:20px}
+.tag{font-family:ui-monospace,Menlo,Consolas,monospace;text-transform:uppercase;letter-spacing:.1em;font-size:11px;color:var(--teal);font-weight:700}
+.fine{font-size:13px;color:var(--muted)}
+/* gallery placeholders */
+.ba{display:grid;grid-template-columns:1fr 1fr;gap:0;border-radius:var(--radius);overflow:hidden;box-shadow:0 10px 30px rgba(8,47,44,.07)}
+.ba div{padding:48px 20px;text-align:center;font-weight:700}
+.ba .before{background:#dfe7e4;color:var(--muted)}
+.ba .after{background:var(--teal);color:#fff}
+.ba span{display:block;font-family:ui-monospace,Menlo,Consolas,monospace;text-transform:uppercase;letter-spacing:.12em;font-size:11px;margin-bottom:8px;opacity:.8}
+.ba p{color:inherit;margin:0;font-size:14px;font-weight:600}
+/* quote form */
+input,select,textarea{width:100%;padding:12px;border-radius:12px;border:1.5px solid #cbd8d3;font:inherit;margin:6px 0 12px;background:#fff;color:var(--ink)}
+label{font-weight:700;font-size:14px}
+textarea{min-height:110px;resize:vertical}
+/* final cta */
+.final{background:linear-gradient(135deg,var(--hero1),var(--hero2));color:#fff;text-align:center}
+.final h2{color:#fff}
+.final p{color:rgba(255,255,255,.8)}
+footer{padding:36px 0 48px;font-size:14px;color:var(--muted)}
+footer a{margin-right:14px;color:var(--muted)}
+.demo-note{background:#fff8e6;border:1px solid #f0d9a0;border-radius:12px;padding:14px 16px;font-size:14px}
+.demo-note b{color:var(--ink)}
+@media (max-width:900px){
+  .hero-grid{grid-template-columns:1fr}
+  .grid3,.grid2{grid-template-columns:1fr}
+  section{padding:56px 0}
+}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<div class="preview-bar"><b>Free concept preview by Clearpage Studio</b> — sample, not the business's official website.</div>
+<a class="skip" href="#main">Skip to main content</a>
+<header class="nav"><div class="nav-in">
+  <a class="logo" href="#top">Handy Andy <span>Hawaii</span></a>
+  <nav class="nav-links" aria-label="Main">
+    <a href="#services">Services</a><a href="#work">Before &amp; After</a><a href="#why">Why Handy Andy</a><a href="#contact">Contact</a>
+  </nav>
+  <a class="btn btn-teal" href="tel:+18082853443" style="min-height:44px;padding:10px 18px">Call (808) 285-3443</a>
+</div></header>
+
+<main id="main" tabindex="-1">
+<!-- HERO -->
+<section class="hero" id="top" style="padding-top:64px"><div class="wrap hero-grid">
+  <div>
+    <span class="badge">★ 1st Place Handyman Service · Hawaii's Best 2019</span>
+    <h1>One Call <em>Does It All.</em></h1>
+    <p class="lede">Licensed general contractor, veteran-owned and insured — serving Oahu island-wide from Honolulu. Carpentry, drywall, paint, fixtures, A/C and electrical repairs, and full remodels. Send your list, get it done.</p>
+    <div class="hero-cta">
+      <a class="btn btn-accent" href="#contact">Send your list →</a>
+      <a class="btn btn-ghost" href="tel:+18082853443">Call (808) 285-3443</a>
+    </div>
+    <div class="hero-facts">
+      <div><b>BC-30573</b>licensed general contractor</div>
+      <div><b>Veteran-owned</b>licensed &amp; insured</div>
+      <div><b>Oahu-wide</b>one call, done right</div>
+    </div>
+  </div>
+  <div class="award-card">
+    <span class="stars">★★★★★</span>
+    <h3>Voted Oahu's best handyman.</h3>
+    <p><b>1st Place Handyman Service</b> — Honolulu Star-Advertiser's Hawaii's Best 2019. Also named <b>Best of Honolulu 2018</b>.</p>
+    <div class="award-row">
+      <span class="award-chip">Hawaii's Best 2019 · 1st Place</span>
+      <span class="award-chip">Best of Honolulu 2018</span>
+    </div>
+    <ul>
+      <li>Licensed general contractor — BC-30573</li>
+      <li>Veteran-owned and insured</li>
+      <li>Repairs, remodels &amp; the whole honey-do list</li>
+      <li>Serving Oahu island-wide</li>
+    </ul>
+    <a class="btn btn-accent" href="#contact" style="width:100%">Get a free quote →</a>
+  </div>
+</div></section>
+
+<!-- SERVICES -->
+<section id="services"><div class="wrap">
+  <p class="eyebrow">Services</p>
+  <h2>Repairs, remodels &amp; the honey-do list.</h2>
+  <p>One call covers the whole list — no chasing three different trades for one afternoon's work.</p>
+  <div class="grid3" style="margin-top:20px">
+    <div class="card">
+      <p class="tag">Repairs</p>
+      <h3>Home repairs</h3>
+      <p>Carpentry, drywall, paint, fixtures, A/C and electrical repairs — the small jobs that pile up, handled in one visit where possible.</p>
+    </div>
+    <div class="card">
+      <p class="tag">Remodels</p>
+      <h3>Full remodels</h3>
+      <p>Bathroom rebuilds and full remodels, run by a licensed general contractor — one crew, one call, start to finish.</p>
+    </div>
+    <div class="card">
+      <p class="tag">Honey-do list</p>
+      <h3>Your list, done</h3>
+      <p>Send your list and photos and get a quote. One call does it all — repairs, fixtures, paint, and everything in between.</p>
+    </div>
+  </div>
+</div></section>
+
+<!-- BEFORE / AFTER -->
+<section id="work" class="alt"><div class="wrap">
+  <p class="eyebrow">Before &amp; after</p>
+  <h2>See the difference one call makes.</h2>
+  <p>Photo placeholders — real project photos go here when the business shares them.</p>
+  <div style="margin-top:20px">
+    <div class="ba">
+      <div class="before"><span>Before</span><p>Bathroom rebuild — photo goes here</p></div>
+      <div class="after"><span>After</span><p>Bathroom rebuild — photo goes here</p></div>
+    </div>
+    <div class="ba" style="margin-top:20px">
+      <div class="before"><span>Before</span><p>Repair project — photo goes here</p></div>
+      <div class="after"><span>After</span><p>Repair project — photo goes here</p></div>
+    </div>
+    <div class="ba" style="margin-top:20px">
+      <div class="before"><span>Before</span><p>Remodel project — photo goes here</p></div>
+      <div class="after"><span>After</span><p>Remodel project — photo goes here</p></div>
+    </div>
+  </div>
+</div></section>
+
+<!-- WHY / REVIEWS -->
+<section id="why"><div class="wrap">
+  <p class="eyebrow">Why Handy Andy</p>
+  <h2>Why Oahu calls Handy Andy first.</h2>
+  <div class="grid3" style="margin-top:20px">
+    <div class="card">
+      <p class="tag">Award-winning</p>
+      <h3>1st Place, Hawaii's Best 2019</h3>
+      <p>Voted 1st Place Handyman Service in the Honolulu Star-Advertiser's Hawaii's Best 2019, and Best of Honolulu 2018.</p>
+    </div>
+    <div class="card">
+      <p class="tag">Licensed &amp; insured</p>
+      <h3>Licensed general contractor</h3>
+      <p>License BC-30573. Veteran-owned and insured — the work is backed by a real license, not just a promise.</p>
+    </div>
+    <div class="card">
+      <p class="tag">Oahu-wide</p>
+      <h3>One call, island-wide</h3>
+      <p>Based in Honolulu at 80 Sand Island Access Rd, Unit #227, serving Oahu island-wide. One call does it all.</p>
+    </div>
+  </div>
+  <p class="fine" style="margin-top:20px">Customer reviews go here — real reviews from the business, added when shared. No reviews have been invented for this preview.</p>
+</div></section>
+
+<!-- CONTACT / QUOTE -->
+<section id="contact" class="alt"><div class="wrap">
+  <p class="eyebrow">Contact</p>
+  <h2>Send your list. Get a quote.</h2>
+  <p>Tell us what's on the list and attach photos if you have them. We'll get back to you with a quote.</p>
+  <div class="grid2" style="margin-top:20px">
+    <div class="card">
+      <h3>Call or email</h3>
+      <p><b>Phone:</b> <a href="tel:+18082853443">(808) 285-3443</a><br>
+      <b>Email:</b> <a href="mailto:info@handyandyhawaii.us">info@handyandyhawaii.us</a><br>
+      <b>Address:</b> 80 Sand Island Access Rd., Unit #227, Honolulu, HI 96819<br>
+      <b>Serving:</b> Oahu island-wide</p>
+      <a class="btn btn-teal" href="tel:+18082853443" style="width:100%">Tap to call →</a>
+      <p class="fine" style="margin-top:12px">Licensed general contractor BC-30573 · Veteran-owned and insured</p>
+    </div>
+    <div class="card">
+      <h3>Send your list + photos</h3>
+      <form onsubmit="event.preventDefault();document.getElementById('formOut').textContent='Thanks! This is a demo form — nothing was sent. On the live site this goes straight to Handy Andy.';">
+        <label for="qName">Your name</label>
+        <input id="qName" name="name" type="text" autocomplete="name" required>
+        <label for="qPhone">Phone or email</label>
+        <input id="qPhone" name="contact" type="text" autocomplete="tel" required>
+        <label for="qList">What's on your list?</label>
+        <textarea id="qList" name="list" placeholder="e.g. Fix a squeaky door, patch drywall in the hallway, repaint the lanai…" required></textarea>
+        <label for="qPhotos">Photos of the job (optional)</label>
+        <input id="qPhotos" name="photos" type="file" accept="image/*" multiple>
+        <button class="btn btn-accent" type="submit" style="width:100%">Send my list →</button>
+        <p class="fine" id="formOut" style="margin-top:12px">Demo form — nothing is sent from this preview.</p>
+      </form>
+    </div>
+  </div>
+</div></section>
+
+<!-- FINAL CTA -->
+<section class="final"><div class="wrap">
+  <h2>One call does it all.</h2>
+  <p>Repairs, remodels, and the whole honey-do list — licensed, veteran-owned, and voted Oahu's best in 2019.</p>
+  <div class="hero-cta" style="justify-content:center">
+    <a class="btn btn-accent" href="tel:+18082853443">Call (808) 285-3443</a>
+    <a class="btn btn-ghost" href="mailto:info@handyandyhawaii.us">Email Handy Andy</a>
+  </div>
+</div></section>
+</main>
+
+<footer><div class="wrap">
+  <div class="demo-note" style="margin-bottom:24px">
+    <b>Free concept preview by Clearpage Studio.</b> This page is a sample built from public information. It is <b>not</b> Handy Andy Hawaii's official website, and Handy Andy Hawaii has not endorsed it. Want it removed? Email <a href="mailto:clearpageoahu@gmail.com">clearpageoahu@gmail.com</a> — removal usually within 2 business days.
+  </div>
+  <p><b>Handy Andy Hawaii</b> · 80 Sand Island Access Rd., Unit #227, Honolulu, HI 96819 · <a href="tel:+18082853443">(808) 285-3443</a> · <a href="mailto:info@handyandyhawaii.us">info@handyandyhawaii.us</a> · Licensed general contractor BC-30573 · Veteran-owned and insured</p>
+  <p style="margin-top:8px">Preview built by Clearpage Studio, Ewa Beach, Oahu · <a href="mailto:clearpageoahu@gmail.com">clearpageoahu@gmail.com</a> · (808) 209-0779 · clearpagesites.com</p>
+</div></footer>
+</body>
+</html>
