@@ -4,243 +4,111 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex">
-<meta name="description" content="Squeegee Detail — Portland, OR. Mobile car detailing that comes to your home, apartment or office. Interior and exterior and full details, ceramic coating, paint correction Free concept preview by Clearpage Studio.">
+<meta name="description" content="Squeegee Detail — Portland, OR. Top-rated mobile car detailing that comes to your home, apartment or office. 4.9 with 500+ reviews. Interior/exterior and full details, ceramic coating, paint correction. Free concept preview by Clearpage Studio.">
 <title>Squeegee Detail — Portland, OR | Free concept preview</title>
 <style>
-:root{
-  --bg:#eef4f2; --bg2:#e2edea; --surface:#ffffff; --ink:#0b1c22; --muted:#3d5560;
-  --teal:#0a7d6c; --teal-bright:#0ba888; --highlight:#2dd4bf; --cyan:#0891b2;
-  --coral:var(--accent); --amber:#b97d0a; --gold:#f5a623;
-  --accent:#c74416; --accent-hover:#a8370f;
-  --hero1:#0b2b33; --hero2:#07332c;
-  --radius:22px; --shadow:0 24px 60px rgba(8,47,44,.16);
-  --wrap:1140px;
-}
 *{box-sizing:border-box}
-html{scroll-behavior:smooth}
-body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;background:var(--bg);color:var(--ink);line-height:1.65;font-size:16px}
-h1,h2,h3{letter-spacing:-.02em;line-height:1.12;margin:0 0 12px}
-h1{font-size:clamp(34px,5vw,54px);font-weight:800}
-h2{font-size:clamp(26px,3.4vw,36px);font-weight:800}
-h3{font-size:20px;font-weight:700}
-p{margin:0 0 14px;color:var(--muted)}
-a{color:var(--teal)}
-:focus-visible{outline:3px solid var(--teal-bright);outline-offset:2px}
-.wrap{max-width:var(--wrap);margin:0 auto;padding:0 20px}
-section{padding:72px 0}
-.mono{font-family:ui-monospace,"SF Mono",Menlo,Consolas,monospace}
-.eyebrow{font-family:ui-monospace,Menlo,Consolas,monospace;text-transform:uppercase;letter-spacing:.12em;font-size:12px;color:var(--teal);font-weight:700;margin-bottom:10px}
-.skip{position:absolute;left:12px;top:-60px;background:#fff;padding:10px 14px;border-radius:8px;font-weight:700;z-index:99}
-.skip:focus{top:12px}
-.preview-bar{background:#fff8e6;border-bottom:1px solid #f0d9a0;color:#5c4a12;font-size:14px;text-align:center;padding:10px 16px}
-.preview-bar b{color:#3d2f00}
-header.nav{position:sticky;top:0;z-index:50;background:rgba(238,244,242,.88);backdrop-filter:blur(12px);border-bottom:1px solid rgba(11,28,34,.08)}
-.nav-in{max-width:var(--wrap);margin:0 auto;padding:14px 20px;display:flex;align-items:center;gap:18px;flex-wrap:wrap}
-.logo{font-weight:800;font-size:18px;color:var(--ink);text-decoration:none}
-.logo span{color:var(--teal)}
-.nav-links{display:flex;gap:18px;flex-wrap:wrap;margin-left:auto}
-.nav-links a{color:var(--muted);text-decoration:none;font-size:14px;font-weight:600}
-.nav-links a:hover{color:var(--ink)}
-.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:12px 22px;border-radius:14px;font-weight:700;font-size:15px;text-decoration:none;border:0;cursor:pointer;transition:transform .12s ease}
-.btn:active{transform:scale(.98)}
-.btn-teal{background:var(--teal-bright);color:#fff}
-.btn-teal:hover{background:var(--teal)}
-.btn-ghost{background:transparent;color:#fff;border:1.5px solid rgba(255,255,255,.4)}
-.btn-dark{background:var(--ink);color:#fff}
-.btn-accent{background:var(--accent);color:#fff}
-.btn-accent:hover{background:var(--accent-hover)}
-.hero{background:linear-gradient(135deg,var(--hero1),var(--hero2));color:#fff;padding:72px 0 80px;position:relative;overflow:hidden}
-.hero::before{content:"";position:absolute;inset:0;background-image:linear-gradient(rgba(45,212,191,.07) 1px,transparent 1px),linear-gradient(90deg,rgba(45,212,191,.07) 1px,transparent 1px);background-size:44px 44px;pointer-events:none}
-.hero::after{content:"";position:absolute;width:520px;height:520px;border-radius:50%;background:radial-gradient(circle,rgba(45,212,191,.28),transparent 65%);top:-160px;right:-80px;pointer-events:none}
-.hero-grid{position:relative;display:grid;grid-template-columns:1.05fr .95fr;gap:48px;align-items:center}
-.badge{display:inline-flex;align-items:center;gap:8px;background:rgba(45,212,191,.14);border:1px solid rgba(45,212,191,.4);color:var(--highlight);border-radius:999px;padding:8px 14px;font-size:13px;font-weight:700;margin-bottom:18px}
-.badge .dot{width:8px;height:8px;border-radius:50%;background:var(--highlight);animation:pulse 2s infinite}
-@keyframes pulse{0%,100%{opacity:1}50%{opacity:.35}}
-.hero h1{color:#fff}
-.hero h1 em{font-style:normal;color:var(--highlight)}
-.hero p.lede{color:rgba(255,255,255,.82);font-size:18px}
-.hero-cta{display:flex;gap:12px;flex-wrap:wrap;margin:22px 0}
-.hero-facts{display:flex;gap:24px;flex-wrap:wrap;font-family:ui-monospace,Menlo,Consolas,monospace;font-size:14px;color:rgba(255,255,255,.85)}
-.hero-facts b{color:#fff;font-size:18px;display:block}
-.stars{color:var(--gold)}
-.alt{background:var(--bg2)}
-.card{background:var(--surface);border-radius:var(--radius);padding:26px;box-shadow:0 10px 30px rgba(8,47,44,.07)}
-.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
-.grid2{display:grid;grid-template-columns:repeat(2,1fr);gap:20px}
-.tag{font-family:ui-monospace,Menlo,Consolas,monospace;text-transform:uppercase;letter-spacing:.1em;font-size:11px;color:var(--teal);font-weight:700}
-.pill{display:inline-flex;padding:9px 16px;border-radius:999px;border:1.5px solid #cbd8d3;background:#fff;font-weight:700;font-size:14px;cursor:pointer;color:var(--muted)}
-.pill[aria-pressed="true"]{background:var(--teal);border-color:var(--teal);color:#fff}
-.pill-row{display:flex;gap:10px;flex-wrap:wrap;margin:14px 0}
-.fine{font-size:13px;color:var(--muted)}
-.calc{background:var(--ink);color:#fff;border-radius:var(--radius);padding:28px}
-.calc .big{font-family:ui-monospace,Menlo,Consolas,monospace;font-size:clamp(26px,4vw,36px);font-weight:700;color:var(--highlight);line-height:1.15}
-.calc label{display:block;font-weight:700;margin:16px 0 6px}
-.calc input[type=range]{width:100%;accent-color:var(--teal-bright)}
-.calc .fine{color:rgba(255,255,255,.6)}
-.calc input[type=number]{width:110px;padding:10px;border-radius:12px;border:1.5px solid #cbd8d3;font:inherit}
-.check{list-style:none;padding:0;margin:16px 0}
-.check li{padding:6px 0 6px 28px;position:relative;color:var(--muted)}
-.check li::before{content:"✓";position:absolute;left:0;color:var(--teal);font-weight:800}
-.placeholder{border:2px dashed #9db8b0;border-radius:16px;padding:32px 20px;text-align:center;color:var(--muted);background:#f7faf9}
-.placeholder b{color:var(--ink)}
-input,select,textarea{width:100%;padding:12px;border-radius:12px;border:1.5px solid #cbd8d3;font:inherit;margin:6px 0 12px;background:#fff;color:var(--ink)}
-textarea{min-height:90px;resize:vertical}
-label{font-weight:700}
-.final{background:linear-gradient(135deg,var(--hero1),var(--hero2));color:#fff;text-align:center}
-.final h2{color:#fff}
-.final p{color:rgba(255,255,255,.8)}
-footer{padding:36px 0 48px;font-size:14px;color:var(--muted)}
-footer a{margin-right:14px;color:var(--muted)}
-.demo-note{background:#fff8e6;border:1px solid #f0d9a0;border-radius:12px;padding:14px 16px;font-size:14px}
-.demo-note b{color:var(--ink)}
-@media (max-width:900px){
-  .hero-grid{grid-template-columns:1fr}
-  .grid3,.grid2{grid-template-columns:1fr}
-  section{padding:56px 0}
-}
-@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto}}
+body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;background:#101c1a;color:#eef5f2;line-height:1.6;font-size:17px}
+h1,h2,h3{margin:0 0 12px;line-height:1.12;color:#fff;font-weight:800}
+h2{font-size:clamp(26px,4vw,36px)}
+h3{font-size:20px}
+p{margin:0 0 14px;color:#bcd0c8}
+a{color:#ffb703}
+:focus-visible{outline:3px solid #ffb703;outline-offset:2px}
+.bar{background:#fff3cd;border-bottom:2px solid #c9a227;color:#4a3500;font-size:14px;text-align:center;padding:12px 16px}
+.bar b{color:#241a12}
+.wrap{max-width:1080px;margin:0 auto;padding:0 20px}
+.top{display:flex;flex-wrap:wrap;gap:12px;align-items:center;padding:16px 20px;max-width:1080px;margin:0 auto}
+.logo{font-weight:800;font-size:20px;text-decoration:none;color:#fff}
+.logo span{color:#ffb703}
+.top nav{margin-left:auto;display:flex;gap:8px;flex-wrap:wrap}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:12px 22px;border-radius:12px;font-weight:700;font-size:15px;text-decoration:none;border:0;cursor:pointer}
+.btn-amber{background:#ffb703;color:#1a1200}
+.btn-amber:hover{background:#e0a100}
+.btn-line{background:transparent;color:#fff;border:2px solid #ffb703}
+.hero{padding:60px 0 64px;background:radial-gradient(700px 400px at 80% 0%,#1d4a3a 0,transparent 60%),#101c1a}
+.hero h1{font-size:clamp(36px,6vw,62px)}
+.hero p.lede{font-size:20px;color:#eef5f2;max-width:620px}
+.rating{display:flex;gap:14px;align-items:center;flex-wrap:wrap;margin:20px 0}
+.rating .stars{color:#ffb703;font-size:26px;letter-spacing:2px}
+.rating b{font-size:22px;color:#fff}
+.rating span{color:#bcd0c8}
+section{padding:56px 0}
+.pick{background:#f4f6f3;color:#101c1a}
+.pick h2{color:#101c1a}
+.pick p{color:#33475c}
+.tabs{display:flex;gap:10px;flex-wrap:wrap;margin:22px 0}
+.tab{min-height:52px;padding:14px 22px;border-radius:999px;border:2px solid #101c1a;background:#fff;color:#101c1a;font-weight:700;font-size:16px;cursor:pointer}
+.tab[aria-pressed="true"]{background:#101c1a;color:#ffb703}
+.panels{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.panel{background:#fff;border-radius:16px;padding:24px;border-top:6px solid #1d7a4d}
+.panel h3{color:#101c1a}
+.panel p{color:#33475c;font-size:15px}
+.panel ul{margin:0;padding-left:20px;color:#33475c;font-size:15px}
+.panel li{margin-bottom:6px}
+.panel .tag{display:inline-block;background:#e8f2ec;color:#1d7a4d;font-weight:800;font-size:12px;text-transform:uppercase;letter-spacing:.08em;padding:6px 10px;border-radius:999px;margin-bottom:10px}
+.how{background:#101c1a}
+.how h2{color:#fff}
+.how .steps{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.how .step{background:#1a2b27;border-radius:16px;padding:24px}
+.how .step b{font-size:30px;color:#ffb703}
+.how .step h3{margin-top:6px}
+.areas{display:flex;flex-wrap:wrap;gap:10px;margin-top:16px}
+.areas span{background:#1a2b27;color:#eef5f2;font-weight:600;font-size:14px;padding:10px 16px;border-radius:999px}
+.contact{background:#ffb703;color:#1a1200;text-align:center;padding:60px 0}
+.contact h2{color:#1a1200}
+.contact p{color:#3d2f00}
+.contact .btn-amber{background:#101c1a;color:#fff}
+footer{background:#fff3cd;border-top:2px solid #c9a227;color:#4a3500;font-size:14px;text-align:center;padding:22px 16px}
+@media(max-width:760px){.panels,.how .steps{grid-template-columns:1fr}.top nav{margin-left:0}}
 </style>
 </head>
 <body>
-<a class="skip" href="#main">Skip to main content</a>
-<div class="preview-bar"><b>Free concept preview by Clearpage Studio</b> — sample, not the business's official website. Squeegee Detail has not endorsed this preview.</div>
-<header class="nav"><div class="nav-in">
-  <a class="logo" href="#top">Squeegee Detail</a>
-  <nav class="nav-links" aria-label="Main">
-    <a href="#services">Services</a><a href="#how">How it works</a><a href="#reviews">Reviews</a><a href="#quote">Get a Quote</a>
-  </nav>
-  <a class="btn btn-teal" href="tel:+9718952003" style="min-height:44px;padding:10px 18px">(971) 895-2003</a>
-</div></header>
-
-<main id="main" tabindex="-1">
-<section class="hero" id="top" style="padding-top:64px"><div class="wrap hero-grid">
-  <div>
-    <span class="badge"><span class="dot"></span>Top-rated mobile detailing · Licensed, insured &amp; bonded</span>
-    <h1>Top-rated mobile detailing, <em>at your door in Portland.</em></h1>
-    <p class="lede">Mobile car detailing that comes to your home, apartment or office. Interior and exterior and full details, ceramic coating, paint correction and shop-based detailing. Licensed, insured and bonded.</p>
-    <div class="hero-cta">
-      <a class="btn btn-accent" href="#quote">Get a free quote →</a>
-      <a class="btn btn-ghost" href="tel:+9718952003">Call (971) 895-2003</a>
-    </div>
-    <div class="hero-facts"><div><b>4.9 ★</b>500+ reviews</div><div><b>We come to you</b>home · office · apartment</div><div><b>Licensed, insured</b>&amp; bonded</div></div>
-  </div>
-  <div>
-    <div class="calc" id="estimator">
-      <p class="tag" style="color:var(--highlight)">Pick one — it takes seconds</p>
-      <h2 style="color:#fff;font-size:24px">Pick your vehicle &amp; package</h2>
-      <div class="pill-row" id="optRow" role="group" aria-label="Pick your vehicle &amp; package"><button class="pill" type="button" aria-pressed="true" data-note="Our smallest vehicles — quickest to detail. Choose interior, exterior or a full detail in the form." onclick="pickOpt(this)">Sedan / small car</button><button class="pill" type="button" aria-pressed="false" data-note="Roomier inside, more to clean. Choose interior, exterior or a full detail in the form." onclick="pickOpt(this)">SUV / crossover</button><button class="pill" type="button" aria-pressed="false" data-note="The biggest jobs — trucks and large vehicles. Choose interior, exterior or a full detail in the form." onclick="pickOpt(this)">Truck / large vehicle</button></div>
-      <p class="big" id="optOut" style="font-size:18px">Our smallest vehicles — quickest to detail. Choose interior, exterior or a full detail in the form.</p>
-      <p class="fine">Pick a vehicle size, then a package below in the form. No prices are shown here — request a booking for Squeegee Detail's real price.</p>
-      <a class="btn btn-accent" href="#quote" style="width:100%;margin-top:10px">Book online →</a>
-    </div>
-  </div>
+<div class="bar"><b>Sample concept preview</b> — not the official website of Squeegee Detail and not endorsed by them. Made by Clearpage Studio. Removal: clearpageoahu@gmail.com</div>
+<div class="top"><a class="logo" href="#top">SQUEEGEE <span>DETAIL</span></a><nav><a class="btn btn-line" href="tel:+19718952003">Call (971) 895-2003</a></nav></div>
+<main id="top">
+<div class="hero"><div class="wrap">
+<h1>Top-rated mobile detailing, at your door in Portland.</h1>
+<p class="lede">We come to your home, apartment or office — so your car gets detailed while you get on with your day.</p>
+<div class="rating"><span class="stars" aria-hidden="true">★★★★★</span><b>4.9</b><span>with 500+ reviews · Licensed, insured &amp; bonded</span></div>
+<p><a class="btn btn-amber" href="tel:+19718952003">Call (971) 895-2003</a> <a class="btn btn-line" href="#packages">Pick your vehicle ↓</a></p>
+</div></div>
+<section class="pick" id="packages"><div class="wrap">
+<h2>Pick your vehicle — see what's included</h2>
+<p>Packages by vehicle size. Tap a vehicle to see the detail options for it.</p>
+<div class="tabs" role="group" aria-label="Vehicle size">
+<button class="tab" data-v="Sedan / coupe" aria-pressed="true">Sedan / coupe</button>
+<button class="tab" data-v="SUV / crossover" aria-pressed="false">SUV / crossover</button>
+<button class="tab" data-v="Truck / large SUV" aria-pressed="false">Truck / large SUV</button>
+</div>
+<p id="vehNote" style="font-weight:700;color:#101c1a">Showing: Sedan / coupe</p>
+<div class="panels">
+<div class="panel"><span class="tag">Exterior</span><h3>Exterior detail</h3><ul><li>Hand wash &amp; dry</li><li>Wheels &amp; tires</li><li>Windows, inside &amp; out</li></ul><p>Exterior detailing, at your door.</p></div>
+<div class="panel"><span class="tag">Interior</span><h3>Interior detail</h3><ul><li>Vacuum throughout</li><li>Surfaces wiped down</li><li>Glass &amp; trim</li></ul><p>Interior detailing, at your door.</p></div>
+<div class="panel"><span class="tag">Full</span><h3>Full detail</h3><ul><li>Interior + exterior together</li><li>Deeper clean, inside &amp; out</li><li>Best for a full reset</li></ul><p>Full detailing, at your door.</p></div>
+</div>
+<p style="margin-top:20px">Also available: ceramic coating, paint correction and shop-based detailing. No prices shown here — call for a quote for your vehicle.</p>
 </div></section>
-
-<section id="how"><div class="wrap">
-  <p class="eyebrow">How it works</p>
-  <h2>How it works</h2>
-  <div class="grid3" style="margin-top:20px"><div class="card"><p class="tag">Step 1</p><h3>Pick your package</h3><p>Choose by vehicle size and what you need done.</p></div><div class="card"><p class="tag">Step 2</p><h3>We come to you</h3><p>Home, apartment or office — we bring the detail to you.</p></div><div class="card"><p class="tag">Step 3</p><h3>Book &amp; drive</h3><p>Book online or call, and enjoy the clean.</p></div></div>
+<section class="how"><div class="wrap">
+<h2>How mobile detailing works</h2>
+<div class="steps">
+<div class="step"><b>1</b><h3>Book</h3><p>Call (971) 895-2003 or email support@squeegeedetail.com.</p></div>
+<div class="step"><b>2</b><h3>We come to you</h3><p>Your home, apartment or office — anywhere in the service area.</p></div>
+<div class="step"><b>3</b><h3>Drive clean</h3><p>Interior, exterior or full detail — plus ceramic coating and paint correction when you want more.</p></div>
+</div>
+<h2 style="margin-top:48px">Areas served</h2>
+<p>5137 NE Sandy Blvd, Portland, OR 97213. Serving:</p>
+<div class="areas"><span>Portland</span><span>Tigard</span><span>Lake Oswego</span><span>Beaverton</span><span>Hillsboro</span><span>Vancouver, WA</span></div>
+<p style="margin-top:18px">Website: squeegeedetail.com · Email: support@squeegeedetail.com</p>
 </div></section>
-
-<section id="services" class="alt"><div class="wrap">
-  <p class="eyebrow">Services</p>
-  <h2>What we do.</h2>
-  <p>Serving Portland, OR — 5137 NE Sandy Blvd, Portland, OR 97213. Serves Portland, Tigard, Lake Oswego, Beaverton, Hillsboro and Vancouver, WA.</p>
-  <div class="grid3" style="margin-top:20px"><div class="card"><h3>Interior Detail</h3><p>A deep clean inside — the part you actually live in.</p><ul class="check"><li>Interior detail</li><li>Full detail</li></ul></div><div class="card"><h3>Exterior Detail</h3><p>Wash, shine and protection for the outside.</p><ul class="check"><li>Exterior detail</li><li>Full detail</li></ul></div><div class="card"><h3>Ceramic Coating &amp; Paint Correction</h3><p>Longer-lasting protection and a finish that looks new.</p><ul class="check"><li>Ceramic coating</li><li>Paint correction</li></ul></div><div class="card"><h3>Shop-Based Detailing</h3><p>Detailing at the shop as well as mobile, at your door.</p><ul class="check"><li>Shop-based detailing</li></ul></div></div>
-</div></section>
-
-<section id="reviews"><div class="wrap">
-  <p class="eyebrow">Reviews</p>
-  <h2><span class="stars">★★★★★</span> 4.9 on Google.</h2>
-  <p>That rating is as shown on the business's own site — see the review highlights space below.</p>
-  <div class="placeholder" style="margin-top:20px">
-    <b>Review highlights go here.</b>
-    <p style="margin:10px 0 0">Space reserved for the business's real reviews, added with their approval. No sample quotes are shown — only the verified overall rating above (4.9 on Google, as shown on its own site.).</p>
-  </div>
-</div></section>
-
-<section class="alt"><div class="wrap">
-  <p class="eyebrow">Photos</p>
-  <h2>See the work.</h2>
-  <p>Before-and-after photos of real Squeegee Detail jobs go here.</p>
-  <div class="grid3" style="margin-top:20px">
-    <div class="placeholder"><b>Photo 1</b><p style="margin:10px 0 0">Photo to be added by the business.</p></div>
-    <div class="placeholder"><b>Photo 2</b><p style="margin:10px 0 0">Photo to be added by the business.</p></div>
-    <div class="placeholder"><b>Photo 3</b><p style="margin:10px 0 0">Photo to be added by the business.</p></div>
-  </div>
-</div></section>
-
-<section id="quote"><div class="wrap">
-  <p class="eyebrow">Get a quote</p>
-  <h2>Get a free quote today.</h2>
-  <p>Tell us about your job. A simpler, modern site should make it easy to call or get a quote — this preview shows how.</p>
-  <div class="grid2" style="margin-top:20px;align-items:start">
-    <form class="card" id="quoteForm" onsubmit="return submitQuote(event)">
-      <label for="qName">Name</label>
-      <input id="qName" name="name" type="text" autocomplete="name" required>
-      <label for="qPhone">Phone</label>
-      <input id="qPhone" name="phone" type="tel" autocomplete="tel" required>
-      <label for="qEmail">Email</label>
-      <input id="qEmail" name="email" type="email" autocomplete="email">
-      <label for="qService">What do you need?</label>
-      <select id="qService" name="service"><option>Interior detail</option><option>Exterior detail</option><option>Full detail</option><option>Ceramic coating</option><option>Paint correction</option><option>Shop-based detailing</option></select>
-      <label for="qMsg">Tell us about the job</label>
-      <textarea id="qMsg" name="message" placeholder="A few lines about what you need — where, when, and anything unusual."></textarea>
-      <button class="btn btn-accent" type="submit" style="width:100%">Get a free quote →</button>
-      <p class="fine" id="formOut" style="margin-top:12px">Demo form — this preview sends nothing.</p>
-    </form>
-    <div>
-      <div class="card">
-        <h3>Prefer to call or email?</h3>
-        <p><b>Phone:</b> <a href="tel:+9718952003">(971) 895-2003</a><br>
-        <b>Email:</b> <a href="mailto:support@squeegeedetail.com">support@squeegeedetail.com</a><br>
-        <b>Website:</b> <a href="https://squeegeedetail.com/">squeegeedetail.com</a></p>
-        <p class="fine">Portland, OR — 5137 NE Sandy Blvd, Portland, OR 97213. Serves Portland, Tigard, Lake Oswego, Beaverton, Hillsboro and Vancouver, WA.</p>
-      </div>
-      <div class="card" style="margin-top:20px">
-        <h3>Why Squeegee Detail</h3>
-        <ul class="check">
-          <li>Top-rated mobile detailing · Licensed, insured &amp; bonded</li>
-          <li>Free quote — call, or use the form</li>
-          <li>A simpler site that turns a visit into a call</li>
-        </ul>
-      </div>
-    </div>
-  </div>
-</div></section>
-
-<section class="final"><div class="wrap">
-  <h2>Ready when you are.</h2>
-  <p>Get a free quote, or just call and tell us about the job.</p>
-  <div style="display:flex;gap:12px;flex-wrap:wrap;justify-content:center;margin-top:22px">
-    <a class="btn btn-accent" href="#quote">Get a free quote →</a>
-    <a class="btn btn-ghost" href="tel:+9718952003">Call (971) 895-2003</a>
-  </div>
-</div></section>
+<div class="contact"><div class="wrap"><h2>Your car, detailed at your door.</h2><p>Call (971) 895-2003 or email support@squeegeedetail.com to book.</p><p><a class="btn btn-amber" href="tel:+19718952003">Call (971) 895-2003</a></p></div></div>
 </main>
-
-<footer><div class="wrap">
-  <div class="demo-note" style="margin-bottom:24px">
-    <b>Free concept preview by Clearpage Studio</b> — sample, not the business's official website. Squeegee Detail has not endorsed this preview. Built from public information. If you own this business and want this preview removed, email <a href="mailto:clearpageoahu@gmail.com?subject=Remove%20my%20preview">clearpageoahu@gmail.com</a> — removal usually within 2 business days.
-  </div>
-  <p>Squeegee Detail · Portland, OR · <a href="tel:+9718952003">(971) 895-2003</a> · <a href="mailto:support@squeegeedetail.com">support@squeegeedetail.com</a> · <a href="https://squeegeedetail.com/">squeegeedetail.com</a></p>
-  <p>Concept preview built by Clearpage Studio, Ewa Beach, Oahu · <a href="mailto:clearpageoahu@gmail.com">clearpageoahu@gmail.com</a> · (808) 209-0779</p>
-</div></footer>
-
+<footer><b>Sample concept preview</b> — not the official website of Squeegee Detail and not endorsed by them. Free concept by Clearpage Studio, Ewa Beach, HI — (808) 209-0779. To have this preview removed, email clearpageoahu@gmail.com.</footer>
 <script>
-// Sample rates / ranges in this demo are placeholders only — clearly labelled
-// in the page, NOT the business's price. The real price comes from a free quote.
-function pickOpt(btn){
-  document.querySelectorAll('#optRow .pill').forEach(function(p){ p.setAttribute('aria-pressed','false'); });
-  btn.setAttribute('aria-pressed','true');
-  document.getElementById('optOut').textContent = btn.getAttribute('data-note');
-}
-function submitQuote(e){
-  e.preventDefault();
-  document.getElementById('formOut').innerHTML =
-    '✓ <b>Demo only — nothing was sent.</b> In the live site, this form goes to Squeegee Detail.';
-  return false;
-}
+var note=document.getElementById('vehNote');
+document.querySelectorAll('.tab').forEach(function(b){b.addEventListener('click',function(){
+document.querySelectorAll('.tab').forEach(function(x){x.setAttribute('aria-pressed','false')});
+b.setAttribute('aria-pressed','true');note.textContent='Showing: '+b.getAttribute('data-v');});});
 </script>
 </body>
 </html>

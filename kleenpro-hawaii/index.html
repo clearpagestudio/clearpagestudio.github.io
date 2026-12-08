@@ -1,198 +1,86 @@
 <!DOCTYPE html>
-<html lang="en">
-<head>
-<meta charset="utf-8">
+<html lang="en"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex">
-<meta name="description" content="KleenPro Hawaii — IICRC-certified carpet cleaning since 2008 — from $175 for 2 rooms, most carpets dry in 3–6 hours. Free concept preview by Clearpage Studio.">
-<title>KleenPro Hawaii — Oahu | Free concept preview</title>
+<meta name="description" content="KleenPro Hawaii — IICRC-certified carpet cleaning on Oahu since 2008. Carpets dry in 3-6 hours. Free concept preview by Clearpage Studio.">
+<title>KleenPro Hawaii — Honolulu | Free concept preview</title>
 <style>
-:root{
-  --bg:#eef4f2; --bg2:#e2edea; --surface:#ffffff; --ink:#0b1c22; --muted:#3d5560;
-  --teal:#0a7d6c; --teal-bright:#0ba888; --highlight:#2dd4bf; --cyan:#0891b2;
-  --coral:var(--accent); --amber:#b97d0a; --gold:#f5a623;
-  --accent:#c74416; --accent-hover:#a8370f;
-  --hero1:#0b2b33; --hero2:#07332c;
-  --radius:22px; --shadow:0 24px 60px rgba(8,47,44,.16);
-  --wrap:1140px;
-}
-*{box-sizing:border-box}
-html{scroll-behavior:smooth}
-body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;background:var(--bg);color:var(--ink);line-height:1.65;font-size:16px}
-h1,h2,h3{letter-spacing:-.02em;line-height:1.12;margin:0 0 12px}
-h1{font-size:clamp(34px,5vw,54px);font-weight:800}
-h2{font-size:clamp(26px,3.4vw,36px);font-weight:800}
-h3{font-size:20px;font-weight:700}
-p{margin:0 0 14px;color:var(--muted)}
-a{color:var(--teal)}
-:focus-visible{outline:3px solid var(--teal-bright);outline-offset:2px}
-.wrap{max-width:var(--wrap);margin:0 auto;padding:0 20px}
-section{padding:72px 0}
-.mono{font-family:ui-monospace,"SF Mono",Menlo,Consolas,monospace}
-.eyebrow{font-family:ui-monospace,Menlo,Consolas,monospace;text-transform:uppercase;letter-spacing:.12em;font-size:12px;color:var(--teal);font-weight:700;margin-bottom:10px}
-.skip{position:absolute;left:12px;top:-60px;background:#fff;padding:10px 14px;border-radius:8px;font-weight:700;z-index:99}
-.skip:focus{top:12px}
-.preview-bar{background:#fff8e6;border-bottom:1px solid #f0d9a0;color:#5c4a12;font-size:14px;text-align:center;padding:10px 16px}
-.preview-bar b{color:#3d2f00}
-header.nav{position:sticky;top:0;z-index:50;background:rgba(238,244,242,.88);backdrop-filter:blur(12px);border-bottom:1px solid rgba(11,28,34,.08)}
-.nav-in{max-width:var(--wrap);margin:0 auto;padding:14px 20px;display:flex;align-items:center;gap:18px;flex-wrap:wrap}
-.logo{font-weight:800;font-size:18px;color:var(--ink);text-decoration:none}
-.logo span{color:var(--teal)}
-.nav-links{display:flex;gap:18px;flex-wrap:wrap;margin-left:auto}
-.nav-links a{color:var(--muted);text-decoration:none;font-size:14px;font-weight:600}
-.nav-links a:hover{color:var(--ink)}
-.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:12px 22px;border-radius:14px;font-weight:700;font-size:15px;text-decoration:none;border:0;cursor:pointer;transition:transform .12s ease}
-.btn:active{transform:scale(.98)}
-.btn-teal{background:var(--teal-bright);color:#fff}
-.btn-teal:hover{background:var(--teal)}
-.btn-ghost{background:transparent;color:#fff;border:1.5px solid rgba(255,255,255,.4)}
-.btn-dark{background:var(--ink);color:#fff}
-.btn-accent{background:var(--accent);color:#fff}
-.btn-accent:hover{background:var(--accent-hover)}
-.hero{background:linear-gradient(135deg,var(--hero1),var(--hero2));color:#fff;padding:72px 0 80px;position:relative;overflow:hidden}
-.hero::before{content:"";position:absolute;inset:0;background-image:linear-gradient(rgba(45,212,191,.07) 1px,transparent 1px),linear-gradient(90deg,rgba(45,212,191,.07) 1px,transparent 1px);background-size:44px 44px;pointer-events:none}
-.hero::after{content:"";position:absolute;width:520px;height:520px;border-radius:50%;background:radial-gradient(circle,rgba(45,212,191,.28),transparent 65%);top:-160px;right:-80px;pointer-events:none}
-.hero-grid{position:relative;display:grid;grid-template-columns:1.05fr .95fr;gap:48px;align-items:center}
-.badge{display:inline-flex;align-items:center;gap:8px;background:rgba(45,212,191,.14);border:1px solid rgba(45,212,191,.4);color:var(--highlight);border-radius:999px;padding:8px 14px;font-size:13px;font-weight:700;margin-bottom:18px}
-.badge .dot{width:8px;height:8px;border-radius:50%;background:var(--highlight);animation:pulse 2s infinite}
-@keyframes pulse{0%,100%{opacity:1}50%{opacity:.35}}
-.hero h1{color:#fff}
-.hero h1 em{font-style:normal;color:var(--highlight)}
-.hero p.lede{color:rgba(255,255,255,.82);font-size:18px}
-.hero-cta{display:flex;gap:12px;flex-wrap:wrap;margin:22px 0}
-.hero-facts{display:flex;gap:24px;flex-wrap:wrap;font-family:ui-monospace,Menlo,Consolas,monospace;font-size:14px;color:rgba(255,255,255,.85)}
-.hero-facts b{color:#fff;font-size:18px;display:block}
-.stars{color:var(--gold)}
-.alt{background:var(--bg2)}
-.card{background:var(--surface);border-radius:var(--radius);padding:26px;box-shadow:0 10px 30px rgba(8,47,44,.07)}
-.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
-.grid2{display:grid;grid-template-columns:repeat(2,1fr);gap:20px}
-.tag{font-family:ui-monospace,Menlo,Consolas,monospace;text-transform:uppercase;letter-spacing:.1em;font-size:11px;color:var(--teal);font-weight:700}
-.pill{display:inline-flex;padding:9px 16px;border-radius:999px;border:1.5px solid #cbd8d3;background:#fff;font-weight:700;font-size:14px;cursor:pointer;color:var(--muted)}
-.pill[aria-pressed="true"]{background:var(--teal);border-color:var(--teal);color:#fff}
-.pill-row{display:flex;gap:10px;flex-wrap:wrap;margin:14px 0}
-.fine{font-size:13px;color:var(--muted)}
-.calc{background:var(--ink);color:#fff;border-radius:var(--radius);padding:28px}
-.calc .big{font-family:ui-monospace,Menlo,Consolas,monospace;font-size:clamp(26px,4vw,36px);font-weight:700;color:var(--highlight);line-height:1.15}
-.calc label{display:block;font-weight:700;margin:16px 0 6px}
-.calc input[type=range]{width:100%;accent-color:var(--teal-bright)}
-.calc .fine{color:rgba(255,255,255,.6)}
-.calc input[type=number]{width:110px;padding:10px;border-radius:12px;border:1.5px solid #cbd8d3;font:inherit}
-.check{list-style:none;padding:0;margin:16px 0}
-.check li{padding:6px 0 6px 28px;position:relative;color:var(--muted)}
-.check li::before{content:"✓";position:absolute;left:0;color:var(--teal);font-weight:800}
-.placeholder{border:2px dashed #9db8b0;border-radius:16px;padding:32px 20px;text-align:center;color:var(--muted);background:#f7faf9}
-.placeholder b{color:var(--ink)}
-input,select,textarea{width:100%;padding:12px;border-radius:12px;border:1.5px solid #cbd8d3;font:inherit;margin:6px 0 12px;background:#fff;color:var(--ink)}
-textarea{min-height:90px;resize:vertical}
-label{font-weight:700}
-.final{background:linear-gradient(135deg,var(--hero1),var(--hero2));color:#fff;text-align:center}
-.final h2{color:#fff}
-.final p{color:rgba(255,255,255,.8)}
-footer{padding:36px 0 48px;font-size:14px;color:var(--muted)}
-footer a{margin-right:14px;color:var(--muted)}
-.demo-note{background:#fff8e6;border:1px solid #f0d9a0;border-radius:12px;padding:14px 16px;font-size:14px}
-.demo-note b{color:var(--ink)}
-@media (max-width:900px){
-  .hero-grid{grid-template-columns:1fr}
-  .grid3,.grid2{grid-template-columns:1fr}
-  section{padding:56px 0}
-}
-@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto}}
-</style>
-</head>
-<body>
-<a class="skip" href="#main">Skip to main content</a>
-<div class="preview-bar"><b>Free concept preview by Clearpage Studio</b> — sample, not the business's official website. KleenPro Hawaii has not endorsed this preview.</div>
-<header class="nav"><div class="nav-in">
-  <a class="logo" href="#top">KleenPro &lt;span&gt;Hawaii&lt;/span&gt;</a>
-  <nav class="nav-links" aria-label="Main">
-    <a href="#services">Services</a><a href="#reviews">Reviews</a><a href="#quote">Get a Quote</a>
-  </nav>
-  <a class="btn btn-teal" href="tel:+18086796873" style="min-height:44px;padding:10px 18px">(808) 679-6873</a>
-</div></header>
-<main id="main" tabindex="-1">
-<section class="hero" id="top" style="padding-top:64px"><div class="wrap hero-grid">
-  <div>
-    <span class="badge"><span class="dot"></span>IICRC-certified · Serving Oahu since 2008 · 500+ happy customers</span>
-    <h1>Carpet, upholstery, move-out &amp; commercial <em style='font-style:normal;color:var(--highlight)'>cleaning across Honolulu &amp; Oahu.</em></h1>
-    <p class="lede">IICRC-certified, serving Oahu since 2008, with 15+ years’ combined experience and 500+ happy customers. Hot-water extraction, with most carpets dry in 3–6 hours.</p>
-    <div class="hero-cta">
-      <a class="btn btn-accent" href="#quote">Get an instant quote →</a>
-      <a class="btn btn-ghost" href="tel:+18086796873">Call (808) 679-6873</a>
-    </div>
-    <div class="hero-facts"><div><b>From $175</b>carpet cleaning, 2 rooms</div><div><b>3–6 hours</b>most carpets dry</div><div><b>500+</b>happy customers</div></div>
-  </div>
-  <div><div class="calc"><p class="tag" style="color:var(--highlight)">Carpet cleaning from $175 for 2 rooms</p><h2 style="color:#fff;font-size:24px">How many rooms?</h2><div class="pill-row" id="pickRow"><button class="pill" type="button" aria-pressed="true" data-text="2 rooms — carpet cleaning from $175." onclick="pickOpt(this)">2 rooms — from $175</button><button class="pill" type="button" aria-pressed="false" data-text="3–4 rooms — ask for your flat-rate quote in the form." onclick="pickOpt(this)">3–4 rooms</button><button class="pill" type="button" aria-pressed="false" data-text="Whole home or commercial — ask for your quote in the form." onclick="pickOpt(this)">Whole home / commercial</button><button class="pill" type="button" aria-pressed="false" data-text="Vacation rental — the dedicated Airbnb / VRBO package." onclick="pickOpt(this)">Vacation rental</button></div><p class="big" id="pickOut" style="font-size:20px">2 rooms — carpet cleaning from $175.</p><p class="fine">Pick an option above — the summary updates here. Your exact price comes from the business, not from this demo picker.</p><a class="btn btn-accent" href="#quote" style="width:100%;margin-top:10px">Get my quote →</a></div></div>
+*{box-sizing:border-box}body{margin:0;font-family:system-ui,-apple-system,'Segoe UI',Roboto,Arial,sans-serif;background:#0f2a43;color:#eaf3f8;line-height:1.65;font-size:16px}
+h1,h2,h3{line-height:1.15;margin:0 0 12px;color:#fff}p{margin:0 0 14px;color:#cfe0ea}
+.bar{background:#ffe9a8;color:#3d2f00;font-size:14px;text-align:center;padding:12px 16px;line-height:1.5}.bar a{color:#3d2f00}
+.wrap{max-width:1080px;margin:0 auto;padding:0 20px}
+header{display:flex;justify-content:space-between;align-items:center;gap:14px;flex-wrap:wrap;padding:18px 0}
+.logo{font-weight:800;font-size:20px;color:#fff;text-decoration:none}.logo span{color:#5fd3c0}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:13px 24px;border-radius:999px;font-weight:700;font-size:16px;text-decoration:none;border:0;cursor:pointer}
+.btn-aqua{background:#2ec4a8;color:#06231d}.btn-aqua:hover{background:#5fd3c0}
+.btn-ghost{background:transparent;color:#fff;border:2px solid #5fd3c0}
+.hero{padding:56px 0 40px;text-align:center}
+.hero .tag{display:inline-block;background:#123c5c;border:1px solid #2e6a8f;color:#9fd8e8;border-radius:999px;padding:8px 16px;font-size:13px;font-weight:700;letter-spacing:.08em;text-transform:uppercase}
+.hero h1{font-size:clamp(38px,6vw,64px);margin:18px 0 10px}
+.hero h1 em{color:#5fd3c0;font-style:normal}
+.hero p{font-size:19px;max-width:640px;margin:0 auto 22px}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin:34px 0}
+.stats div{background:#123c5c;border:1px solid #1e5578;border-radius:14px;padding:18px}
+.stats b{display:block;font-size:30px;color:#5fd3c0}.stats span{font-size:13px;color:#cfe0ea}
+section{padding:44px 0}
+.light{background:#f2f7f9;color:#12242e;border-radius:24px 24px 0 0;padding:44px 0 0}
+.light h2,.light h3{color:#0f2a43}.light p{color:#3d5560}
+.gauge-card{background:#fff;border:1px solid #d4e2e8;border-radius:18px;padding:26px;box-shadow:0 12px 30px rgba(15,42,67,.12)}
+.gauge-card label{font-weight:700;display:block;margin:14px 0 6px;color:#0f2a43}
+input[type=range]{width:100%;min-height:48px;accent-color:#0a7d6c}
+.gauge{height:22px;background:#e2edea;border-radius:999px;overflow:hidden;margin:10px 0}
+.gauge i{display:block;height:100%;background:linear-gradient(90deg,#2ec4a8,#0a7d6c);width:40%}
+#dryOut{font-size:18px;font-weight:700;color:#0f2a43}
+.price-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:20px}
+.price-grid article{background:#fff;border:1px solid #d4e2e8;border-radius:16px;padding:22px}
+.price-grid .price{font-size:30px;font-weight:800;color:#0a7d6c}
+.price-grid .hot{border:2px solid #0a7d6c}
+.svc{display:grid;grid-template-columns:repeat(2,1fr);gap:14px}
+.svc div{background:#fff;border:1px solid #d4e2e8;border-radius:14px;padding:18px}
+.svc h3{font-size:18px}.svc p{margin:0}
+.dark-foot{background:#0b1f31;padding:40px 0 0}
+.dark-foot p{color:#cfe0ea}.dark-foot a{color:#5fd3c0}
+.footbar{background:#ffe9a8;color:#3d2f00;font-size:14px;padding:14px 16px;text-align:center;line-height:1.5}.footbar a{color:#3d2f00}
+@media(max-width:640px){.stats{grid-template-columns:repeat(2,1fr)}.price-grid,.svc{grid-template-columns:1fr}}
+</style></head><body>
+<div class="bar"><b>SAMPLE CONCEPT</b> — Free website concept by Clearpage Studio. Not KleenPro Hawaii's official website; KleenPro Hawaii has not endorsed this preview. Built from public information. Removal: <a href="mailto:clearpageoahu@gmail.com">clearpageoahu@gmail.com</a>.</div>
+<div class="wrap">
+<header><a class="logo" href="#top">KLEEN<span>PRO</span> HAWAII</a><a class="btn btn-aqua" href="tel:+18086796873">Call (808) 679-6873</a></header>
+<div class="hero" id="top"><span class="tag">IICRC-certified &middot; Serving Oahu since 2008</span>
+<h1>Carpets clean.<br><em>Dry in 3&ndash;6 hours.</em></h1>
+<p>Hot-water extraction carpet cleaning across Honolulu and Oahu — with 500+ happy customers and 15+ years' combined experience.</p>
+<p><a class="btn btn-aqua" href="tel:+18086796873">Get an instant quote</a> &nbsp;<a class="btn btn-ghost" href="mailto:kleenprollc@gmail.com">Email us</a></p>
+<div class="stats"><div><b>2008</b><span>Serving Oahu since</span></div><div><b>500+</b><span>Happy customers</span></div><div><b>3&ndash;6 hrs</b><span>Typical dry time</span></div><div><b>$175</b><span>Carpet cleaning from, 2 rooms</span></div></div>
+</div></div>
+<div class="light"><div class="wrap">
+<section><h2>How fast will it dry?</h2><p>Move the slider to your room count. Dry time is based on KleenPro's published 3&ndash;6 hour range for hot-water extraction.</p>
+<div class="gauge-card"><label for="rooms">Rooms to clean: <span id="roomN">2</span></label>
+<input type="range" id="rooms" min="1" max="8" value="2" oninput="dry()">
+<div class="gauge"><i id="bar"></i></div>
+<p id="dryOut">2 rooms — most carpets dry in about 3&ndash;4 hours.</p>
+<p style="font-size:13px">Sample estimate only. Your exact dry time depends on carpet, airflow and weather — KleenPro confirms it on the day.</p></div></section>
+<section><h2>Flat-rate pricing</h2><div class="price-grid">
+<article class="hot"><h3>Carpet cleaning</h3><p class="price">From $175</p><p>2 rooms, hot-water extraction. Most carpets dry in 3&ndash;6 hours.</p></article>
+<article><h3>Upholstery &amp; mattress</h3><p class="price">Ask for a quote</p><p>Sofas, chairs and mattresses cleaned in your home.</p></article>
+<article><h3>Vacation rentals</h3><p class="price">Ask for a quote</p><p>A dedicated package for Airbnb and VRBO hosts.</p></article>
+</div><p style="font-size:14px;margin-top:14px">Prices shown are as published by KleenPro Hawaii. Contact them to confirm your exact price.</p></section>
+<section><h2>What we clean</h2><div class="svc">
+<div><h3>Carpet</h3><p>Hot-water extraction, the deep-clean method for Oahu homes.</p></div>
+<div><h3>Upholstery &amp; mattress</h3><p>Furniture and mattresses, cleaned where they sit.</p></div>
+<div><h3>Area rugs</h3><p>Rugs cleaned with care for their material and weave.</p></div>
+<div><h3>Move-out cleaning</h3><p>Cleaning to hand a home back in good shape.</p></div>
+<div><h3>Commercial</h3><p>Offices and commercial spaces across Oahu.</p></div>
+<div><h3>Vacation rentals</h3><p>Turnover cleaning for Airbnb and VRBO hosts.</p></div>
 </div></section>
-<section id="services"><div class="wrap">
-  <p class="eyebrow">Services</p>
-  <h2>Carpet, upholstery, rugs, and more.</h2>
-  <p>Flat-rate pricing, and a dedicated package for vacation-rental hosts.</p>
-  <div class="grid3" style="margin-top:20px"><div class="card"><h3>Carpet cleaning</h3><p>Carpet cleaning from $175 for 2 rooms, hot-water extraction.</p></div><div class="card"><h3>Upholstery &amp; mattress</h3><p>Upholstery and mattress cleaning.</p></div><div class="card"><h3>Area rugs</h3><p>Area rug cleaning.</p></div><div class="card"><h3>Move-out cleaning</h3><p>Move-out cleaning.</p></div><div class="card"><h3>Commercial cleaning</h3><p>Commercial cleaning.</p></div><div class="card"><h3>Vacation-rental package</h3><p>A dedicated vacation-rental package for Airbnb and VRBO hosts.</p></div></div>
-</div></section>
-<section><div class="wrap"><p class="eyebrow">About</p><h2>IICRC-certified, since 2008.</h2><p>KleenPro Hawaii is IICRC-certified, serving Oahu since 2008, with 15+ years’ combined experience and 500+ happy customers. Hot-water extraction, with most carpets dry in 3–6 hours.</p></div></section>
-<section class="alt"><div class="wrap"><p class="eyebrow">Service area</p><h2>Where we work.</h2><p>Serving all of Oahu.</p><div class="pill-row" style="margin-top:16px"><span class="pill" style="cursor:default">Honolulu</span><span class="pill" style="cursor:default">Waikiki</span><span class="pill" style="cursor:default">Kailua</span><span class="pill" style="cursor:default">North Shore</span><span class="pill" style="cursor:default">Ko Olina</span><span class="pill" style="cursor:default">Kapolei</span><span class="pill" style="cursor:default">Pearl City</span></div></div></section>
-<section id="reviews"><div class="wrap"><p class="eyebrow">Reviews</p><h2>What customers say.</h2><div class="placeholder" style="margin-top:20px"><b>Review highlights go here.</b><p style="margin:10px 0 0">Space reserved for the business’s real reviews, added with their approval. No sample quotes are shown — only verified facts from the business are used elsewhere on this page.</p></div></div></section>
-
-<section id="quote"><div class="wrap">
-  <p class="eyebrow">Get a quote</p>
-  <h2>Get an instant quote.</h2>
-  <p>Tell us how many rooms, and whether it’s a home, a move-out or a vacation rental.</p>
-  <div class="grid2" style="margin-top:20px;align-items:start">
-    <form class="card" id="quoteForm" onsubmit="return submitQuote(event)">
-      <label for="qName">Name</label>
-      <input id="qName" name="name" type="text" autocomplete="name" required>
-      <label for="qPhone">Phone</label>
-      <input id="qPhone" name="phone" type="tel" autocomplete="tel" required>
-      <label for="qEmail">Email</label>
-      <input id="qEmail" name="email" type="email" autocomplete="email">
-      <label for="qArea">Area / town on Oahu</label>
-      <input id="qArea" name="area" type="text" placeholder="e.g. Honolulu, Kailua, Ewa Beach">
-      <label for="qType">What do you need?</label>
-      <select id="qType" name="type"><option>Carpet cleaning — 2 rooms</option><option>Carpet cleaning — more rooms</option><option>Upholstery / mattress</option><option>Area rugs</option><option>Move-out cleaning</option><option>Commercial cleaning</option><option>Vacation-rental package</option></select>
-      <label for="qNotes">Tell us a little more</label>
-      <textarea id="qNotes" name="notes" placeholder="Anything that helps us quote the job — size, timing, photos you can send later."></textarea>
-      <p class="fine">In the live site, this form goes straight to KleenPro Hawaii.</p>
-      <button class="btn btn-accent" type="submit" style="width:100%">Get an instant quote →</button>
-      <p class="fine" id="formOut" style="margin-top:12px">Demo form — this preview sends nothing.</p>
-    </form>
-    <div>
-      <div class="card">
-        <h3>Prefer to call or email?</h3>
-        <p><b>Phone:</b> <a href="tel:+18086796873">(808) 679-6873</a><br>
-        <b>Email:</b> <a href="mailto:kleenprollc@gmail.com">kleenprollc@gmail.com</a><br>
-        <b>Website:</b> <a href="https://kleenprohawaii.com">kleenprohawaii.com</a><br><b>Location:</b> 801 South St, Honolulu, HI 96813</p>
-        <p class="fine">Most carpets dry in 3–6 hours.</p>
-      </div>
-      <div class="card" style="margin-top:20px">
-        <h3>Good to know</h3>
-        <ul class="check"><li>IICRC-certified</li><li>Serving Oahu since 2008</li><li>15+ years’ combined experience</li><li>500+ happy customers</li><li>Hot-water extraction</li><li>Carpet cleaning from $175 for 2 rooms</li></ul>
-      </div>
-    </div>
-  </div>
-</div></section>
-<section class="final"><div class="wrap">
-  <h2>Clean carpets, dry in hours.</h2>
-  <p>Get an instant quote from KleenPro Hawaii.</p>
-  <div style="display:flex;gap:12px;flex-wrap:wrap;justify-content:center;margin-top:22px">
-    <a class="btn btn-accent" href="#quote">Get an instant quote →</a>
-    <a class="btn btn-ghost" href="tel:+18086796873">Call (808) 679-6873</a>
-  </div>
-</div></section>
-</main>
-<footer><div class="wrap">
-  <div class="demo-note" style="margin-bottom:24px">
-    <b>Free concept preview by Clearpage Studio</b> — sample, not the business's official website. KleenPro Hawaii has not endorsed this preview. Built from public information. If you own this business and want this preview removed, email <a href="mailto:clearpageoahu@gmail.com?subject=Remove%20my%20preview">clearpageoahu@gmail.com</a> — removal usually within 2 business days.
-  </div>
-  <p>KleenPro Hawaii · 801 South St, Honolulu, HI 96813 · <a href="tel:+18086796873">(808) 679-6873</a> · <a href="mailto:kleenprollc@gmail.com">kleenprollc@gmail.com</a> · <a href="https://kleenprohawaii.com">kleenprohawaii.com</a></p>
-  <p>Concept preview built by Clearpage Studio, Ewa Beach, Oahu · <a href="mailto:clearpageoahu@gmail.com">clearpageoahu@gmail.com</a> · (808) 209-0779</p>
-</div></footer>
+</div></div>
+<div class="dark-foot"><div class="wrap"><section style="padding-top:10px"><h2>Book your clean</h2>
+<p>801 South St, Honolulu, HI 96813 &middot; Serving all of Oahu — Honolulu, Waikiki, Kailua, North Shore, Ko Olina, Kapolei, Pearl City.</p>
+<p><a class="btn btn-aqua" href="tel:+18086796873">Call (808) 679-6873</a> &nbsp;<a class="btn btn-ghost" href="mailto:kleenprollc@gmail.com">kleenprollc@gmail.com</a></p>
+<p>Website: kleenprohawaii.com</p></section></div>
+<div class="footbar"><b>SAMPLE CONCEPT</b> — Free website concept by Clearpage Studio, not KleenPro Hawaii's official website. KleenPro Hawaii has not endorsed this preview. Removal: <a href="mailto:clearpageoahu@gmail.com">clearpageoahu@gmail.com</a>. Concept by Clearpage Studio, Ewa Beach — (808) 209-0779.</div></div>
 <script>
-function submitQuote(e){e.preventDefault();document.getElementById('formOut').innerHTML='✓ <b>Demo only — nothing was sent.</b> In the live site, this form goes to KleenPro Hawaii.';return false;}
-
-function pickOpt(btn){document.querySelectorAll('#pickRow .pill').forEach(function(p){p.setAttribute('aria-pressed','false');});btn.setAttribute('aria-pressed','true');document.getElementById('pickOut').textContent=btn.getAttribute('data-text');}
-
-</script>
-</body>
-</html>
+function dry(){var n=+document.getElementById('rooms').value;document.getElementById('roomN').textContent=n;
+document.getElementById('bar').style.width=(20+n*10)+'%';
+var t=n<=2?'about 3–4 hours':n<=4?'about 4–5 hours':'about 5–6 hours';
+document.getElementById('dryOut').textContent=n+(n===1?' room':' rooms')+' — most carpets dry in '+t+'.';}
+</script></body></html>

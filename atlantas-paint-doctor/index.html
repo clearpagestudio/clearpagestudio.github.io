@@ -1,284 +1,78 @@
 <!DOCTYPE html>
-<html lang="en">
-<head>
-<meta charset="utf-8">
+<html lang="en"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex">
-<meta name="description" content="Atlanta&#x27;s Paint Doctor — Suwanee, GA. Free concept preview by Clearpage Studio.">
-<title>Atlanta&#x27;s Paint Doctor — Suwanee, GA | Free concept preview</title>
+<meta name="description" content="Atlanta's Paint Doctor — serving North Atlanta for 25 years. 4.9 across 82 Google reviews, A+ BBB, 1-year workmanship warranty. Free concept preview by Clearpage Studio.">
+<title>Atlanta's Paint Doctor — Suwanee, GA | Free concept preview</title>
 <style>
-:root{
-  --bg:#eef4f2; --bg2:#e2edea; --surface:#ffffff; --ink:#0b1c22; --muted:#3d5560;
-  --teal:#0a7d6c; --teal-bright:#0ba888; --highlight:#2dd4bf; --cyan:#0891b2;
-  --coral:var(--accent); --amber:#b97d0a; --gold:#f5a623;
-  --accent:#c74416; --accent-hover:#a8370f;
-  --hero1:#0b2b33; --hero2:#07332c;
-  --radius:22px; --shadow:0 24px 60px rgba(8,47,44,.16);
-  --wrap:1140px;
-}
-*{box-sizing:border-box}
-html{scroll-behavior:smooth}
-body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;background:var(--bg);color:var(--ink);line-height:1.65;font-size:16px}
-h1,h2,h3{letter-spacing:-.02em;line-height:1.12;margin:0 0 12px}
-h1{font-size:clamp(34px,5vw,54px);font-weight:800}
-h2{font-size:clamp(26px,3.4vw,36px);font-weight:800}
-h3{font-size:20px;font-weight:700}
-p{margin:0 0 14px;color:var(--muted)}
-a{color:var(--teal)}
-:focus-visible{outline:3px solid var(--teal-bright);outline-offset:2px}
-.wrap{max-width:var(--wrap);margin:0 auto;padding:0 20px}
-section{padding:72px 0}
-.mono{font-family:ui-monospace,"SF Mono",Menlo,Consolas,monospace}
-.eyebrow{font-family:ui-monospace,Menlo,Consolas,monospace;text-transform:uppercase;letter-spacing:.12em;font-size:12px;color:var(--teal);font-weight:700;margin-bottom:10px}
-.skip{position:absolute;left:12px;top:-60px;background:#fff;padding:10px 14px;border-radius:8px;font-weight:700;z-index:99}
-.skip:focus{top:12px}
-.preview-bar{background:#fff8e6;border-bottom:1px solid #f0d9a0;color:#5c4a12;font-size:14px;text-align:center;padding:10px 16px}
-.preview-bar b{color:#3d2f00}
-header.nav{position:sticky;top:0;z-index:50;background:rgba(238,244,242,.88);backdrop-filter:blur(12px);border-bottom:1px solid rgba(11,28,34,.08)}
-.nav-in{max-width:var(--wrap);margin:0 auto;padding:14px 20px;display:flex;align-items:center;gap:18px;flex-wrap:wrap}
-.logo{font-weight:800;font-size:18px;color:var(--ink);text-decoration:none}
-.logo span{color:var(--teal)}
-.nav-links{display:flex;gap:18px;flex-wrap:wrap;margin-left:auto}
-.nav-links a{color:var(--muted);text-decoration:none;font-size:14px;font-weight:600}
-.nav-links a:hover{color:var(--ink)}
-.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:12px 22px;border-radius:14px;font-weight:700;font-size:15px;text-decoration:none;border:0;cursor:pointer;transition:transform .12s ease}
-.btn:active{transform:scale(.98)}
-.btn-teal{background:var(--teal-bright);color:#fff}
-.btn-teal:hover{background:var(--teal)}
-.btn-ghost{background:transparent;color:#fff;border:1.5px solid rgba(255,255,255,.4)}
-.btn-dark{background:var(--ink);color:#fff}
-.btn-accent{background:var(--accent);color:#fff}
-.btn-accent:hover{background:var(--accent-hover)}
-.hero{background:linear-gradient(135deg,var(--hero1),var(--hero2));color:#fff;padding:72px 0 80px;position:relative;overflow:hidden}
-.hero::before{content:"";position:absolute;inset:0;background-image:linear-gradient(rgba(45,212,191,.07) 1px,transparent 1px),linear-gradient(90deg,rgba(45,212,191,.07) 1px,transparent 1px);background-size:44px 44px;pointer-events:none}
-.hero::after{content:"";position:absolute;width:520px;height:520px;border-radius:50%;background:radial-gradient(circle,rgba(45,212,191,.28),transparent 65%);top:-160px;right:-80px;pointer-events:none}
-.hero-grid{position:relative;display:grid;grid-template-columns:1.05fr .95fr;gap:48px;align-items:center}
-.badge{display:inline-flex;align-items:center;gap:8px;background:rgba(45,212,191,.14);border:1px solid rgba(45,212,191,.4);color:var(--highlight);border-radius:999px;padding:8px 14px;font-size:13px;font-weight:700;margin-bottom:18px}
-.badge .dot{width:8px;height:8px;border-radius:50%;background:var(--highlight);animation:pulse 2s infinite}
-@keyframes pulse{0%,100%{opacity:1}50%{opacity:.35}}
-.hero h1{color:#fff}
-.hero h1 em{font-style:normal;color:var(--highlight)}
-.hero p.lede{color:rgba(255,255,255,.82);font-size:18px}
-.hero-cta{display:flex;gap:12px;flex-wrap:wrap;margin:22px 0}
-.hero-facts{display:flex;gap:24px;flex-wrap:wrap;font-family:ui-monospace,Menlo,Consolas,monospace;font-size:14px;color:rgba(255,255,255,.85)}
-.hero-facts b{color:#fff;font-size:18px;display:block}
-.stars{color:var(--gold)}
-.alt{background:var(--bg2)}
-.card{background:var(--surface);border-radius:var(--radius);padding:26px;box-shadow:0 10px 30px rgba(8,47,44,.07)}
-.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
-.grid2{display:grid;grid-template-columns:repeat(2,1fr);gap:20px}
-.tag{font-family:ui-monospace,Menlo,Consolas,monospace;text-transform:uppercase;letter-spacing:.1em;font-size:11px;color:var(--teal);font-weight:700}
-.pill{display:inline-flex;padding:9px 16px;border-radius:999px;border:1.5px solid #cbd8d3;background:#fff;font-weight:700;font-size:14px;cursor:pointer;color:var(--muted)}
-.pill[aria-pressed="true"]{background:var(--teal);border-color:var(--teal);color:#fff}
-.pill-row{display:flex;gap:10px;flex-wrap:wrap;margin:14px 0}
-.fine{font-size:13px;color:var(--muted)}
-.calc{background:var(--ink);color:#fff;border-radius:var(--radius);padding:28px}
-.calc .big{font-family:ui-monospace,Menlo,Consolas,monospace;font-size:clamp(26px,4vw,36px);font-weight:700;color:var(--highlight);line-height:1.15}
-.calc label{display:block;font-weight:700;margin:16px 0 6px}
-.calc input[type=range]{width:100%;accent-color:var(--teal-bright)}
-.calc .fine{color:rgba(255,255,255,.6)}
-.calc input[type=number]{width:110px;padding:10px;border-radius:12px;border:1.5px solid #cbd8d3;font:inherit}
-.check{list-style:none;padding:0;margin:16px 0}
-.check li{padding:6px 0 6px 28px;position:relative;color:var(--muted)}
-.check li::before{content:"✓";position:absolute;left:0;color:var(--teal);font-weight:800}
-.placeholder{border:2px dashed #9db8b0;border-radius:16px;padding:32px 20px;text-align:center;color:var(--muted);background:#f7faf9}
-.placeholder b{color:var(--ink)}
-input,select,textarea{width:100%;padding:12px;border-radius:12px;border:1.5px solid #cbd8d3;font:inherit;margin:6px 0 12px;background:#fff;color:var(--ink)}
-textarea{min-height:90px;resize:vertical}
-label{font-weight:700}
-.final{background:linear-gradient(135deg,var(--hero1),var(--hero2));color:#fff;text-align:center}
-.final h2{color:#fff}
-.final p{color:rgba(255,255,255,.8)}
-footer{padding:36px 0 48px;font-size:14px;color:var(--muted)}
-footer a{margin-right:14px;color:var(--muted)}
-.demo-note{background:#fff8e6;border:1px solid #f0d9a0;border-radius:12px;padding:14px 16px;font-size:14px}
-.demo-note b{color:var(--ink)}
-@media (max-width:900px){
-  .hero-grid{grid-template-columns:1fr}
-  .grid3,.grid2{grid-template-columns:1fr}
-  section{padding:56px 0}
-}
-@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto}}
-</style>
-</head>
-<body>
-<a class="skip" href="#main">Skip to main content</a>
-<div class="preview-bar"><b>Free concept preview by Clearpage Studio</b> — sample, not the business's official website. Atlanta&#x27;s Paint Doctor has not endorsed this preview.</div>
-<header class="nav"><div class="nav-in">
-  <a class="logo" href="#top">Atlanta&#x27;s Paint Doctor</a>
-  <nav class="nav-links" aria-label="Main">
-    <a href="#services">Services</a><a href="#reviews">Reviews</a><a href="#gallery">Before &amp; After</a><a href="#quote">Get a Quote</a>
-  </nav>
-  <a class="btn btn-teal" href="tel:+17707583353" style="min-height:44px;padding:10px 18px">(770) 758-3353</a>
-</div></header>
-
-<main id="main" tabindex="-1">
-<!-- HERO -->
-<section class="hero" id="top" style="padding-top:64px"><div class="wrap hero-grid">
-  <div>
-    <span class="badge"><span class="dot"></span>North Atlanta for 25 years · 4.9 ★ across 82 Google reviews · A+ BBB</span>
-    <h1>North Atlanta's Paint Doctor <em>for 25 years.</em></h1>
-    <p class="lede">Locally owned by Archie Farentino Deese, serving North Atlanta for 25 years with five crews and an eight-person office team. Every job follows the same documented process, backed by a 1-year workmanship warranty. Rated 4.9 across 82 Google reviews, with an A+ BBB rating.</p>
-    <div class="hero-cta">
-      <a class="btn btn-accent" href="#quote">Get my free estimate →</a>
-      <a class="btn btn-ghost" href="tel:+17707583353">Call (770) 758-3353</a>
-    </div>
-    <div class="hero-facts">
-      <div><b><b><span class="stars">★★★★★</span> 4.9</b></b>82 Google reviews</div>
-      <div><b><b>25 years</b></b>serving North Atlanta</div>
-      <div><b><b>A+ BBB</b></b>rating</div>
-    </div>
-  </div>
-  <div>
-    <div class="calc" id="estimator">
-      <p class="tag" style="color:var(--highlight)">Free estimate · what do you need?</p>
-      <h2 style="color:#fff;font-size:24px">Pick your project</h2>
-      <div class="pill-row" id="typeRow" role="group" aria-label="Project type">
-        <button class="pill" type="button" aria-pressed="true" data-type="Interior painting" onclick="pickService(this)">Interior painting</button>
-        <button class="pill" type="button" aria-pressed="false" data-type="Exterior painting" onclick="pickService(this)">Exterior painting</button>
-        <button class="pill" type="button" aria-pressed="false" data-type="Cabinet refinishing" onclick="pickService(this)">Cabinet refinishing</button>
-        <button class="pill" type="button" aria-pressed="false" data-type="Commercial painting" onclick="pickService(this)">Commercial painting</button>
-      </div>
-      <p class="big" id="estOut">Interior painting — free estimate, no pressure</p>
-      <p class="fine">Pick a project type and the quote form below fills itself in. No prices are shown here — your exact price comes from Paint Doctor after a look at your project.</p>
-      <a class="btn btn-accent" href="#quote" style="width:100%;margin-top:10px">Get my free estimate →</a>
-    </div>
-  </div>
+*{box-sizing:border-box}body{margin:0;font-family:'Courier New',monospace;background:#eef6f5;color:#14333a;line-height:1.65;font-size:16px}
+h1,h2,h3{line-height:1.2;margin:0 0 12px;color:#0f4c5c}
+p{margin:0 0 14px;color:#33474c}
+.bar{background:#fff3cd;border-bottom:2px solid #d9b64a;color:#4d3d00;font-size:14px;text-align:center;padding:12px 16px;font-family:system-ui,sans-serif;line-height:1.5}.bar a{color:#4d3d00}
+.wrap{max-width:980px;margin:0 auto;padding:0 20px}
+header{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;padding:16px 0}
+.logo{font-weight:700;font-size:20px;color:#0f4c5c;text-decoration:none}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:13px 24px;border-radius:8px;font-weight:700;font-size:16px;text-decoration:none;border:0;cursor:pointer;font-family:system-ui,sans-serif}
+.btn-doc{background:#0f4c5c;color:#fff}.btn-doc:hover{background:#0a3843}
+.btn-line{background:transparent;color:#0f4c5c;border:2px solid #0f4c5c}
+.hero{padding:40px 0}
+.chart{background:#fff;border:2px solid #0f4c5c;border-radius:6px;padding:28px;box-shadow:6px 6px 0 #0f4c5c}
+.chart .rx{font-size:13px;letter-spacing:.2em;text-transform:uppercase;color:#0f4c5c;font-weight:700;font-family:system-ui,sans-serif}
+.chart h1{font-size:clamp(34px,5.5vw,54px);font-family:'Courier New',monospace}
+.chart .vitals{display:flex;gap:12px;flex-wrap:wrap;margin:16px 0}
+.chart .vitals span{background:#eef6f5;border:1.5px solid #0f4c5c;border-radius:6px;padding:10px 14px;font-weight:700;font-size:14px;font-family:system-ui,sans-serif}
+section{padding:36px 0}
+.rxcard{background:#fff;border:2px dashed #0f4c5c;border-radius:6px;padding:26px}
+.rxcard h2{font-size:24px}
+.rxcard label{font-family:system-ui,sans-serif;font-weight:700;display:block;margin:14px 0 6px;color:#14333a}
+select{width:100%;min-height:48px;padding:10px 12px;font-size:16px;border:1.5px solid #0f4c5c;border-radius:6px;background:#fff;color:#14333a;font-family:system-ui,sans-serif}
+#rxOut{background:#eef6f5;border-radius:6px;padding:16px;margin-top:16px;font-family:system-ui,sans-serif;color:#14333a}
+.process{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.process article{background:#fff;border:1px solid #bcd8d4;border-radius:6px;padding:22px;text-align:center}
+.process .n{font-size:36px;font-weight:700;color:#0f4c5c}
+.svc{display:grid;grid-template-columns:repeat(2,1fr);gap:14px}
+.svc div{background:#fff;border:1px solid #bcd8d4;border-radius:6px;padding:20px}
+.svc h3{font-size:19px}.svc p{margin:0}
+footer{background:#0f4c5c;padding:36px 0 0}
+footer p,footer a{color:#eef6f5}
+.footbar{background:#fff3cd;color:#4d3d00;font-size:14px;padding:14px 16px;text-align:center;line-height:1.5;font-family:system-ui,sans-serif}.footbar a{color:#4d3d00}
+@media(max-width:640px){.process,.svc{grid-template-columns:1fr}}
+</style></head><body>
+<div class="bar"><b>SAMPLE CONCEPT</b> — Free website concept by Clearpage Studio. Not Atlanta's Paint Doctor's official website; Atlanta's Paint Doctor has not endorsed this preview. Built from public information. Removal: <a href="mailto:clearpageoahu@gmail.com">clearpageoahu@gmail.com</a>.</div>
+<div class="wrap">
+<header><a class="logo" href="#top">Atlanta's Paint Doctor</a><a class="btn btn-doc" href="tel:+17707583353">Call (770) 758-3353</a></header>
+<div class="hero"><div class="chart"><p class="rx">Patient: Your home &middot; Doctor: Archie Farentino Deese</p>
+<h1>North Atlanta's Paint Doctor for 25 years.</h1>
+<p>Locally owned by Archie Farentino Deese, serving North Atlanta for 25 years with five crews and an eight-person office team — every job on the same documented process, with a 1-year workmanship warranty.</p>
+<div class="vitals"><span>&#9733; 4.9 across 82 Google reviews</span><span>A+ BBB rating</span><span>1-year workmanship warranty</span></div>
+<p><a class="btn btn-doc" href="tel:+17707583353">Call (770) 758-3353</a> &nbsp;<a class="btn btn-line" href="mailto:customersupport@atlantaspaintdoctor.com">Email us</a></p>
+</div></div>
+<section><div class="rxcard"><h2>Get your prescription — in 30 seconds</h2><p>Pick what needs painting and we'll write up the plan. This is a guide to the Doctor's services — your exact estimate comes after a look at the job.</p>
+<label for="room">What needs painting?</label>
+<select id="room"><option>Interior rooms</option><option>Exterior of the house</option><option>Kitchen cabinets</option><option>Commercial space</option></select>
+<label for="cond">What's the condition?</label>
+<select id="cond"><option>Just needs a refresh</option><option>Peeling or worn paint</option><option>Colour change</option><option>New finish wanted</option></select>
+<button class="btn btn-doc" style="width:100%;margin-top:16px" onclick="rx()">Write my prescription</button>
+<div id="rxOut" hidden></div></div></section>
+<section><h2>The treatment plan — Estimate &rarr; Plan &rarr; Execute</h2><div class="process">
+<article><div class="n">1</div><h3>Estimate</h3><p>A clear estimate for the work, before anything starts.</p></article>
+<article><div class="n">2</div><h3>Plan</h3><p>Your job is planned on the same documented process used on every job.</p></article>
+<article><div class="n">3</div><h3>Execute</h3><p>Five crews do the work, backed by a 1-year workmanship warranty.</p></article>
 </div></section>
-
-<!-- HOW IT WORKS -->
-<section><div class="wrap">
-  <p class="eyebrow">How it works</p>
-  <h2>Three steps. No pressure.</h2>
-  <div class="grid3" style="margin-top:20px">
-    <div class="card"><p class="tag">Step 1</p><h3>Estimate</h3><p>A clear estimate for your project — interior, exterior, cabinets or commercial.</p></div>
-    <div class="card"><p class="tag">Step 2</p><h3>Plan</h3><p>Your job is planned on the same documented process used on every job.</p></div>
-    <div class="card"><p class="tag">Step 3</p><h3>Execute</h3><p>Five crews do the work, backed by a 1-year workmanship warranty.</p></div>
-  </div>
+<section><h2>What we paint</h2><div class="svc">
+<div><h3>Interior house painting</h3><p>Interior painting for homes across North Atlanta.</p></div>
+<div><h3>Exterior house painting</h3><p>Exterior painting for homes across North Atlanta.</p></div>
+<div><h3>Cabinet refinishing</h3><p>Cabinet refinishing for kitchens and baths.</p></div>
+<div><h3>Commercial painting</h3><p>Painting for commercial spaces.</p></div>
 </div></section>
-
-<!-- SERVICES -->
-<section id="services" class="alt"><div class="wrap">
-  <p class="eyebrow">Services</p>
-  <h2>What Paint Doctor does.</h2>
-  <p>Serving Buckhead · Brookhaven · Sandy Springs · Metro Atlanta.</p>
-  <div class="grid3" style="margin-top:20px">
-    <div class="card"><h3>Interior painting</h3><p>Interior house painting for homes across North Atlanta — careful prep, clean finish.</p><ul class="check"><li>Homes across Metro Atlanta</li><li>Documented process</li></ul></div>
-    <div class="card"><h3>Exterior painting</h3><p>Exterior house painting built to last, on the same documented process every time.</p><ul class="check"><li>Full prep & priming</li><li>1-year workmanship warranty</li></ul></div>
-    <div class="card"><h3>Cabinet refinishing</h3><p>Cabinets refinished for a like-new look, without the cost of replacing them.</p><ul class="check"><li>Smooth, durable finish</li><li>Kitchens & bathrooms</li></ul></div>
-    <div class="card"><h3>Commercial painting</h3><p>Commercial painting for businesses — planned around your hours, not ours.</p><ul class="check"><li>Offices & commercial spaces</li><li>Five crews available</li></ul></div>
-    <div class="card"><h3>Serving North Atlanta</h3><p>Buckhead, Brookhaven, Sandy Springs and Metro Atlanta, from Suwanee.</p><ul class="check"><li>Buckhead & Brookhaven</li><li>Sandy Springs & beyond</li></ul></div>
-    <div class="card"><h3>Why Paint Doctor</h3><p>25 years, five crews, an eight-person office team, 4.9 across 82 Google reviews and an A+ BBB rating.</p><ul class="check"><li>4.9 ★ · 82 reviews</li><li>A+ BBB rating</li></ul></div>
-  </div>
-</div></section>
-
-<!-- REVIEWS -->
-<section id="reviews"><div class="wrap">
-  <p class="eyebrow">Reviews</p>
-  <h2><span class="stars">★★★★★</span> 4.9 across 82 Google reviews.</h2>
-  <p>That rating is across Google reviews — 82 reviews in total, as stated on the business's own site. Review highlights go here, added with their approval.</p>
-  <div class="placeholder" style="margin-top:20px">
-    <b>Review highlights go here.</b>
-    <p style="margin:10px 0 0">Space reserved for the business's real reviews, added with their approval. No sample quotes are shown — only the verified overall rating above.</p>
-  </div>
-</div></section>
-
-<!-- GALLERY -->
-<section id="gallery" class="alt"><div class="wrap">
-  <p class="eyebrow">Before &amp; after</p>
-  <h2>See the difference.</h2>
-  <p>Before-and-after photos of real Atlanta&#x27;s Paint Doctor jobs go here.</p>
-  <div class="grid3" style="margin-top:20px">
-    <div class="placeholder"><b>Before / After — photo 1</b><p style="margin:10px 0 0">Painting — photo to be added by the business.</p></div>
-    <div class="placeholder"><b>Before / After — photo 2</b><p style="margin:10px 0 0">Painting — photo to be added by the business.</p></div>
-    <div class="placeholder"><b>Before / After — photo 3</b><p style="margin:10px 0 0">Painting — photo to be added by the business.</p></div>
-  </div>
-</div></section>
-
-<!-- QUOTE FORM -->
-<section id="quote"><div class="wrap">
-  <p class="eyebrow">Get a quote</p>
-  <h2>Get your free estimate.</h2>
-  <p>Tell us about your project. Your estimate comes back with no pressure — and you only go ahead if you like it.</p>
-  <div class="grid2" style="margin-top:20px;align-items:start">
-    <form class="card" id="quoteForm" onsubmit="return submitQuote(event)">
-      <label for="qName">Name</label>
-      <input id="qName" name="name" type="text" autocomplete="name" required>
-      <label for="qPhone">Phone</label>
-      <input id="qPhone" name="phone" type="tel" autocomplete="tel" required>
-      <label for="qEmail">Email</label>
-      <input id="qEmail" name="email" type="email" autocomplete="email">
-      <label for="qArea">Area / town</label>
-      <input id="qArea" name="area" type="text" placeholder="e.g. Suwanee, GA">
-      <label for="qType">What do you need?</label>
-      <select id="qType" name="type">
-        <option selected>Interior painting</option>
-        <option>Exterior painting</option>
-        <option>Cabinet refinishing</option>
-        <option>Commercial painting</option>
-      </select>
-      <label for="qDetails">Tell us about your project</label>
-      <textarea id="qDetails" name="details" placeholder="Rooms, size, colours in mind — anything that helps."></textarea>
-      <p class="fine">In the live site, your details go straight to Atlanta&#x27;s Paint Doctor.</p>
-      <button class="btn btn-accent" type="submit" style="width:100%">Get my free estimate →</button>
-      <p class="fine" id="formOut" style="margin-top:12px">Demo form — this preview sends nothing.</p>
-    </form>
-    <div>
-      <div class="card">
-        <h3>Prefer to call or email?</h3>
-        <p><b>Phone:</b> <a href="tel:+17707583353">(770) 758-3353</a><br>
-        <b>Email:</b> <a href="mailto:customersupport@atlantaspaintdoctor.com">customersupport@atlantaspaintdoctor.com</a><br>
-        <b>Website:</b> <a href="https://atlantaspaintdoctor.com/">atlantaspaintdoctor.com</a></p>
-        <p class="fine">Suwanee, GA — serving Buckhead · Brookhaven · Sandy Springs · Metro Atlanta.</p>
-      </div>
-      <div class="card" style="margin-top:20px">
-        <h3>Your free estimate, in short</h3>
-        <ul class="check">
-          <li>Pick your project above</li>
-          <li>Send a few details — no site visit needed to start</li>
-          <li>Clear estimate back, no pressure</li>
-        </ul>
-      </div>
-    </div>
-  </div>
-</div></section>
-
-<!-- FINAL CTA -->
-<section class="final"><div class="wrap">
-  <h2>Your home could look this fresh by next week.</h2>
-  <p>Get a 30-second estimate — free, no pressure.</p>
-  <div style="display:flex;gap:12px;flex-wrap:wrap;justify-content:center;margin-top:22px">
-    <a class="btn btn-accent" href="#quote">Get my free estimate →</a>
-    <a class="btn btn-ghost" href="tel:+17707583353">Call (770) 758-3353</a>
-  </div>
-</div></section>
-</main>
-
-<footer><div class="wrap">
-  <div class="demo-note" style="margin-bottom:24px">
-    <b>Free concept preview by Clearpage Studio</b> — sample, not the business's official website. Atlanta&#x27;s Paint Doctor has not endorsed this preview. Built from public information. If you own this business and want this preview removed, email <a href="mailto:clearpageoahu@gmail.com?subject=Remove%20my%20preview">clearpageoahu@gmail.com</a> — removal usually within 2 business days.
-  </div>
-  <p>Atlanta&#x27;s Paint Doctor · Suwanee, GA · <a href="tel:+17707583353">(770) 758-3353</a> · <a href="mailto:customersupport@atlantaspaintdoctor.com">customersupport@atlantaspaintdoctor.com</a> · <a href="https://atlantaspaintdoctor.com/">atlantaspaintdoctor.com</a></p>
-  <p>Concept preview built by Clearpage Studio, Ewa Beach, Oahu · <a href="mailto:clearpageoahu@gmail.com">clearpageoahu@gmail.com</a> · (808) 209-0779</p>
-</div></footer>
-
+<section><h2>Areas we serve</h2><p>Buckhead &middot; Brookhaven &middot; Sandy Springs &middot; Metro Atlanta &middot; Suwanee, GA (PO Box 4009, Suwanee, GA 30024)</p>
+<p><a class="btn btn-doc" href="tel:+17707583353">Call (770) 758-3353</a> &nbsp;<a class="btn btn-line" href="mailto:customersupport@atlantaspaintdoctor.com">customersupport@atlantaspaintdoctor.com</a></p>
+<p>Website: atlantaspaintdoctor.com</p></section>
+</div>
+<footer><div class="wrap"><p><b>Atlanta's Paint Doctor</b> — Suwanee, GA &middot; <a href="tel:+17707583353">(770) 758-3353</a> &middot; <a href="mailto:customersupport@atlantaspaintdoctor.com">customersupport@atlantaspaintdoctor.com</a></p></div>
+<div class="footbar"><b>SAMPLE CONCEPT</b> — Free website concept by Clearpage Studio, not Atlanta's Paint Doctor's official website. Atlanta's Paint Doctor has not endorsed this preview. Removal: <a href="mailto:clearpageoahu@gmail.com">clearpageoahu@gmail.com</a>. Concept by Clearpage Studio, Ewa Beach — (808) 209-0779.</div></footer>
 <script>
-function pickService(btn){
-  document.querySelectorAll('#typeRow .pill').forEach(function(p){ p.setAttribute('aria-pressed','false'); });
-  btn.setAttribute('aria-pressed','true');
-  var t = btn.getAttribute('data-type');
-  var sel = document.getElementById('qType');
-  for (var i = 0; i < sel.options.length; i++) {
-    if (sel.options[i].text === t) { sel.selectedIndex = i; break; }
-  }
-  document.getElementById('estOut').textContent = t + ' — free estimate, no pressure';
-}
-function submitQuote(e){
-  e.preventDefault();
-  document.getElementById('formOut').innerHTML =
-    '✓ <b>Demo only — nothing was sent.</b> In the live site, this form goes to Atlanta's Paint Doctor, and your free estimate comes back with no pressure.';
-  return false;
-}
-</script>
-</body>
-</html>
+function rx(){var r=document.getElementById('room').value,c=document.getElementById('cond').value;
+var o=document.getElementById('rxOut');o.hidden=false;
+o.innerHTML='<b>Prescription: '+r+' — '+c.toLowerCase()+'.</b><br>Step 1: Estimate. Step 2: Plan on the documented process. Step 3: Execute, backed by the 1-year workmanship warranty. Call (770) 758-3353 to book your estimate.';}
+</script></body></html>

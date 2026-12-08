@@ -4,247 +4,116 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex">
-<meta name="description" content="Diamond Handyman Service — Chico, CA. Drywall, doors, faucets, TV mounting, deck and fence repair, rental turnovers — home repairs, installations and property maintenance for hom Free concept preview by Clearpage Studio.">
+<meta name="description" content="Diamond Handyman Service — Chico, CA. Home repairs, installations and property maintenance. Free estimates within Chico city limits. Free concept preview by Clearpage Studio.">
 <title>Diamond Handyman Service — Chico, CA | Free concept preview</title>
 <style>
-:root{
-  --bg:#eef4f2; --bg2:#e2edea; --surface:#ffffff; --ink:#0b1c22; --muted:#3d5560;
-  --teal:#0a7d6c; --teal-bright:#0ba888; --highlight:#2dd4bf; --cyan:#0891b2;
-  --coral:var(--accent); --amber:#b97d0a; --gold:#f5a623;
-  --accent:#c74416; --accent-hover:#a8370f;
-  --hero1:#0b2b33; --hero2:#07332c;
-  --radius:22px; --shadow:0 24px 60px rgba(8,47,44,.16);
-  --wrap:1140px;
-}
 *{box-sizing:border-box}
-html{scroll-behavior:smooth}
-body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;background:var(--bg);color:var(--ink);line-height:1.65;font-size:16px}
-h1,h2,h3{letter-spacing:-.02em;line-height:1.12;margin:0 0 12px}
-h1{font-size:clamp(34px,5vw,54px);font-weight:800}
-h2{font-size:clamp(26px,3.4vw,36px);font-weight:800}
-h3{font-size:20px;font-weight:700}
-p{margin:0 0 14px;color:var(--muted)}
-a{color:var(--teal)}
-:focus-visible{outline:3px solid var(--teal-bright);outline-offset:2px}
-.wrap{max-width:var(--wrap);margin:0 auto;padding:0 20px}
-section{padding:72px 0}
-.mono{font-family:ui-monospace,"SF Mono",Menlo,Consolas,monospace}
-.eyebrow{font-family:ui-monospace,Menlo,Consolas,monospace;text-transform:uppercase;letter-spacing:.12em;font-size:12px;color:var(--teal);font-weight:700;margin-bottom:10px}
-.skip{position:absolute;left:12px;top:-60px;background:#fff;padding:10px 14px;border-radius:8px;font-weight:700;z-index:99}
-.skip:focus{top:12px}
-.preview-bar{background:#fff8e6;border-bottom:1px solid #f0d9a0;color:#5c4a12;font-size:14px;text-align:center;padding:10px 16px}
-.preview-bar b{color:#3d2f00}
-header.nav{position:sticky;top:0;z-index:50;background:rgba(238,244,242,.88);backdrop-filter:blur(12px);border-bottom:1px solid rgba(11,28,34,.08)}
-.nav-in{max-width:var(--wrap);margin:0 auto;padding:14px 20px;display:flex;align-items:center;gap:18px;flex-wrap:wrap}
-.logo{font-weight:800;font-size:18px;color:var(--ink);text-decoration:none}
-.logo span{color:var(--teal)}
-.nav-links{display:flex;gap:18px;flex-wrap:wrap;margin-left:auto}
-.nav-links a{color:var(--muted);text-decoration:none;font-size:14px;font-weight:600}
-.nav-links a:hover{color:var(--ink)}
-.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:12px 22px;border-radius:14px;font-weight:700;font-size:15px;text-decoration:none;border:0;cursor:pointer;transition:transform .12s ease}
-.btn:active{transform:scale(.98)}
-.btn-teal{background:var(--teal-bright);color:#fff}
-.btn-teal:hover{background:var(--teal)}
-.btn-ghost{background:transparent;color:#fff;border:1.5px solid rgba(255,255,255,.4)}
-.btn-dark{background:var(--ink);color:#fff}
-.btn-accent{background:var(--accent);color:#fff}
-.btn-accent:hover{background:var(--accent-hover)}
-.hero{background:linear-gradient(135deg,var(--hero1),var(--hero2));color:#fff;padding:72px 0 80px;position:relative;overflow:hidden}
-.hero::before{content:"";position:absolute;inset:0;background-image:linear-gradient(rgba(45,212,191,.07) 1px,transparent 1px),linear-gradient(90deg,rgba(45,212,191,.07) 1px,transparent 1px);background-size:44px 44px;pointer-events:none}
-.hero::after{content:"";position:absolute;width:520px;height:520px;border-radius:50%;background:radial-gradient(circle,rgba(45,212,191,.28),transparent 65%);top:-160px;right:-80px;pointer-events:none}
-.hero-grid{position:relative;display:grid;grid-template-columns:1.05fr .95fr;gap:48px;align-items:center}
-.badge{display:inline-flex;align-items:center;gap:8px;background:rgba(45,212,191,.14);border:1px solid rgba(45,212,191,.4);color:var(--highlight);border-radius:999px;padding:8px 14px;font-size:13px;font-weight:700;margin-bottom:18px}
-.badge .dot{width:8px;height:8px;border-radius:50%;background:var(--highlight);animation:pulse 2s infinite}
-@keyframes pulse{0%,100%{opacity:1}50%{opacity:.35}}
-.hero h1{color:#fff}
-.hero h1 em{font-style:normal;color:var(--highlight)}
-.hero p.lede{color:rgba(255,255,255,.82);font-size:18px}
-.hero-cta{display:flex;gap:12px;flex-wrap:wrap;margin:22px 0}
-.hero-facts{display:flex;gap:24px;flex-wrap:wrap;font-family:ui-monospace,Menlo,Consolas,monospace;font-size:14px;color:rgba(255,255,255,.85)}
-.hero-facts b{color:#fff;font-size:18px;display:block}
-.stars{color:var(--gold)}
-.alt{background:var(--bg2)}
-.card{background:var(--surface);border-radius:var(--radius);padding:26px;box-shadow:0 10px 30px rgba(8,47,44,.07)}
-.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
-.grid2{display:grid;grid-template-columns:repeat(2,1fr);gap:20px}
-.tag{font-family:ui-monospace,Menlo,Consolas,monospace;text-transform:uppercase;letter-spacing:.1em;font-size:11px;color:var(--teal);font-weight:700}
-.pill{display:inline-flex;padding:9px 16px;border-radius:999px;border:1.5px solid #cbd8d3;background:#fff;font-weight:700;font-size:14px;cursor:pointer;color:var(--muted)}
-.pill[aria-pressed="true"]{background:var(--teal);border-color:var(--teal);color:#fff}
-.pill-row{display:flex;gap:10px;flex-wrap:wrap;margin:14px 0}
-.fine{font-size:13px;color:var(--muted)}
-.calc{background:var(--ink);color:#fff;border-radius:var(--radius);padding:28px}
-.calc .big{font-family:ui-monospace,Menlo,Consolas,monospace;font-size:clamp(26px,4vw,36px);font-weight:700;color:var(--highlight);line-height:1.15}
-.calc label{display:block;font-weight:700;margin:16px 0 6px}
-.calc input[type=range]{width:100%;accent-color:var(--teal-bright)}
-.calc .fine{color:rgba(255,255,255,.6)}
-.calc input[type=number]{width:110px;padding:10px;border-radius:12px;border:1.5px solid #cbd8d3;font:inherit}
-.check{list-style:none;padding:0;margin:16px 0}
-.check li{padding:6px 0 6px 28px;position:relative;color:var(--muted)}
-.check li::before{content:"✓";position:absolute;left:0;color:var(--teal);font-weight:800}
-.placeholder{border:2px dashed #9db8b0;border-radius:16px;padding:32px 20px;text-align:center;color:var(--muted);background:#f7faf9}
-.placeholder b{color:var(--ink)}
-input,select,textarea{width:100%;padding:12px;border-radius:12px;border:1.5px solid #cbd8d3;font:inherit;margin:6px 0 12px;background:#fff;color:var(--ink)}
-textarea{min-height:90px;resize:vertical}
-label{font-weight:700}
-.final{background:linear-gradient(135deg,var(--hero1),var(--hero2));color:#fff;text-align:center}
-.final h2{color:#fff}
-.final p{color:rgba(255,255,255,.8)}
-footer{padding:36px 0 48px;font-size:14px;color:var(--muted)}
-footer a{margin-right:14px;color:var(--muted)}
-.demo-note{background:#fff8e6;border:1px solid #f0d9a0;border-radius:12px;padding:14px 16px;font-size:14px}
-.demo-note b{color:var(--ink)}
-@media (max-width:900px){
-  .hero-grid{grid-template-columns:1fr}
-  .grid3,.grid2{grid-template-columns:1fr}
-  section{padding:56px 0}
-}
-@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto}}
+body{margin:0;font-family:Georgia,"Times New Roman",serif;background:#faf3e7;color:#241a12;line-height:1.6;font-size:17px}
+h1,h2,h3{font-family:Georgia,serif;line-height:1.15;margin:0 0 12px;color:#241a12}
+h1{font-size:clamp(36px,6vw,58px)}
+h2{font-size:clamp(26px,4vw,36px)}
+h3{font-size:20px}
+p{margin:0 0 14px;color:#4d3d28}
+a{color:#7a4a00}
+:focus-visible{outline:3px solid #7a4a00;outline-offset:2px}
+.bar{background:#fff3cd;border-bottom:2px solid #d9b45b;color:#4a3500;font-size:14px;text-align:center;padding:12px 16px;font-family:system-ui,Arial,sans-serif}
+.bar b{color:#241a12}
+.wrap{max-width:1100px;margin:0 auto;padding:0 20px}
+.top{display:flex;flex-wrap:wrap;gap:14px;align-items:center;padding:18px 20px;max-width:1100px;margin:0 auto;font-family:system-ui,Arial,sans-serif}
+.logo{font-weight:800;font-size:20px;text-decoration:none;color:#241a12}
+.logo em{color:#7a4a00;font-style:normal}
+.top nav{margin-left:auto;display:flex;gap:8px;flex-wrap:wrap}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:12px 22px;border-radius:10px;font-weight:700;font-size:15px;text-decoration:none;border:0;cursor:pointer;font-family:system-ui,Arial,sans-serif}
+.btn-brown{background:#5b3a1e;color:#fff}
+.btn-brown:hover{background:#3f2812}
+.btn-line{background:transparent;color:#241a12;border:2px solid #5b3a1e}
+.hero{padding:56px 0 64px;border-top:4px solid #5b3a1e}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:44px;align-items:start}
+.kicker{font-family:system-ui,Arial,sans-serif;text-transform:uppercase;letter-spacing:.14em;font-size:12px;font-weight:700;color:#7a4a00;margin-bottom:12px}
+.hero p.lede{font-size:20px;color:#4d3d28}
+.facts{font-family:system-ui,Arial,sans-serif;display:flex;gap:10px;flex-wrap:wrap;margin:20px 0}
+.facts span{background:#fff;border:1px solid #d9c9a8;border-radius:999px;padding:9px 14px;font-size:14px;font-weight:600;color:#241a12}
+.listcard{background:#fff;border:2px solid #5b3a1e;border-radius:16px;padding:24px;box-shadow:6px 6px 0 #e8dcc0}
+.listcard h2{font-size:22px}
+.job{display:flex;gap:12px;align-items:flex-start;padding:12px 0;border-bottom:1px solid #eadfc6;font-family:system-ui,Arial,sans-serif}
+.job:last-of-type{border-bottom:0}
+.job input{width:24px;height:24px;accent-color:#5b3a1e;flex:none;margin-top:2px}
+.job label{font-weight:600;color:#241a12;cursor:pointer}
+.job small{display:block;color:#4d3d28;font-weight:400}
+.count{font-family:system-ui,Arial,sans-serif;font-weight:700;margin-top:14px;color:#241a12}
+.count+.btn{margin-top:12px;width:100%}
+section{padding:56px 0}
+.alt{background:#fff;border-top:1px solid #e8dcc0;border-bottom:1px solid #e8dcc0}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.card{background:#faf3e7;border:1px solid #d9c9a8;border-radius:14px;padding:22px}
+.card h3{font-size:19px}
+.card p{font-size:15px}
+.who{display:grid;grid-template-columns:1fr 1fr;gap:44px;align-items:start}
+.who ul{margin:0;padding-left:20px;color:#4d3d28}
+.who li{margin-bottom:8px}
+.steps{display:grid;grid-template-columns:1fr;gap:14px}
+.step{background:#fff;border-radius:14px;padding:22px;border:1px solid #d9c9a8;font-family:system-ui,Arial,sans-serif}
+.step b{display:block;font-size:28px;color:#7a4a00}
+.contact{background:#241a12;color:#f5ead6;text-align:center;padding:56px 0}
+.contact h2{color:#fff}
+.contact p{color:#e8dcc0}
+.contact .btn-brown{background:#d9a441;color:#241a12}
+footer{background:#fff3cd;border-top:2px solid #d9b45b;color:#4a3500;font-size:14px;text-align:center;padding:22px 16px;font-family:system-ui,Arial,sans-serif}
+@media(max-width:760px){.hero-grid,.who{grid-template-columns:1fr}.cards{grid-template-columns:1fr}.top nav{margin-left:0}}
 </style>
 </head>
 <body>
-<a class="skip" href="#main">Skip to main content</a>
-<div class="preview-bar"><b>Free concept preview by Clearpage Studio</b> — sample, not the business's official website. Diamond Handyman Service has not endorsed this preview.</div>
-<header class="nav"><div class="nav-in">
-  <a class="logo" href="#top">Diamond Handyman</a>
-  <nav class="nav-links" aria-label="Main">
-    <a href="#services">Services</a><a href="#how">How it works</a><a href="#reviews">Reviews</a><a href="#quote">Get a Quote</a>
-  </nav>
-  <a class="btn btn-teal" href="tel:+5302505382" style="min-height:44px;padding:10px 18px">(530) 250-5382</a>
-</div></header>
-
-<main id="main" tabindex="-1">
-<section class="hero" id="top" style="padding-top:64px"><div class="wrap hero-grid">
-  <div>
-    <span class="badge"><span class="dot"></span>Serving Chico &amp; Butte County · Free estimates in Chico</span>
-    <h1>One call. Your Chico to-do list, <em>done.</em></h1>
-    <p class="lede">Drywall, doors, faucets, TV mounting, deck and fence repair, rental turnovers — home repairs, installations and property maintenance for homeowners, landlords and businesses. Free estimates within Chico city limits, with a labor guarantee.</p>
-    <div class="hero-cta">
-      <a class="btn btn-accent" href="#quote">Get a free quote →</a>
-      <a class="btn btn-ghost" href="tel:+5302505382">Call (530) 250-5382</a>
-    </div>
-    <div class="hero-facts"><div><b>Free estimates</b>in Chico city limits</div><div><b>Labor guarantee</b>on our work</div><div><b>Homeowners · Landlords</b>· Businesses</div></div>
-  </div>
-  <div>
-    <div class="calc" id="estimator">
-      <p class="tag" style="color:var(--highlight)">Instant sample range</p>
-      <h2 style="color:#fff;font-size:24px">How many jobs on your list?</h2>
-      <label for="estRange">Small jobs: <span class="mono" id="estVal">3</span></label>
-      <input type="range" id="estRange" min="1" max="12" value="3" oninput="estimate()">
-      <p class="big" id="estOut">3 jobs · sample range — see note below</p>
-      <p class="fine">Sample estimator — the per-job rate is a placeholder for the demo and is <b>not</b> Diamond Handyman Service's price. Send your list for a free estimate within Chico city limits.</p>
-      <a class="btn btn-accent" href="#quote" style="width:100%;margin-top:10px">Send my list for a free estimate →</a>
-    </div>
-  </div>
-</div></section>
-
-<section id="how"><div class="wrap">
-  <p class="eyebrow">How it works</p>
-  <h2>How it works</h2>
-  <div class="grid3" style="margin-top:20px"><div class="card"><p class="tag">Step 1</p><h3>Send your list</h3><p>Tell us what's on your to-do list — a photo helps.</p></div><div class="card"><p class="tag">Step 2</p><h3>Free estimate</h3><p>Free estimates within Chico city limits.</p></div><div class="card"><p class="tag">Step 3</p><h3>We get it done</h3><p>Repairs backed by a labor guarantee.</p></div></div>
-</div></section>
-
-<section id="services" class="alt"><div class="wrap">
-  <p class="eyebrow">Services</p>
-  <h2>What we do.</h2>
-  <p>Serving Chico, CA and nearby Butte County communities. Free estimates within Chico city limits.</p>
-  <div class="grid3" style="margin-top:20px"><div class="card"><h3>Drywall &amp; Doors</h3><p>Repairs that disappear — patches, texture, doors that stick or won't latch.</p><ul class="check"><li>Drywall repair</li><li>Door repair</li></ul></div><div class="card"><h3>Fixtures &amp; Faucets</h3><p>Small plumbing fixes, done right the first time.</p><ul class="check"><li>Faucet repair</li><li>Toilet repair</li></ul></div><div class="card"><h3>TV Mounting &amp; Installations</h3><p>Secure mounting and tidy installs around the house.</p><ul class="check"><li>TV mounting</li><li>Installations</li></ul></div><div class="card"><h3>Decks &amp; Fences</h3><p>Repair work that keeps outdoor spaces safe and looking good.</p><ul class="check"><li>Deck repair</li><li>Fence repair</li></ul></div><div class="card"><h3>Rental Turnovers</h3><p>Fast, reliable turnovers between tenants for landlords and property managers.</p><ul class="check"><li>Rental turnovers</li><li>Property maintenance</li></ul></div><div class="card"><h3>Commercial Maintenance</h3><p>Ongoing maintenance for local businesses.</p><ul class="check"><li>Commercial maintenance</li><li>Property maintenance</li></ul></div></div>
-</div></section>
-
-<section id="reviews"><div class="wrap">
-  <p class="eyebrow">Reviews</p>
-  <h2>Reviews.</h2>
-  <p>Review highlights from the business's real customers go here, added with their approval.</p>
-  <div class="placeholder" style="margin-top:20px">
-    <b>Review highlights go here.</b>
-    <p style="margin:10px 0 0">Space reserved for the business's real reviews, added with their approval. No sample quotes are shown.</p>
-  </div>
-</div></section>
-
+<div class="bar"><b>Sample concept preview</b> — not the official website of Diamond Handyman Service and not endorsed by them. Made by Clearpage Studio. Removal: clearpageoahu@gmail.com</div>
+<div class="top"><a class="logo" href="#top">Diamond <em>Handyman</em></a><nav><a class="btn btn-line" href="tel:+15302505382">Call (530) 250-5382</a></nav></div>
+<main id="top">
+<div class="hero"><div class="wrap hero-grid">
+<div>
+<p class="kicker">Chico, CA · Butte County</p>
+<h1>One call.<br>Your Chico to-do list, done.</h1>
+<p class="lede">Home repairs, installations and property maintenance for homeowners, landlords and businesses — from George Jacobsen and the Diamond Handyman Service team.</p>
+<p>Free estimates within Chico city limits, with a labor guarantee.</p>
+<div class="facts"><span>Free estimates in Chico</span><span>Labor guarantee</span><span>Rentals &amp; businesses welcome</span></div>
+<p><a class="btn btn-brown" href="tel:+15302505382">Call (530) 250-5382</a></p>
+</div>
+<div class="listcard" aria-label="Build your to-do list">
+<h2>Tick your to-do list</h2>
+<p style="font-family:system-ui,Arial,sans-serif;font-size:15px">Tick what needs doing, then call or email with the list ready.</p>
+<div class="job"><input type="checkbox" id="j1" class="jobbox"><label for="j1">Drywall repair<small>Cracks, holes, patches — finished smooth.</small></label></div>
+<div class="job"><input type="checkbox" id="j2" class="jobbox"><label for="j2">Door repair<small>Sticking, sagging or damaged doors.</small></label></div>
+<div class="job"><input type="checkbox" id="j3" class="jobbox"><label for="j3">Faucet or toilet repair<small>Leaks, running toilets, worn fixtures.</small></label></div>
+<div class="job"><input type="checkbox" id="j4" class="jobbox"><label for="j4">TV mounting<small>Secure mounting, cables tidied.</small></label></div>
+<div class="job"><input type="checkbox" id="j5" class="jobbox"><label for="j5">Deck or fence repair<small>Boards, posts and rails put right.</small></label></div>
+<div class="job"><input type="checkbox" id="j6" class="jobbox"><label for="j6">Rental turnover<small>Repairs between tenants, ready to re-let.</small></label></div>
+<p class="count" id="count">0 jobs ticked</p>
+<a class="btn btn-brown" href="mailto:info@chicohandymanservice.com?subject=To-do%20list%20—%20free%20estimate">Email my list — info@chicohandymanservice.com</a>
+</div>
+</div></div>
 <section class="alt"><div class="wrap">
-  <p class="eyebrow">Photos</p>
-  <h2>See the work.</h2>
-  <p>Before-and-after photos of real Diamond Handyman Service jobs go here.</p>
-  <div class="grid3" style="margin-top:20px">
-    <div class="placeholder"><b>Photo 1</b><p style="margin:10px 0 0">Photo to be added by the business.</p></div>
-    <div class="placeholder"><b>Photo 2</b><p style="margin:10px 0 0">Photo to be added by the business.</p></div>
-    <div class="placeholder"><b>Photo 3</b><p style="margin:10px 0 0">Photo to be added by the business.</p></div>
-  </div>
+<h2>What we fix around the house</h2>
+<div class="cards">
+<div class="card"><h3>Repairs</h3><p>Drywall repair, door repair, faucet and toilet repair — the small jobs that pile up until someone handles them.</p></div>
+<div class="card"><h3>Installations</h3><p>TV mounting and fixture installs, done securely and left tidy.</p></div>
+<div class="card"><h3>Outside</h3><p>Deck and fence repair to keep the yard safe and looking cared for.</p></div>
+<div class="card"><h3>Rental turnovers</h3><p>Repairs between tenants so a property is ready to show again.</p></div>
+<div class="card"><h3>Commercial maintenance</h3><p>Ongoing maintenance for businesses as well as homeowners.</p></div>
+<div class="card"><h3>Property maintenance</h3><p>Regular upkeep for homeowners, landlords and businesses across Chico and nearby Butte County communities.</p></div>
+</div></div></section>
+<section><div class="wrap who">
+<div><h2>How it works</h2><div class="steps">
+<div class="step"><b>1</b>Send a photo or describe the job — email info@chicohandymanservice.com.</div>
+<div class="step"><b>2</b>Get a free estimate within Chico city limits.</div>
+<div class="step"><b>3</b>We do the work, backed by a labor guarantee.</div>
+</div></div>
+<div><h2>Good to know</h2><ul><li>Homeowners, landlords and businesses served.</li><li>Free estimates within Chico city limits.</li><li>Labor guarantee on the work.</li><li>Based in Chico, CA, serving nearby Butte County communities.</li></ul>
+<p style="font-family:system-ui,Arial,sans-serif;font-size:15px">Website: chicohandymanservice.com</p></div>
 </div></section>
-
-<section id="quote"><div class="wrap">
-  <p class="eyebrow">Get a quote</p>
-  <h2>Get a free quote today.</h2>
-  <p>Tell us about your job. A simpler, modern site should make it easy to call or get a quote — this preview shows how.</p>
-  <div class="grid2" style="margin-top:20px;align-items:start">
-    <form class="card" id="quoteForm" onsubmit="return submitQuote(event)">
-      <label for="qName">Name</label>
-      <input id="qName" name="name" type="text" autocomplete="name" required>
-      <label for="qPhone">Phone</label>
-      <input id="qPhone" name="phone" type="tel" autocomplete="tel" required>
-      <label for="qEmail">Email</label>
-      <input id="qEmail" name="email" type="email" autocomplete="email">
-      <label for="qService">What do you need?</label>
-      <select id="qService" name="service"><option>Drywall or door repair</option><option>Faucet or toilet repair</option><option>TV mounting</option><option>Deck or fence repair</option><option>Rental turnover</option><option>Commercial maintenance</option><option>Something else</option></select>
-      <label for="qMsg">Tell us about the job</label>
-      <textarea id="qMsg" name="message" placeholder="A few lines about what you need — where, when, and anything unusual."></textarea>
-      <button class="btn btn-accent" type="submit" style="width:100%">Get a free quote →</button>
-      <p class="fine" id="formOut" style="margin-top:12px">Demo form — this preview sends nothing.</p>
-    </form>
-    <div>
-      <div class="card">
-        <h3>Prefer to call or email?</h3>
-        <p><b>Phone:</b> <a href="tel:+5302505382">(530) 250-5382</a><br>
-        <b>Email:</b> <a href="mailto:info@chicohandymanservice.com">info@chicohandymanservice.com</a><br>
-        <b>Website:</b> <a href="https://chicohandymanservice.com/">chicohandymanservice.com</a></p>
-        <p class="fine">Chico, CA and nearby Butte County communities. Free estimates within Chico city limits.</p>
-      </div>
-      <div class="card" style="margin-top:20px">
-        <h3>Why Diamond Handyman</h3>
-        <ul class="check">
-          <li>Serving Chico &amp; Butte County · Free estimates in Chico</li>
-          <li>Free quote — call, or use the form</li>
-          <li>A simpler site that turns a visit into a call</li>
-        </ul>
-      </div>
-    </div>
-  </div>
-</div></section>
-
-<section class="final"><div class="wrap">
-  <h2>Ready when you are.</h2>
-  <p>Get a free quote, or just call and tell us about the job.</p>
-  <div style="display:flex;gap:12px;flex-wrap:wrap;justify-content:center;margin-top:22px">
-    <a class="btn btn-accent" href="#quote">Get a free quote →</a>
-    <a class="btn btn-ghost" href="tel:+5302505382">Call (530) 250-5382</a>
-  </div>
-</div></section>
+<div class="contact"><div class="wrap"><h2>Ready to clear the list?</h2><p>Call George Jacobsen at (530) 250-5382 or email info@chicohandymanservice.com.</p><p><a class="btn btn-brown" href="tel:+15302505382">Call (530) 250-5382</a></p></div></div>
 </main>
-
-<footer><div class="wrap">
-  <div class="demo-note" style="margin-bottom:24px">
-    <b>Free concept preview by Clearpage Studio</b> — sample, not the business's official website. Diamond Handyman Service has not endorsed this preview. Built from public information. If you own this business and want this preview removed, email <a href="mailto:clearpageoahu@gmail.com?subject=Remove%20my%20preview">clearpageoahu@gmail.com</a> — removal usually within 2 business days.
-  </div>
-  <p>Diamond Handyman Service · Chico, CA · <a href="tel:+5302505382">(530) 250-5382</a> · <a href="mailto:info@chicohandymanservice.com">info@chicohandymanservice.com</a> · <a href="https://chicohandymanservice.com/">chicohandymanservice.com</a></p>
-  <p>Concept preview built by Clearpage Studio, Ewa Beach, Oahu · <a href="mailto:clearpageoahu@gmail.com">clearpageoahu@gmail.com</a> · (808) 209-0779</p>
-</div></footer>
-
+<footer><b>Sample concept preview</b> — not the official website of Diamond Handyman Service and not endorsed by them. Free concept by Clearpage Studio, Ewa Beach, HI — (808) 209-0779. To have this preview removed, email clearpageoahu@gmail.com.</footer>
 <script>
-// Sample rates / ranges in this demo are placeholders only — clearly labelled
-// in the page, NOT the business's price. The real price comes from a free quote.
-var SAMPLE_LOW = 85, SAMPLE_HIGH = 140;
-function estimate(){
-  var v = parseInt(document.getElementById('estRange').value, 10) || 0;
-  document.getElementById('estVal').textContent = v;
-  var low = Math.round(v * SAMPLE_LOW), high = Math.round(v * SAMPLE_HIGH);
-  document.getElementById('estOut').textContent = v + ' jobs · sample range $' + low + ' – $' + high + ' (sample rate only — exact price from your free quote)';
-}
-estimate();
-function submitQuote(e){
-  e.preventDefault();
-  document.getElementById('formOut').innerHTML =
-    '✓ <b>Demo only — nothing was sent.</b> In the live site, this form goes to Diamond Handyman Service.';
-  return false;
-}
+var boxes=document.querySelectorAll('.jobbox'),out=document.getElementById('count');
+function upd(){var n=0;boxes.forEach(function(b){if(b.checked)n++});out.textContent=n+(n===1?' job ticked':' jobs ticked');}
+boxes.forEach(function(b){b.addEventListener('change',upd)});upd();
 </script>
 </body>
 </html>

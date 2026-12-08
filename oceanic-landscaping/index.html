@@ -1,198 +1,59 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="robots" content="noindex">
-<meta name="description" content="Oceanic Landscaping — Full residential and commercial landscaping in Honolulu — design, lawn care, tree trimming, hardscaping, lighting. Free concept preview by Clearpage Studio.">
-<title>Oceanic Landscaping — Oahu | Free concept preview</title>
-<style>
-:root{
-  --bg:#eef4f2; --bg2:#e2edea; --surface:#ffffff; --ink:#0b1c22; --muted:#3d5560;
-  --teal:#0a7d6c; --teal-bright:#0ba888; --highlight:#2dd4bf; --cyan:#0891b2;
-  --coral:var(--accent); --amber:#b97d0a; --gold:#f5a623;
-  --accent:#c74416; --accent-hover:#a8370f;
-  --hero1:#0b2b33; --hero2:#07332c;
-  --radius:22px; --shadow:0 24px 60px rgba(8,47,44,.16);
-  --wrap:1140px;
-}
-*{box-sizing:border-box}
-html{scroll-behavior:smooth}
-body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;background:var(--bg);color:var(--ink);line-height:1.65;font-size:16px}
-h1,h2,h3{letter-spacing:-.02em;line-height:1.12;margin:0 0 12px}
-h1{font-size:clamp(34px,5vw,54px);font-weight:800}
-h2{font-size:clamp(26px,3.4vw,36px);font-weight:800}
-h3{font-size:20px;font-weight:700}
-p{margin:0 0 14px;color:var(--muted)}
-a{color:var(--teal)}
-:focus-visible{outline:3px solid var(--teal-bright);outline-offset:2px}
-.wrap{max-width:var(--wrap);margin:0 auto;padding:0 20px}
-section{padding:72px 0}
-.mono{font-family:ui-monospace,"SF Mono",Menlo,Consolas,monospace}
-.eyebrow{font-family:ui-monospace,Menlo,Consolas,monospace;text-transform:uppercase;letter-spacing:.12em;font-size:12px;color:var(--teal);font-weight:700;margin-bottom:10px}
-.skip{position:absolute;left:12px;top:-60px;background:#fff;padding:10px 14px;border-radius:8px;font-weight:700;z-index:99}
-.skip:focus{top:12px}
-.preview-bar{background:#fff8e6;border-bottom:1px solid #f0d9a0;color:#5c4a12;font-size:14px;text-align:center;padding:10px 16px}
-.preview-bar b{color:#3d2f00}
-header.nav{position:sticky;top:0;z-index:50;background:rgba(238,244,242,.88);backdrop-filter:blur(12px);border-bottom:1px solid rgba(11,28,34,.08)}
-.nav-in{max-width:var(--wrap);margin:0 auto;padding:14px 20px;display:flex;align-items:center;gap:18px;flex-wrap:wrap}
-.logo{font-weight:800;font-size:18px;color:var(--ink);text-decoration:none}
-.logo span{color:var(--teal)}
-.nav-links{display:flex;gap:18px;flex-wrap:wrap;margin-left:auto}
-.nav-links a{color:var(--muted);text-decoration:none;font-size:14px;font-weight:600}
-.nav-links a:hover{color:var(--ink)}
-.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:12px 22px;border-radius:14px;font-weight:700;font-size:15px;text-decoration:none;border:0;cursor:pointer;transition:transform .12s ease}
-.btn:active{transform:scale(.98)}
-.btn-teal{background:var(--teal-bright);color:#fff}
-.btn-teal:hover{background:var(--teal)}
-.btn-ghost{background:transparent;color:#fff;border:1.5px solid rgba(255,255,255,.4)}
-.btn-dark{background:var(--ink);color:#fff}
-.btn-accent{background:var(--accent);color:#fff}
-.btn-accent:hover{background:var(--accent-hover)}
-.hero{background:linear-gradient(135deg,var(--hero1),var(--hero2));color:#fff;padding:72px 0 80px;position:relative;overflow:hidden}
-.hero::before{content:"";position:absolute;inset:0;background-image:linear-gradient(rgba(45,212,191,.07) 1px,transparent 1px),linear-gradient(90deg,rgba(45,212,191,.07) 1px,transparent 1px);background-size:44px 44px;pointer-events:none}
-.hero::after{content:"";position:absolute;width:520px;height:520px;border-radius:50%;background:radial-gradient(circle,rgba(45,212,191,.28),transparent 65%);top:-160px;right:-80px;pointer-events:none}
-.hero-grid{position:relative;display:grid;grid-template-columns:1.05fr .95fr;gap:48px;align-items:center}
-.badge{display:inline-flex;align-items:center;gap:8px;background:rgba(45,212,191,.14);border:1px solid rgba(45,212,191,.4);color:var(--highlight);border-radius:999px;padding:8px 14px;font-size:13px;font-weight:700;margin-bottom:18px}
-.badge .dot{width:8px;height:8px;border-radius:50%;background:var(--highlight);animation:pulse 2s infinite}
-@keyframes pulse{0%,100%{opacity:1}50%{opacity:.35}}
-.hero h1{color:#fff}
-.hero h1 em{font-style:normal;color:var(--highlight)}
-.hero p.lede{color:rgba(255,255,255,.82);font-size:18px}
-.hero-cta{display:flex;gap:12px;flex-wrap:wrap;margin:22px 0}
-.hero-facts{display:flex;gap:24px;flex-wrap:wrap;font-family:ui-monospace,Menlo,Consolas,monospace;font-size:14px;color:rgba(255,255,255,.85)}
-.hero-facts b{color:#fff;font-size:18px;display:block}
-.stars{color:var(--gold)}
-.alt{background:var(--bg2)}
-.card{background:var(--surface);border-radius:var(--radius);padding:26px;box-shadow:0 10px 30px rgba(8,47,44,.07)}
-.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
-.grid2{display:grid;grid-template-columns:repeat(2,1fr);gap:20px}
-.tag{font-family:ui-monospace,Menlo,Consolas,monospace;text-transform:uppercase;letter-spacing:.1em;font-size:11px;color:var(--teal);font-weight:700}
-.pill{display:inline-flex;padding:9px 16px;border-radius:999px;border:1.5px solid #cbd8d3;background:#fff;font-weight:700;font-size:14px;cursor:pointer;color:var(--muted)}
-.pill[aria-pressed="true"]{background:var(--teal);border-color:var(--teal);color:#fff}
-.pill-row{display:flex;gap:10px;flex-wrap:wrap;margin:14px 0}
-.fine{font-size:13px;color:var(--muted)}
-.calc{background:var(--ink);color:#fff;border-radius:var(--radius);padding:28px}
-.calc .big{font-family:ui-monospace,Menlo,Consolas,monospace;font-size:clamp(26px,4vw,36px);font-weight:700;color:var(--highlight);line-height:1.15}
-.calc label{display:block;font-weight:700;margin:16px 0 6px}
-.calc input[type=range]{width:100%;accent-color:var(--teal-bright)}
-.calc .fine{color:rgba(255,255,255,.6)}
-.calc input[type=number]{width:110px;padding:10px;border-radius:12px;border:1.5px solid #cbd8d3;font:inherit}
-.check{list-style:none;padding:0;margin:16px 0}
-.check li{padding:6px 0 6px 28px;position:relative;color:var(--muted)}
-.check li::before{content:"✓";position:absolute;left:0;color:var(--teal);font-weight:800}
-.placeholder{border:2px dashed #9db8b0;border-radius:16px;padding:32px 20px;text-align:center;color:var(--muted);background:#f7faf9}
-.placeholder b{color:var(--ink)}
-input,select,textarea{width:100%;padding:12px;border-radius:12px;border:1.5px solid #cbd8d3;font:inherit;margin:6px 0 12px;background:#fff;color:var(--ink)}
-textarea{min-height:90px;resize:vertical}
-label{font-weight:700}
-.final{background:linear-gradient(135deg,var(--hero1),var(--hero2));color:#fff;text-align:center}
-.final h2{color:#fff}
-.final p{color:rgba(255,255,255,.8)}
-footer{padding:36px 0 48px;font-size:14px;color:var(--muted)}
-footer a{margin-right:14px;color:var(--muted)}
-.demo-note{background:#fff8e6;border:1px solid #f0d9a0;border-radius:12px;padding:14px 16px;font-size:14px}
-.demo-note b{color:var(--ink)}
-@media (max-width:900px){
-  .hero-grid{grid-template-columns:1fr}
-  .grid3,.grid2{grid-template-columns:1fr}
-  section{padding:56px 0}
-}
-@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto}}
-</style>
-</head>
-<body>
-<a class="skip" href="#main">Skip to main content</a>
-<div class="preview-bar"><b>Free concept preview by Clearpage Studio</b> — sample, not the business's official website. Oceanic Landscaping has not endorsed this preview.</div>
-<header class="nav"><div class="nav-in">
-  <a class="logo" href="#top">Oceanic &lt;span&gt;Landscaping&lt;/span&gt;</a>
-  <nav class="nav-links" aria-label="Main">
-    <a href="#services">Services</a><a href="#reviews">Reviews</a><a href="#quote">Get a Quote</a>
-  </nav>
-  <a class="btn btn-teal" href="tel:+18083427347" style="min-height:44px;padding:10px 18px">(808) 342-7347</a>
-</div></header>
-<main id="main" tabindex="-1">
-<section class="hero" id="top" style="padding-top:64px"><div class="wrap hero-grid">
-  <div>
-    <span class="badge"><span class="dot"></span>Honolulu · Residential &amp; commercial</span>
-    <h1>A Honolulu backyard, <em style='font-style:normal;color:var(--highlight)'>transformed.</em></h1>
-    <p class="lede">Full residential and commercial landscaping — lawn care, tree trimming, hardscaping, outdoor lighting, plus outdoor kitchens and fire pits — designed around indoor-outdoor living and protecting Hawaii’s native ecosystem.</p>
-    <div class="hero-cta">
-      <a class="btn btn-accent" href="#quote">Get a quote →</a>
-      <a class="btn btn-ghost" href="tel:+18083427347">Call (808) 342-7347</a>
-    </div>
-    <div class="hero-facts"><div><b>Residential</b>&amp; commercial</div><div><b>Design</b>to outdoor kitchens &amp; fire pits</div><div><b>Honolulu</b>based, Oahu-wide</div></div>
-  </div>
-  <div><div class="calc"><p class="tag" style="color:var(--highlight)">Pick a service — we’ll start your quote there</p><h2 style="color:#fff;font-size:24px">What does your yard need?</h2><div class="pill-row" id="pickRow"><button class="pill" type="button" aria-pressed="true" data-text="Landscape design — tailored to indoor-outdoor living." onclick="pickOpt(this)">Design</button><button class="pill" type="button" aria-pressed="false" data-text="Lawn care — regular care for your yard." onclick="pickOpt(this)">Lawn care</button><button class="pill" type="button" aria-pressed="false" data-text="Tree trimming." onclick="pickOpt(this)">Trees</button><button class="pill" type="button" aria-pressed="false" data-text="Hardscaping or outdoor lighting — patios, paths, light." onclick="pickOpt(this)">Hardscaping / lighting</button></div><p class="big" id="pickOut" style="font-size:20px">Landscape design — tailored to indoor-outdoor living.</p><p class="fine">Pick an option above — the summary updates here. Your exact price comes from the business, not from this demo picker.</p><a class="btn btn-accent" href="#quote" style="width:100%;margin-top:10px">Get my quote →</a></div></div>
-</div></section>
-<section id="services"><div class="wrap">
-  <p class="eyebrow">Services</p>
-  <h2>Design, lawn care, trees, and hardscaping.</h2>
-  <p>From weekly lawn care to a full outdoor living space.</p>
-  <div class="grid3" style="margin-top:20px"><div class="card"><h3>Landscape design</h3><p>Landscape designs tailored to indoor-outdoor living.</p></div><div class="card"><h3>Lawn care</h3><p>Lawn care for homes and businesses.</p></div><div class="card"><h3>Tree trimming</h3><p>Tree trimming.</p></div><div class="card"><h3>Hardscaping</h3><p>Hardscaping — patios, paths and stonework.</p></div><div class="card"><h3>Outdoor lighting</h3><p>Outdoor lighting for evenings outside.</p></div><div class="card"><h3>Outdoor kitchens &amp; fire pits</h3><p>Outdoor kitchens and fire pits.</p></div></div>
-</div></section>
-<section><div class="wrap"><p class="eyebrow">About</p><h2>Designed for Hawaii.</h2><p>Oceanic Landscaping offers full residential and commercial landscaping, with designs tailored to indoor-outdoor living and protecting Hawaii’s native ecosystem. Based in Honolulu, serving Oahu-wide.</p></div></section>
-<section class="alt"><div class="wrap"><p class="eyebrow">Service area</p><h2>Where we work.</h2><p>Serving Honolulu and Oahu-wide.</p><div class="pill-row" style="margin-top:16px"><span class="pill" style="cursor:default">Honolulu</span><span class="pill" style="cursor:default">Ala Moana</span><span class="pill" style="cursor:default">Waikiki</span><span class="pill" style="cursor:default">Manoa</span><span class="pill" style="cursor:default">Kaimuki</span><span class="pill" style="cursor:default">Waialae</span><span class="pill" style="cursor:default">Aina Haina</span><span class="pill" style="cursor:default">Hawaii Kai</span><span class="pill" style="cursor:default">Kahala</span><span class="pill" style="cursor:default">Waimanalo</span><span class="pill" style="cursor:default">Kaneohe</span><span class="pill" style="cursor:default">Kailua</span></div></div></section>
-<section id="reviews"><div class="wrap"><p class="eyebrow">Reviews</p><h2>Professionalism and results.</h2><div class="card" style="margin-top:16px"><p>Reviews highlight professionalism and results.</p></div><div class="placeholder" style="margin-top:20px"><b>Review highlights go here.</b><p style="margin:10px 0 0">Space reserved for the business’s real reviews, added with their approval. No sample quotes are shown.</p></div></div></section>
-<section class="alt"><div class="wrap"><p class="eyebrow">Gallery</p><h2>Before &amp; after projects.</h2><p>Photos of real jobs go here, added by the business.</p><div class="grid3" style="margin-top:20px"><div class="placeholder"><b>Photo 1</b><p style="margin:10px 0 0">Photo to be added by the business.</p></div><div class="placeholder"><b>Photo 2</b><p style="margin:10px 0 0">Photo to be added by the business.</p></div><div class="placeholder"><b>Photo 3</b><p style="margin:10px 0 0">Photo to be added by the business.</p></div></div></div></section>
-<section id="quote"><div class="wrap">
-  <p class="eyebrow">Get a quote</p>
-  <h2>Get a quote.</h2>
-  <p>Tell us your area, the service you need, and send photos of the yard if you have them.</p>
-  <div class="grid2" style="margin-top:20px;align-items:start">
-    <form class="card" id="quoteForm" onsubmit="return submitQuote(event)">
-      <label for="qName">Name</label>
-      <input id="qName" name="name" type="text" autocomplete="name" required>
-      <label for="qPhone">Phone</label>
-      <input id="qPhone" name="phone" type="tel" autocomplete="tel" required>
-      <label for="qEmail">Email</label>
-      <input id="qEmail" name="email" type="email" autocomplete="email">
-      <label for="qArea">Area / town on Oahu</label>
-      <input id="qArea" name="area" type="text" placeholder="e.g. Honolulu, Kailua, Ewa Beach">
-      <label for="qType">What do you need?</label>
-      <select id="qType" name="type"><option>Landscape design</option><option>Lawn care</option><option>Tree trimming</option><option>Hardscaping</option><option>Outdoor lighting</option><option>Outdoor kitchen / fire pit</option></select>
-      <label for="qNotes">Tell us a little more</label>
-      <textarea id="qNotes" name="notes" placeholder="Anything that helps us quote the job — size, timing, photos you can send later."></textarea>
-      <p class="fine">In the live site, this form goes straight to Oceanic Landscaping.</p>
-      <button class="btn btn-accent" type="submit" style="width:100%">Get a quote →</button>
-      <p class="fine" id="formOut" style="margin-top:12px">Demo form — this preview sends nothing.</p>
-    </form>
-    <div>
-      <div class="card">
-        <h3>Prefer to call or email?</h3>
-        <p><b>Phone:</b> <a href="tel:+18083427347">(808) 342-7347</a><br>
-        <b>Email:</b> <a href="mailto:Oceaniclandscaping@gmail.com">Oceaniclandscaping@gmail.com</a><br>
-        <b>Website:</b> <a href="https://oceaniclandscaping.com/">oceaniclandscaping.com</a><br><b>Location:</b> 4348 Waialae Ave. #562, Honolulu, HI 96816</p>
-        <p class="fine">Residential and commercial, Honolulu and Oahu-wide.</p>
-      </div>
-      <div class="card" style="margin-top:20px">
-        <h3>Good to know</h3>
-        <ul class="check"><li>Full residential / commercial landscaping</li><li>Designs for indoor-outdoor living</li><li>Protecting Hawaii’s native ecosystem</li><li>Outdoor kitchens and fire pits</li></ul>
-      </div>
-    </div>
-  </div>
-</div></section>
-<section class="final"><div class="wrap">
-  <h2>Your backyard, transformed.</h2>
-  <p>Get a quote from Oceanic Landscaping.</p>
-  <div style="display:flex;gap:12px;flex-wrap:wrap;justify-content:center;margin-top:22px">
-    <a class="btn btn-accent" href="#quote">Get a quote →</a>
-    <a class="btn btn-ghost" href="tel:+18083427347">Call (808) 342-7347</a>
-  </div>
-</div></section>
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Oceanic Landscaping — Oahu | Free concept preview</title><style>
+*{box-sizing:border-box}body{margin:0;background:#fdfcf7;color:#1e2b1e;font-family:Georgia,'Times New Roman',serif;line-height:1.6}
+.disc{background:#1e2b1e;color:#fff;padding:12px 16px;font-family:Arial,sans-serif;font-size:13px;line-height:1.45}
+.mast{max-width:900px;margin:0 auto;padding:26px 20px 0;text-align:center;border-bottom:3px double #1e2b1e}
+.mast .name{font-size:52px;letter-spacing:.04em;line-height:1}
+.mast .sub{font-family:Arial,sans-serif;letter-spacing:.3em;text-transform:uppercase;font-size:11px;color:#5a6b5a}
+h1{font-size:46px;line-height:1.05;margin:18px auto;max-width:700px}
+.dek{font-size:20px;font-style:italic;color:#3d4a3d;max-width:640px;margin:0 auto}
+.call{display:inline-block;min-height:44px;line-height:44px;padding:0 22px;background:#2e5d3a;color:#fff;text-decoration:none;border-radius:4px;font-family:Arial,sans-serif;font-weight:700;margin:14px 8px 14px 0}
+.wrap{max-width:900px;margin:0 auto;padding:20px 20px 48px}
+.filters{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0}
+.filters button{min-height:44px;padding:0 16px;border:2px solid #2e5d3a;background:#fff;color:#1e2b1e;border-radius:999px;font-size:15px;cursor:pointer;font-family:Arial,sans-serif}
+.filters button[aria-pressed="true"]{background:#2e5d3a;color:#fff}
+.cols{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.story{background:#fff;border:1px solid #d8dccf;padding:18px}
+.story h3{margin:0 0 6px;font-size:22px}.story p{font-family:Arial,sans-serif;font-size:15px;color:#3d4a3d}
+.story .tag{font-family:Arial,sans-serif;font-size:12px;letter-spacing:.15em;text-transform:uppercase;color:#2e5d3a;font-weight:700}
+h2{font-size:28px;border-top:2px solid #1e2b1e;padding-top:14px;margin-top:34px}
+@media(max-width:640px){.cols{grid-template-columns:1fr}.mast .name{font-size:38px}h1{font-size:32px}}
+</style></head><body>
+<div class="disc" role="note">SAMPLE CONCEPT — This is a free sample concept made by Clearpage Studio. It is not Oceanic Landscaping&#x27;s official website and is not endorsed by Oceanic Landscaping. To have it removed, email clearpageoahu@gmail.com.</div>
+
+<header class="mast"><div class="name">OCEANIC</div><div class="sub">Landscaping &middot; Honolulu &middot; O&lsquo;ahu</div>
+<h1>The backyard, as a room of the house.</h1>
+<p class="dek">Full residential and commercial landscaping — designed around indoor-outdoor living, and protecting Hawai&lsquo;i&rsquo;s native ecosystem.</p>
+<p><a class="call" href="tel:+18083427347">Call (808) 342-7347</a></p></header>
+<main class="wrap">
+<h2>Browse the work</h2>
+<p style="font-family:Arial,sans-serif">Tap a section to filter. Project names below are service areas, not claimed photos — ask Oceanic for their project gallery.</p>
+<div class="filters" id="flt">
+<button type="button" data-f="all" aria-pressed="true">All</button>
+<button type="button" data-f="design" aria-pressed="false">Design</button>
+<button type="button" data-f="lawn" aria-pressed="false">Lawn care</button>
+<button type="button" data-f="trees" aria-pressed="false">Tree trimming</button>
+<button type="button" data-f="build" aria-pressed="false">Hardscaping &amp; outdoor living</button>
+<button type="button" data-f="light" aria-pressed="false">Outdoor lighting</button>
+</div>
+<div class="cols" id="grid">
+<div class="story" data-f="design"><span class="tag">Design</span><h3>A plan before a plant</h3><p>Landscape design tailored to how you actually live outside.</p></div>
+<div class="story" data-f="lawn"><span class="tag">Lawn care</span><h3>Steady, kept lawns</h3><p>Regular lawn care for homes and commercial properties.</p></div>
+<div class="story" data-f="trees"><span class="tag">Tree trimming</span><h3>Shape, clear, protect</h3><p>Tree trimming that keeps canopies healthy and roofs clear.</p></div>
+<div class="story" data-f="build"><span class="tag">Hardscaping</span><h3>Stone, patios, structure</h3><p>Hardscaping that holds up to O&lsquo;ahu weather.</p></div>
+<div class="story" data-f="build"><span class="tag">Outdoor living</span><h3>Outdoor kitchens &amp; fire pits</h3><p>Evenings outside — kitchens and fire pits built in.</p></div>
+<div class="story" data-f="light"><span class="tag">Lighting</span><h3>Light after dark</h3><p>Outdoor lighting for paths, trees and gathering spots.</p></div>
+</div>
+<h2>Serving</h2>
+<p>4348 Waialae Ave. #562, Honolulu, HI 96816. Ala Moana, Waikiki, Manoa, Kaimuki, Waialae, Aina Haina, Hawaii Kai, Kahala, Waimanalo, Kaneohe, Kailua — Honolulu and O&lsquo;ahu-wide.</p>
+<p style="font-family:Arial,sans-serif">Phone (808) 342-7347 &middot; Oceaniclandscaping@gmail.com &middot; oceaniclandscaping.com</p>
+<p><a class="call" href="tel:+18083427347">Call (808) 342-7347</a></p>
 </main>
-<footer><div class="wrap">
-  <div class="demo-note" style="margin-bottom:24px">
-    <b>Free concept preview by Clearpage Studio</b> — sample, not the business's official website. Oceanic Landscaping has not endorsed this preview. Built from public information. If you own this business and want this preview removed, email <a href="mailto:clearpageoahu@gmail.com?subject=Remove%20my%20preview">clearpageoahu@gmail.com</a> — removal usually within 2 business days.
-  </div>
-  <p>Oceanic Landscaping · 4348 Waialae Ave. #562, Honolulu, HI 96816 · <a href="tel:+18083427347">(808) 342-7347</a> · <a href="mailto:Oceaniclandscaping@gmail.com">Oceaniclandscaping@gmail.com</a> · <a href="https://oceaniclandscaping.com/">oceaniclandscaping.com</a></p>
-  <p>Concept preview built by Clearpage Studio, Ewa Beach, Oahu · <a href="mailto:clearpageoahu@gmail.com">clearpageoahu@gmail.com</a> · (808) 209-0779</p>
-</div></footer>
 <script>
-function submitQuote(e){e.preventDefault();document.getElementById('formOut').innerHTML='✓ <b>Demo only — nothing was sent.</b> In the live site, this form goes to Oceanic Landscaping.';return false;}
-
-function pickOpt(btn){document.querySelectorAll('#pickRow .pill').forEach(function(p){p.setAttribute('aria-pressed','false');});btn.setAttribute('aria-pressed','true');document.getElementById('pickOut').textContent=btn.getAttribute('data-text');}
-
-</script>
-</body>
-</html>
+document.querySelectorAll('#flt button').forEach(b=>b.addEventListener('click',()=>{
+ document.querySelectorAll('#flt button').forEach(x=>x.setAttribute('aria-pressed','false'));b.setAttribute('aria-pressed','true');
+ const f=b.dataset.f;document.querySelectorAll('#grid .story').forEach(s=>{s.style.display=(f==='all'||s.dataset.f===f)?'block':'none';});}));</script>
+<footer class="disc foot">Sample concept by Clearpage Studio, Ewa Beach — Xavier, (808) 209-0779, clearpageoahu@gmail.com. Not the business&#x27;s official website. Removal: email clearpageoahu@gmail.com.</footer>
+</body></html>

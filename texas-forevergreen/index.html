@@ -4,243 +4,136 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex">
-<meta name="description" content="Texas ForeverGreen — Katy, TX. Fully insured lawn care and landscaping with free estimates, weekly and bi-weekly mowing and maintenance plans, and a veteran discount. Mowi Free concept preview by Clearpage Studio.">
+<meta name="description" content="Texas ForeverGreen — Katy, TX. Fully insured lawn care and landscaping with free estimates, weekly and bi-weekly plans, and a veteran discount. Free concept preview by Clearpage Studio.">
 <title>Texas ForeverGreen — Katy, TX | Free concept preview</title>
 <style>
-:root{
-  --bg:#eef4f2; --bg2:#e2edea; --surface:#ffffff; --ink:#0b1c22; --muted:#3d5560;
-  --teal:#0a7d6c; --teal-bright:#0ba888; --highlight:#2dd4bf; --cyan:#0891b2;
-  --coral:var(--accent); --amber:#b97d0a; --gold:#f5a623;
-  --accent:#c74416; --accent-hover:#a8370f;
-  --hero1:#0b2b33; --hero2:#07332c;
-  --radius:22px; --shadow:0 24px 60px rgba(8,47,44,.16);
-  --wrap:1140px;
-}
 *{box-sizing:border-box}
-html{scroll-behavior:smooth}
-body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;background:var(--bg);color:var(--ink);line-height:1.65;font-size:16px}
-h1,h2,h3{letter-spacing:-.02em;line-height:1.12;margin:0 0 12px}
-h1{font-size:clamp(34px,5vw,54px);font-weight:800}
-h2{font-size:clamp(26px,3.4vw,36px);font-weight:800}
-h3{font-size:20px;font-weight:700}
-p{margin:0 0 14px;color:var(--muted)}
-a{color:var(--teal)}
-:focus-visible{outline:3px solid var(--teal-bright);outline-offset:2px}
-.wrap{max-width:var(--wrap);margin:0 auto;padding:0 20px}
-section{padding:72px 0}
-.mono{font-family:ui-monospace,"SF Mono",Menlo,Consolas,monospace}
-.eyebrow{font-family:ui-monospace,Menlo,Consolas,monospace;text-transform:uppercase;letter-spacing:.12em;font-size:12px;color:var(--teal);font-weight:700;margin-bottom:10px}
-.skip{position:absolute;left:12px;top:-60px;background:#fff;padding:10px 14px;border-radius:8px;font-weight:700;z-index:99}
-.skip:focus{top:12px}
-.preview-bar{background:#fff8e6;border-bottom:1px solid #f0d9a0;color:#5c4a12;font-size:14px;text-align:center;padding:10px 16px}
-.preview-bar b{color:#3d2f00}
-header.nav{position:sticky;top:0;z-index:50;background:rgba(238,244,242,.88);backdrop-filter:blur(12px);border-bottom:1px solid rgba(11,28,34,.08)}
-.nav-in{max-width:var(--wrap);margin:0 auto;padding:14px 20px;display:flex;align-items:center;gap:18px;flex-wrap:wrap}
-.logo{font-weight:800;font-size:18px;color:var(--ink);text-decoration:none}
-.logo span{color:var(--teal)}
-.nav-links{display:flex;gap:18px;flex-wrap:wrap;margin-left:auto}
-.nav-links a{color:var(--muted);text-decoration:none;font-size:14px;font-weight:600}
-.nav-links a:hover{color:var(--ink)}
-.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:12px 22px;border-radius:14px;font-weight:700;font-size:15px;text-decoration:none;border:0;cursor:pointer;transition:transform .12s ease}
-.btn:active{transform:scale(.98)}
-.btn-teal{background:var(--teal-bright);color:#fff}
-.btn-teal:hover{background:var(--teal)}
-.btn-ghost{background:transparent;color:#fff;border:1.5px solid rgba(255,255,255,.4)}
-.btn-dark{background:var(--ink);color:#fff}
-.btn-accent{background:var(--accent);color:#fff}
-.btn-accent:hover{background:var(--accent-hover)}
-.hero{background:linear-gradient(135deg,var(--hero1),var(--hero2));color:#fff;padding:72px 0 80px;position:relative;overflow:hidden}
-.hero::before{content:"";position:absolute;inset:0;background-image:linear-gradient(rgba(45,212,191,.07) 1px,transparent 1px),linear-gradient(90deg,rgba(45,212,191,.07) 1px,transparent 1px);background-size:44px 44px;pointer-events:none}
-.hero::after{content:"";position:absolute;width:520px;height:520px;border-radius:50%;background:radial-gradient(circle,rgba(45,212,191,.28),transparent 65%);top:-160px;right:-80px;pointer-events:none}
-.hero-grid{position:relative;display:grid;grid-template-columns:1.05fr .95fr;gap:48px;align-items:center}
-.badge{display:inline-flex;align-items:center;gap:8px;background:rgba(45,212,191,.14);border:1px solid rgba(45,212,191,.4);color:var(--highlight);border-radius:999px;padding:8px 14px;font-size:13px;font-weight:700;margin-bottom:18px}
-.badge .dot{width:8px;height:8px;border-radius:50%;background:var(--highlight);animation:pulse 2s infinite}
-@keyframes pulse{0%,100%{opacity:1}50%{opacity:.35}}
-.hero h1{color:#fff}
-.hero h1 em{font-style:normal;color:var(--highlight)}
-.hero p.lede{color:rgba(255,255,255,.82);font-size:18px}
-.hero-cta{display:flex;gap:12px;flex-wrap:wrap;margin:22px 0}
-.hero-facts{display:flex;gap:24px;flex-wrap:wrap;font-family:ui-monospace,Menlo,Consolas,monospace;font-size:14px;color:rgba(255,255,255,.85)}
-.hero-facts b{color:#fff;font-size:18px;display:block}
-.stars{color:var(--gold)}
-.alt{background:var(--bg2)}
-.card{background:var(--surface);border-radius:var(--radius);padding:26px;box-shadow:0 10px 30px rgba(8,47,44,.07)}
-.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
-.grid2{display:grid;grid-template-columns:repeat(2,1fr);gap:20px}
-.tag{font-family:ui-monospace,Menlo,Consolas,monospace;text-transform:uppercase;letter-spacing:.1em;font-size:11px;color:var(--teal);font-weight:700}
-.pill{display:inline-flex;padding:9px 16px;border-radius:999px;border:1.5px solid #cbd8d3;background:#fff;font-weight:700;font-size:14px;cursor:pointer;color:var(--muted)}
-.pill[aria-pressed="true"]{background:var(--teal);border-color:var(--teal);color:#fff}
-.pill-row{display:flex;gap:10px;flex-wrap:wrap;margin:14px 0}
-.fine{font-size:13px;color:var(--muted)}
-.calc{background:var(--ink);color:#fff;border-radius:var(--radius);padding:28px}
-.calc .big{font-family:ui-monospace,Menlo,Consolas,monospace;font-size:clamp(26px,4vw,36px);font-weight:700;color:var(--highlight);line-height:1.15}
-.calc label{display:block;font-weight:700;margin:16px 0 6px}
-.calc input[type=range]{width:100%;accent-color:var(--teal-bright)}
-.calc .fine{color:rgba(255,255,255,.6)}
-.calc input[type=number]{width:110px;padding:10px;border-radius:12px;border:1.5px solid #cbd8d3;font:inherit}
-.check{list-style:none;padding:0;margin:16px 0}
-.check li{padding:6px 0 6px 28px;position:relative;color:var(--muted)}
-.check li::before{content:"✓";position:absolute;left:0;color:var(--teal);font-weight:800}
-.placeholder{border:2px dashed #9db8b0;border-radius:16px;padding:32px 20px;text-align:center;color:var(--muted);background:#f7faf9}
-.placeholder b{color:var(--ink)}
-input,select,textarea{width:100%;padding:12px;border-radius:12px;border:1.5px solid #cbd8d3;font:inherit;margin:6px 0 12px;background:#fff;color:var(--ink)}
-textarea{min-height:90px;resize:vertical}
-label{font-weight:700}
-.final{background:linear-gradient(135deg,var(--hero1),var(--hero2));color:#fff;text-align:center}
-.final h2{color:#fff}
-.final p{color:rgba(255,255,255,.8)}
-footer{padding:36px 0 48px;font-size:14px;color:var(--muted)}
-footer a{margin-right:14px;color:var(--muted)}
-.demo-note{background:#fff8e6;border:1px solid #f0d9a0;border-radius:12px;padding:14px 16px;font-size:14px}
-.demo-note b{color:var(--ink)}
-@media (max-width:900px){
-  .hero-grid{grid-template-columns:1fr}
-  .grid3,.grid2{grid-template-columns:1fr}
-  section{padding:56px 0}
-}
-@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto}}
+body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;background:#f4f1e4;color:#1c2b1a;line-height:1.6;font-size:16px}
+a{color:#0d5c2e}
+:focus-visible{outline:3px solid #f2b705;outline-offset:2px}
+.bar{background:#fff8e6;border-bottom:1px solid #f0d9a0;color:#5c4a12;font-size:14px;text-align:center;padding:10px 16px;line-height:1.5}
+.bar b{color:#3d2f00}
+.hero{background:#0d3b1e;color:#fff;padding:64px 0 70px;position:relative;overflow:hidden}
+.hero::after{content:"★";position:absolute;right:-30px;bottom:-90px;font-size:340px;color:rgba(242,183,5,.14);line-height:1}
+.wrap{max-width:1100px;margin:0 auto;padding:0 20px;position:relative}
+.top{display:flex;justify-content:space-between;align-items:center;gap:14px;flex-wrap:wrap}
+.logo{font-weight:900;font-size:22px;letter-spacing:-.02em}
+.logo span{color:#f2b705}
+.top a{color:#fff;font-weight:700;text-decoration:none;min-height:44px;display:inline-flex;align-items:center}
+.hero h1{font-size:clamp(46px,9vw,96px);line-height:.95;font-weight:900;letter-spacing:-.03em;margin:38px 0 14px;text-transform:uppercase}
+.hero h1 span{color:#f2b705}
+.hero p.lede{font-size:19px;color:#d8e8d2;max-width:640px}
+.stars{color:#f2b705;font-size:20px;letter-spacing:2px}
+.rating{font-weight:700;margin:18px 0 0}
+.cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:26px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:13px 24px;border-radius:10px;font-weight:800;font-size:15px;text-decoration:none;border:0;cursor:pointer}
+.btn-gold{background:#f2b705;color:#1c2b1a}
+.btn-gold:hover{background:#d9a404}
+.btn-ghost{background:transparent;color:#fff;border:2px solid rgba(255,255,255,.55)}
+section{padding:64px 0}
+h2{font-size:clamp(28px,4vw,40px);font-weight:900;letter-spacing:-.02em;margin:0 0 10px;text-transform:uppercase}
+.sub{color:#4a5a44;margin:0 0 24px;font-size:17px}
+.toggle{display:inline-flex;background:#e3ddc6;border-radius:999px;padding:5px;gap:4px;margin-bottom:24px}
+.toggle button{border:0;background:transparent;padding:11px 22px;border-radius:999px;font:inherit;font-weight:800;font-size:15px;cursor:pointer;min-height:44px;color:#3d4a38}
+.toggle button[aria-pressed="true"]{background:#0d3b1e;color:#fff}
+.plans{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}
+.plan-card{background:#fff;border-radius:16px;padding:26px;box-shadow:0 10px 30px rgba(13,59,30,.10)}
+.plan-card h3{margin:0 0 6px;font-size:22px}
+.plan-card ul{margin:12px 0 0;padding-left:20px;color:#3d4a38}
+.plan-card li{margin-bottom:8px}
+.plan-card .tag{display:inline-block;background:#0d3b1e;color:#f2b705;font-size:12px;font-weight:800;letter-spacing:.1em;text-transform:uppercase;border-radius:999px;padding:6px 12px}
+.svc{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.svc div{background:#fff;border-top:6px solid #0d5c2e;border-radius:12px;padding:22px}
+.svc h3{margin:0 0 6px;font-size:19px}
+.svc p{margin:0;color:#4a5a44}
+.badge-row{display:flex;gap:14px;flex-wrap:wrap}
+.badge{background:#0d3b1e;color:#fff;border-radius:12px;padding:18px 22px;font-weight:700}
+.badge span{color:#f2b705}
+.areas{color:#4a5a44;font-size:17px}
+.areas b{color:#0d3b1e}
+footer{background:#0d3b1e;color:#cfe0c8;font-size:14px;padding:34px 20px;text-align:center;line-height:1.7}
+footer a{color:#f2b705}
+footer b{color:#fff}
+@media(max-width:700px){.plans,.svc{grid-template-columns:1fr}}
 </style>
 </head>
 <body>
-<a class="skip" href="#main">Skip to main content</a>
-<div class="preview-bar"><b>Free concept preview by Clearpage Studio</b> — sample, not the business's official website. Texas ForeverGreen has not endorsed this preview.</div>
-<header class="nav"><div class="nav-in">
-  <a class="logo" href="#top">Texas ForeverGreen</a>
-  <nav class="nav-links" aria-label="Main">
-    <a href="#services">Services</a><a href="#how">How it works</a><a href="#reviews">Reviews</a><a href="#quote">Get a Quote</a>
-  </nav>
-  <a class="btn btn-teal" href="tel:+8324499304" style="min-height:44px;padding:10px 18px">(832) 449-9304</a>
-</div></header>
-
-<main id="main" tabindex="-1">
-<section class="hero" id="top" style="padding-top:64px"><div class="wrap hero-grid">
-  <div>
-    <span class="badge"><span class="dot"></span>Fully insured · Free estimates · Veteran discount</span>
-    <h1>Katy lawn care &amp; landscaping, <em>done right.</em></h1>
-    <p class="lede">Fully insured lawn care and landscaping with free estimates, weekly and bi-weekly mowing and maintenance plans, and a veteran discount. Mowing, hardscaping, planting, sod installation, fertilization, and tree and shrub trimming.</p>
-    <div class="hero-cta">
-      <a class="btn btn-accent" href="#quote">Get a free quote →</a>
-      <a class="btn btn-ghost" href="tel:+8324499304">Call (832) 449-9304</a>
-    </div>
-    <div class="hero-facts"><div><b>5.0 ★</b>on Google</div><div><b>Weekly &amp; bi-weekly</b>mowing plans</div><div><b>Veteran discount</b></div></div>
+<div class="bar"><b>Free concept preview by Clearpage Studio</b> — sample, not the business's official website. Texas ForeverGreen has not endorsed this preview.</div>
+<div class="hero"><div class="wrap">
+  <div class="top"><div class="logo">TEXAS <span>FOREVER</span>GREEN</div><a href="tel:+18324499304">(832) 449-9304</a></div>
+  <h1>Katy lawn care, <span>done right.</span></h1>
+  <p class="lede">Fully insured lawn care and landscaping across Katy and West Houston. Free estimates, weekly and bi-weekly mowing plans, and a veteran discount.</p>
+  <p class="rating"><span class="stars">★★★★★</span> 5.0 on Google, as shown on the company's own site</p>
+  <div class="cta">
+    <a class="btn btn-gold" href="tel:+18324499304">Call (832) 449-9304</a>
+    <a class="btn btn-ghost" href="mailto:Katy@txforevergreen.com">Get a free quote</a>
   </div>
-  <div>
-    <div class="calc" id="estimator">
-      <p class="tag" style="color:var(--highlight)">Pick one — it takes seconds</p>
-      <h2 style="color:#fff;font-size:24px">Pick a mowing plan</h2>
-      <div class="pill-row" id="optRow" role="group" aria-label="Pick a mowing plan"><button class="pill" type="button" aria-pressed="true" data-note="Mowing and maintenance every week — the tidiest lawn, all season. Free estimate." onclick="pickOpt(this)">Weekly mowing</button><button class="pill" type="button" aria-pressed="false" data-note="Mowing and maintenance every two weeks. Free estimate." onclick="pickOpt(this)">Bi-weekly mowing</button><button class="pill" type="button" aria-pressed="false" data-note="A one-off visit, sod, planting or trimming. Free estimate." onclick="pickOpt(this)">One-off / seasonal</button></div>
-      <p class="big" id="optOut" style="font-size:18px">Mowing and maintenance every week — the tidiest lawn, all season. Free estimate.</p>
-      <p class="fine">Pick a plan to see what it covers. No prices are shown here — Texas ForeverGreen gives free estimates.</p>
-      <a class="btn btn-accent" href="#quote" style="width:100%;margin-top:10px">Get a free quote →</a>
-    </div>
+</div></div>
+<main>
+<section><div class="wrap">
+  <h2>Pick your plan</h2>
+  <p class="sub">Weekly or bi-weekly — same crew, same standard. Tap a plan to see what it covers.</p>
+  <div class="toggle" role="group" aria-label="Mowing plan">
+    <button id="btnW" aria-pressed="true" type="button">Weekly</button>
+    <button id="btnB" aria-pressed="false" type="button">Bi-weekly</button>
+  </div>
+  <div class="plans">
+    <div class="plan-card"><span class="tag" id="planTag">Most popular</span><h3 id="planTitle">Weekly mowing &amp; maintenance</h3>
+      <ul id="planList">
+        <li>Mowing every week through the growing season</li>
+        <li>Regular maintenance visits to keep the yard tidy</li>
+        <li>Free estimate before any work starts</li>
+      </ul></div>
+    <div class="plan-card"><span class="tag" style="background:#f2b705;color:#1c2b1a">Good to know</span><h3>Veteran discount</h3>
+      <ul><li>Texas ForeverGreen offers a veteran discount — ask about it when you request your free estimate.</li><li>Free estimates on every job, weekly or bi-weekly.</li><li>Fully insured lawn care and landscaping.</li></ul></div>
   </div>
 </div></section>
 
-<section id="how"><div class="wrap">
-  <p class="eyebrow">How it works</p>
-  <h2>How it works</h2>
-  <div class="grid3" style="margin-top:20px"><div class="card"><p class="tag">Step 1</p><h3>Free estimate</h3><p>Free estimates — tell us about your yard.</p></div><div class="card"><p class="tag">Step 2</p><h3>Pick a plan</h3><p>Weekly or bi-weekly mowing and maintenance.</p></div><div class="card"><p class="tag">Step 3</p><h3>Done right</h3><p>Fully insured work, with a veteran discount.</p></div></div>
-</div></section>
-
-<section id="services" class="alt"><div class="wrap">
-  <p class="eyebrow">Services</p>
-  <h2>What we do.</h2>
-  <p>Serving Katy, TX. Serves Katy, Cinco Ranch, Fulshear, Richmond, Brookshire and greater West Houston.</p>
-  <div class="grid3" style="margin-top:20px"><div class="card"><h3>Mowing &amp; Maintenance</h3><p>Weekly and bi-weekly mowing and maintenance plans.</p><ul class="check"><li>Weekly plans</li><li>Bi-weekly plans</li></ul></div><div class="card"><h3>Landscaping</h3><p>Hardscaping, planting and sod installation.</p><ul class="check"><li>Hardscaping</li><li>Planting</li><li>Sod installation</li></ul></div><div class="card"><h3>Fertilization &amp; Trimming</h3><p>Fertilization and tree and shrub trimming.</p><ul class="check"><li>Fertilization</li><li>Tree &amp; shrub trimming</li></ul></div></div>
-</div></section>
-
-<section id="reviews"><div class="wrap">
-  <p class="eyebrow">Reviews</p>
-  <h2><span class="stars">★★★★★</span> 5.0 on Google.</h2>
-  <p>That rating is as shown on the business's own site — see the review highlights space below.</p>
-  <div class="placeholder" style="margin-top:20px">
-    <b>Review highlights go here.</b>
-    <p style="margin:10px 0 0">Space reserved for the business's real reviews, added with their approval. No sample quotes are shown — only the verified overall rating above (5.0 on Google, as shown on its own site.).</p>
+<section style="background:#fff"><div class="wrap">
+  <h2>More than mowing</h2>
+  <p class="sub">One crew for the whole yard.</p>
+  <div class="svc">
+    <div><h3>Mowing</h3><p>Weekly and bi-weekly mowing and maintenance plans.</p></div>
+    <div><h3>Hardscaping</h3><p>Stone and hardscape features built into the yard.</p></div>
+    <div><h3>Planting</h3><p>New planting to fill out beds and borders.</p></div>
+    <div><h3>Sod installation</h3><p>Fresh sod for a new or worn-out lawn.</p></div>
+    <div><h3>Fertilization</h3><p>Feeding the lawn so it stays green and thick.</p></div>
+    <div><h3>Tree &amp; shrub trimming</h3><p>Keeping trees and shrubs shaped and healthy.</p></div>
   </div>
 </div></section>
 
-<section class="alt"><div class="wrap">
-  <p class="eyebrow">Photos</p>
-  <h2>See the work.</h2>
-  <p>Before-and-after photos of real Texas ForeverGreen jobs go here.</p>
-  <div class="grid3" style="margin-top:20px">
-    <div class="placeholder"><b>Photo 1</b><p style="margin:10px 0 0">Photo to be added by the business.</p></div>
-    <div class="placeholder"><b>Photo 2</b><p style="margin:10px 0 0">Photo to be added by the business.</p></div>
-    <div class="placeholder"><b>Photo 3</b><p style="margin:10px 0 0">Photo to be added by the business.</p></div>
+<section><div class="wrap">
+  <h2>Serving West Houston</h2>
+  <p class="areas"><b>Katy</b> &middot; Cinco Ranch &middot; Fulshear &middot; Richmond &middot; Brookshire &middot; greater West Houston</p>
+  <div class="badge-row" style="margin-top:26px">
+    <div class="badge"><span>★ 5.0</span> Google rating</div>
+    <div class="badge">Fully <span>insured</span></div>
+    <div class="badge">Free <span>estimates</span></div>
+    <div class="badge"><span>Veteran</span> discount</div>
   </div>
-</div></section>
-
-<section id="quote"><div class="wrap">
-  <p class="eyebrow">Get a quote</p>
-  <h2>Get a free quote today.</h2>
-  <p>Tell us about your job. A simpler, modern site should make it easy to call or get a quote — this preview shows how.</p>
-  <div class="grid2" style="margin-top:20px;align-items:start">
-    <form class="card" id="quoteForm" onsubmit="return submitQuote(event)">
-      <label for="qName">Name</label>
-      <input id="qName" name="name" type="text" autocomplete="name" required>
-      <label for="qPhone">Phone</label>
-      <input id="qPhone" name="phone" type="tel" autocomplete="tel" required>
-      <label for="qEmail">Email</label>
-      <input id="qEmail" name="email" type="email" autocomplete="email">
-      <label for="qService">What do you need?</label>
-      <select id="qService" name="service"><option>Weekly mowing plan</option><option>Bi-weekly mowing plan</option><option>Hardscaping</option><option>Planting</option><option>Sod installation</option><option>Fertilization</option><option>Tree & shrub trimming</option><option>Something else</option></select>
-      <label for="qMsg">Tell us about the job</label>
-      <textarea id="qMsg" name="message" placeholder="A few lines about what you need — where, when, and anything unusual."></textarea>
-      <button class="btn btn-accent" type="submit" style="width:100%">Get a free quote →</button>
-      <p class="fine" id="formOut" style="margin-top:12px">Demo form — this preview sends nothing.</p>
-    </form>
-    <div>
-      <div class="card">
-        <h3>Prefer to call or email?</h3>
-        <p><b>Phone:</b> <a href="tel:+8324499304">(832) 449-9304</a><br>
-        <b>Email:</b> <a href="mailto:Katy@txforevergreen.com">Katy@txforevergreen.com</a><br>
-        <b>Website:</b> <a href="https://txforevergreen.com/">txforevergreen.com</a></p>
-        <p class="fine">Katy, TX. Serves Katy, Cinco Ranch, Fulshear, Richmond, Brookshire and greater West Houston.</p>
-      </div>
-      <div class="card" style="margin-top:20px">
-        <h3>Why Texas ForeverGreen</h3>
-        <ul class="check">
-          <li>Fully insured · Free estimates · Veteran discount</li>
-          <li>Free quote — call, or use the form</li>
-          <li>A simpler site that turns a visit into a call</li>
-        </ul>
-      </div>
-    </div>
-  </div>
-</div></section>
-
-<section class="final"><div class="wrap">
-  <h2>Ready when you are.</h2>
-  <p>Get a free quote, or just call and tell us about the job.</p>
-  <div style="display:flex;gap:12px;flex-wrap:wrap;justify-content:center;margin-top:22px">
-    <a class="btn btn-accent" href="#quote">Get a free quote →</a>
-    <a class="btn btn-ghost" href="tel:+8324499304">Call (832) 449-9304</a>
-  </div>
+  <p style="margin-top:26px"><b>Phone:</b> <a href="tel:+18324499304">(832) 449-9304</a> &middot; <b>Email:</b> <a href="mailto:Katy@txforevergreen.com">Katy@txforevergreen.com</a></p>
 </div></section>
 </main>
-
-<footer><div class="wrap">
-  <div class="demo-note" style="margin-bottom:24px">
-    <b>Free concept preview by Clearpage Studio</b> — sample, not the business's official website. Texas ForeverGreen has not endorsed this preview. Built from public information. If you own this business and want this preview removed, email <a href="mailto:clearpageoahu@gmail.com?subject=Remove%20my%20preview">clearpageoahu@gmail.com</a> — removal usually within 2 business days.
-  </div>
-  <p>Texas ForeverGreen · Katy, TX · <a href="tel:+8324499304">(832) 449-9304</a> · <a href="mailto:Katy@txforevergreen.com">Katy@txforevergreen.com</a> · <a href="https://txforevergreen.com/">txforevergreen.com</a></p>
-  <p>Concept preview built by Clearpage Studio, Ewa Beach, Oahu · <a href="mailto:clearpageoahu@gmail.com">clearpageoahu@gmail.com</a> · (808) 209-0779</p>
-</div></footer>
-
+<footer>
+  <b>Free concept preview by Clearpage Studio</b> — sample, not the business's official website. Texas ForeverGreen has not endorsed this preview. Built from public information.<br>
+  If you own this business and want this preview removed, email <a href="mailto:clearpageoahu@gmail.com?subject=Remove%20my%20preview">clearpageoahu@gmail.com</a> — removal usually within 2 business days.<br>
+  Concept preview built by Clearpage Studio, Ewa Beach, Oahu &middot; <a href="mailto:clearpageoahu@gmail.com">clearpageoahu@gmail.com</a> &middot; (808) 209-0779
+</footer>
 <script>
-// Sample rates / ranges in this demo are placeholders only — clearly labelled
-// in the page, NOT the business's price. The real price comes from a free quote.
-function pickOpt(btn){
-  document.querySelectorAll('#optRow .pill').forEach(function(p){ p.setAttribute('aria-pressed','false'); });
-  btn.setAttribute('aria-pressed','true');
-  document.getElementById('optOut').textContent = btn.getAttribute('data-note');
-}
-function submitQuote(e){
-  e.preventDefault();
-  document.getElementById('formOut').innerHTML =
-    '✓ <b>Demo only — nothing was sent.</b> In the live site, this form goes to Texas ForeverGreen.';
-  return false;
-}
+(function(){
+  var w=document.getElementById('btnW'),b=document.getElementById('btnB');
+  var tag=document.getElementById('planTag'),title=document.getElementById('planTitle'),list=document.getElementById('planList');
+  var weekly=['Mowing every week through the growing season','Regular maintenance visits to keep the yard tidy','Free estimate before any work starts'];
+  var biweekly=['Mowing every two weeks','Regular maintenance visits on the same bi-weekly rhythm','Free estimate before any work starts'];
+  function set(mode){
+    w.setAttribute('aria-pressed',mode==='w');b.setAttribute('aria-pressed',mode==='b');
+    var items=mode==='w'?weekly:biweekly;
+    title.textContent=mode==='w'?'Weekly mowing & maintenance':'Bi-weekly mowing & maintenance';
+    tag.textContent=mode==='w'?'Most popular':'Lighter schedule';
+    list.innerHTML=items.map(function(i){return '<li>'+i+'</li>'}).join('');
+  }
+  w.addEventListener('click',function(){set('w')});b.addEventListener('click',function(){set('b')});
+})();
 </script>
 </body>
 </html>

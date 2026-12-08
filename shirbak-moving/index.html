@@ -4,243 +4,148 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex">
-<meta name="description" content="ShirBak Moving Co — Evergreen Park, IL. A local moving company — local moves only — based in Evergreen Park, open every day 7 AM–8 PM. Local moving, apartment and condo moves, smal Free concept preview by Clearpage Studio.">
+<meta name="description" content="ShirBak Moving Co — Evergreen Park, IL. Local-only movers for Chicago and surrounding suburbs, open every day 7 AM–8 PM. 4.9 from 151 Google reviews. Free concept preview by Clearpage Studio.">
 <title>ShirBak Moving Co — Evergreen Park, IL | Free concept preview</title>
 <style>
-:root{
-  --bg:#eef4f2; --bg2:#e2edea; --surface:#ffffff; --ink:#0b1c22; --muted:#3d5560;
-  --teal:#0a7d6c; --teal-bright:#0ba888; --highlight:#2dd4bf; --cyan:#0891b2;
-  --coral:var(--accent); --amber:#b97d0a; --gold:#f5a623;
-  --accent:#c74416; --accent-hover:#a8370f;
-  --hero1:#0b2b33; --hero2:#07332c;
-  --radius:22px; --shadow:0 24px 60px rgba(8,47,44,.16);
-  --wrap:1140px;
-}
 *{box-sizing:border-box}
-html{scroll-behavior:smooth}
-body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;background:var(--bg);color:var(--ink);line-height:1.65;font-size:16px}
-h1,h2,h3{letter-spacing:-.02em;line-height:1.12;margin:0 0 12px}
-h1{font-size:clamp(34px,5vw,54px);font-weight:800}
-h2{font-size:clamp(26px,3.4vw,36px);font-weight:800}
-h3{font-size:20px;font-weight:700}
-p{margin:0 0 14px;color:var(--muted)}
-a{color:var(--teal)}
-:focus-visible{outline:3px solid var(--teal-bright);outline-offset:2px}
-.wrap{max-width:var(--wrap);margin:0 auto;padding:0 20px}
-section{padding:72px 0}
-.mono{font-family:ui-monospace,"SF Mono",Menlo,Consolas,monospace}
-.eyebrow{font-family:ui-monospace,Menlo,Consolas,monospace;text-transform:uppercase;letter-spacing:.12em;font-size:12px;color:var(--teal);font-weight:700;margin-bottom:10px}
-.skip{position:absolute;left:12px;top:-60px;background:#fff;padding:10px 14px;border-radius:8px;font-weight:700;z-index:99}
-.skip:focus{top:12px}
-.preview-bar{background:#fff8e6;border-bottom:1px solid #f0d9a0;color:#5c4a12;font-size:14px;text-align:center;padding:10px 16px}
-.preview-bar b{color:#3d2f00}
-header.nav{position:sticky;top:0;z-index:50;background:rgba(238,244,242,.88);backdrop-filter:blur(12px);border-bottom:1px solid rgba(11,28,34,.08)}
-.nav-in{max-width:var(--wrap);margin:0 auto;padding:14px 20px;display:flex;align-items:center;gap:18px;flex-wrap:wrap}
-.logo{font-weight:800;font-size:18px;color:var(--ink);text-decoration:none}
-.logo span{color:var(--teal)}
-.nav-links{display:flex;gap:18px;flex-wrap:wrap;margin-left:auto}
-.nav-links a{color:var(--muted);text-decoration:none;font-size:14px;font-weight:600}
-.nav-links a:hover{color:var(--ink)}
-.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:12px 22px;border-radius:14px;font-weight:700;font-size:15px;text-decoration:none;border:0;cursor:pointer;transition:transform .12s ease}
-.btn:active{transform:scale(.98)}
-.btn-teal{background:var(--teal-bright);color:#fff}
-.btn-teal:hover{background:var(--teal)}
-.btn-ghost{background:transparent;color:#fff;border:1.5px solid rgba(255,255,255,.4)}
-.btn-dark{background:var(--ink);color:#fff}
-.btn-accent{background:var(--accent);color:#fff}
-.btn-accent:hover{background:var(--accent-hover)}
-.hero{background:linear-gradient(135deg,var(--hero1),var(--hero2));color:#fff;padding:72px 0 80px;position:relative;overflow:hidden}
-.hero::before{content:"";position:absolute;inset:0;background-image:linear-gradient(rgba(45,212,191,.07) 1px,transparent 1px),linear-gradient(90deg,rgba(45,212,191,.07) 1px,transparent 1px);background-size:44px 44px;pointer-events:none}
-.hero::after{content:"";position:absolute;width:520px;height:520px;border-radius:50%;background:radial-gradient(circle,rgba(45,212,191,.28),transparent 65%);top:-160px;right:-80px;pointer-events:none}
-.hero-grid{position:relative;display:grid;grid-template-columns:1.05fr .95fr;gap:48px;align-items:center}
-.badge{display:inline-flex;align-items:center;gap:8px;background:rgba(45,212,191,.14);border:1px solid rgba(45,212,191,.4);color:var(--highlight);border-radius:999px;padding:8px 14px;font-size:13px;font-weight:700;margin-bottom:18px}
-.badge .dot{width:8px;height:8px;border-radius:50%;background:var(--highlight);animation:pulse 2s infinite}
-@keyframes pulse{0%,100%{opacity:1}50%{opacity:.35}}
-.hero h1{color:#fff}
-.hero h1 em{font-style:normal;color:var(--highlight)}
-.hero p.lede{color:rgba(255,255,255,.82);font-size:18px}
-.hero-cta{display:flex;gap:12px;flex-wrap:wrap;margin:22px 0}
-.hero-facts{display:flex;gap:24px;flex-wrap:wrap;font-family:ui-monospace,Menlo,Consolas,monospace;font-size:14px;color:rgba(255,255,255,.85)}
-.hero-facts b{color:#fff;font-size:18px;display:block}
-.stars{color:var(--gold)}
-.alt{background:var(--bg2)}
-.card{background:var(--surface);border-radius:var(--radius);padding:26px;box-shadow:0 10px 30px rgba(8,47,44,.07)}
-.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
-.grid2{display:grid;grid-template-columns:repeat(2,1fr);gap:20px}
-.tag{font-family:ui-monospace,Menlo,Consolas,monospace;text-transform:uppercase;letter-spacing:.1em;font-size:11px;color:var(--teal);font-weight:700}
-.pill{display:inline-flex;padding:9px 16px;border-radius:999px;border:1.5px solid #cbd8d3;background:#fff;font-weight:700;font-size:14px;cursor:pointer;color:var(--muted)}
-.pill[aria-pressed="true"]{background:var(--teal);border-color:var(--teal);color:#fff}
-.pill-row{display:flex;gap:10px;flex-wrap:wrap;margin:14px 0}
-.fine{font-size:13px;color:var(--muted)}
-.calc{background:var(--ink);color:#fff;border-radius:var(--radius);padding:28px}
-.calc .big{font-family:ui-monospace,Menlo,Consolas,monospace;font-size:clamp(26px,4vw,36px);font-weight:700;color:var(--highlight);line-height:1.15}
-.calc label{display:block;font-weight:700;margin:16px 0 6px}
-.calc input[type=range]{width:100%;accent-color:var(--teal-bright)}
-.calc .fine{color:rgba(255,255,255,.6)}
-.calc input[type=number]{width:110px;padding:10px;border-radius:12px;border:1.5px solid #cbd8d3;font:inherit}
-.check{list-style:none;padding:0;margin:16px 0}
-.check li{padding:6px 0 6px 28px;position:relative;color:var(--muted)}
-.check li::before{content:"✓";position:absolute;left:0;color:var(--teal);font-weight:800}
-.placeholder{border:2px dashed #9db8b0;border-radius:16px;padding:32px 20px;text-align:center;color:var(--muted);background:#f7faf9}
-.placeholder b{color:var(--ink)}
-input,select,textarea{width:100%;padding:12px;border-radius:12px;border:1.5px solid #cbd8d3;font:inherit;margin:6px 0 12px;background:#fff;color:var(--ink)}
-textarea{min-height:90px;resize:vertical}
-label{font-weight:700}
-.final{background:linear-gradient(135deg,var(--hero1),var(--hero2));color:#fff;text-align:center}
-.final h2{color:#fff}
-.final p{color:rgba(255,255,255,.8)}
-footer{padding:36px 0 48px;font-size:14px;color:var(--muted)}
-footer a{margin-right:14px;color:var(--muted)}
-.demo-note{background:#fff8e6;border:1px solid #f0d9a0;border-radius:12px;padding:14px 16px;font-size:14px}
-.demo-note b{color:var(--ink)}
-@media (max-width:900px){
-  .hero-grid{grid-template-columns:1fr}
-  .grid3,.grid2{grid-template-columns:1fr}
-  section{padding:56px 0}
-}
-@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto}}
+body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;background:#f7f4ee;color:#22303a;line-height:1.65;font-size:16px}
+a{color:#14455e}
+:focus-visible{outline:3px solid #c96a1e;outline-offset:2px}
+.bar{background:#fff8e6;border-bottom:1px solid #f0d9a0;color:#5c4a12;font-size:14px;text-align:center;padding:10px 16px;line-height:1.5}
+.bar b{color:#3d2f00}
+.wrap{max-width:1020px;margin:0 auto;padding:0 20px}
+.topbar{display:flex;justify-content:space-between;align-items:center;gap:14px;flex-wrap:wrap;padding:18px 0}
+.logo{font-weight:900;font-size:22px;color:#14455e;letter-spacing:-.02em}
+.logo span{color:#c96a1e}
+.topbar a{color:#14455e;font-weight:700;text-decoration:none;min-height:44px;display:inline-flex;align-items:center}
+.hero{padding:40px 0 52px}
+.hero h1{font-size:clamp(36px,6vw,58px);line-height:1.08;margin:10px 0 14px;color:#14455e;font-weight:900;letter-spacing:-.02em}
+.hero h1 span{color:#c96a1e}
+.lede{font-size:19px;color:#44586a;max-width:640px}
+.rating{font-weight:700;margin-top:16px}
+.rating .stars{color:#c96a1e}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:13px 24px;border-radius:10px;font-weight:800;font-size:15px;text-decoration:none;border:0;cursor:pointer}
+.btn-blue{background:#14455e;color:#fff}
+.btn-blue:hover{background:#0d3245}
+.btn-line{background:transparent;color:#14455e;border:2px solid #14455e}
+.cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:24px}
+.day{background:#14455e;color:#fff;border-radius:18px;padding:32px 28px}
+.day h2{color:#fff}
+.day .sub{color:#bcd2de}
+.tl{position:relative;margin:10px 0 0;padding-left:110px}
+.tl::before{content:"";position:absolute;left:86px;top:6px;bottom:6px;width:3px;background:#c96a1e}
+.tl div{position:relative;padding:12px 0}
+.tl .t{position:absolute;left:-110px;top:12px;width:86px;text-align:right;font-weight:800;color:#ffb25e;font-size:14px}
+.tl .t::after{content:"";position:absolute;right:-30px;top:6px;width:12px;height:12px;border-radius:50%;background:#c96a1e;border:2px solid #14455e}
+.tl b{display:block;font-size:17px}
+.tl span{color:#bcd2de;font-size:15px}
+section{padding:52px 0}
+h2{font-size:clamp(26px,4vw,36px);color:#14455e;margin:0 0 8px;font-weight:900}
+.sub{color:#5a6d7d;margin:0 0 24px}
+.planner{background:#fff;border-radius:18px;padding:28px;box-shadow:0 12px 34px rgba(20,69,94,.10)}
+.planner .q{font-weight:800;margin:0 0 10px;color:#14455e}
+.opts{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:20px}
+.opts button{border:2px solid #c6d0da;background:#f7f4ee;color:#22303a;border-radius:999px;padding:11px 18px;font:inherit;font-weight:700;font-size:14px;cursor:pointer;min-height:44px}
+.opts button[aria-pressed="true"]{background:#14455e;border-color:#14455e;color:#fff}
+.plan-out{background:#eef4f6;border-radius:12px;padding:20px 22px}
+.plan-out h3{margin:0 0 8px;color:#14455e;font-size:19px}
+.plan-out ul{margin:0;padding-left:20px;color:#3d4f5e}
+.plan-out li{margin-bottom:6px}
+.svc{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.svc div{background:#fff;border-radius:12px;padding:20px;border:1px solid #e2ddd2}
+.svc h3{margin:0 0 6px;font-size:17px;color:#14455e}
+.svc p{margin:0;color:#5a6d7d;font-size:15px}
+.contact{font-size:17px;color:#44586a}
+footer{background:#14455e;color:#bcd2de;font-size:14px;padding:34px 20px;text-align:center;line-height:1.7}
+footer a{color:#ffb25e}
+footer b{color:#fff}
+@media(max-width:700px){.svc{grid-template-columns:1fr}.tl{padding-left:96px}.tl .t{left:-96px;width:72px}}
 </style>
 </head>
 <body>
-<a class="skip" href="#main">Skip to main content</a>
-<div class="preview-bar"><b>Free concept preview by Clearpage Studio</b> — sample, not the business's official website. ShirBak Moving Co has not endorsed this preview.</div>
-<header class="nav"><div class="nav-in">
-  <a class="logo" href="#top">ShirBak Moving</a>
-  <nav class="nav-links" aria-label="Main">
-    <a href="#services">Services</a><a href="#how">How it works</a><a href="#reviews">Reviews</a><a href="#quote">Get a Quote</a>
-  </nav>
-  <a class="btn btn-teal" href="tel:+7085295570" style="min-height:44px;padding:10px 18px">(708) 529-5570</a>
-</div></header>
+<div class="bar"><b>Free concept preview by Clearpage Studio</b> — sample, not the business's official website. ShirBak Moving Co has not endorsed this preview.</div>
+<div class="wrap">
+<header class="topbar"><div class="logo">SHIRBAK <span>MOVING CO</span></div><a href="tel:+17085295570">(708) 529-5570</a></header>
+<main>
+<div class="hero">
+  <h1>Chicago's <span>local-only</span> movers.</h1>
+  <p class="lede">Based in Evergreen Park, serving Chicago and the surrounding suburbs — local moves only, open every day from 7 AM to 8 PM.</p>
+  <p class="rating"><span class="stars">★★★★★</span> 4.9 from 151 Google reviews, as shown on the company's own site</p>
+  <div class="cta">
+    <a class="btn btn-blue" href="tel:+17085295570">Call (708) 529-5570</a>
+    <a class="btn btn-line" href="mailto:ShirBakMovingCo@gmail.com">Free estimate</a>
+  </div>
+</div>
 
-<main id="main" tabindex="-1">
-<section class="hero" id="top" style="padding-top:64px"><div class="wrap hero-grid">
-  <div>
-    <span class="badge"><span class="dot"></span>Local moves only · Open every day 7 AM–8 PM · Chicago &amp; suburbs</span>
-    <h1>Chicago's local-only movers — <em>same crew, clear plan.</em></h1>
-    <p class="lede">A local moving company — local moves only — based in Evergreen Park, open every day 7 AM–8 PM. Local moving, apartment and condo moves, small office moves, labor-only help, loading and unloading, pickup and delivery, assembly and disassembly, storage-unit moves, furniture rearranging, and last-minute movers.</p>
-    <div class="hero-cta">
-      <a class="btn btn-accent" href="#quote">Get a free quote →</a>
-      <a class="btn btn-ghost" href="tel:+7085295570">Call (708) 529-5570</a>
+<section class="day" aria-label="A moving day with ShirBak">
+  <h2>Your moving day, hour by hour</h2>
+  <p class="sub">Open every day, 7 AM–8 PM. Here is how a local move usually runs.</p>
+  <div class="tl">
+    <div><span class="t">7:00 AM</span><b>The crew arrives</b><span>Same crew, clear plan — loading starts.</span></div>
+    <div><span class="t">Morning</span><b>Loading &amp; disassembly</b><span>Furniture taken apart where it needs to be, and everything loaded carefully.</span></div>
+    <div><span class="t">Midday</span><b>The move</b><span>Local move to the new place — apartment, condo, small office or storage unit.</span></div>
+    <div><span class="t">Afternoon</span><b>Unloading &amp; assembly</b><span>Unloaded, reassembled and put where it belongs.</span></div>
+    <div><span class="t">By 8 PM</span><b>Done for the day</b><span>Last-minute moves included — the crew works every day, 7 AM–8 PM.</span></div>
+  </div>
+</section>
+
+<section>
+  <h2>Plan your move</h2>
+  <p class="sub">Two taps, and the checklist for your move appears. Bring it to your free-estimate call.</p>
+  <div class="planner">
+    <p class="q">1. What are you moving?</p>
+    <div class="opts" id="q1">
+      <button type="button" data-v="apartment" aria-pressed="true">Apartment</button>
+      <button type="button" data-v="condo" aria-pressed="false">Condo</button>
+      <button type="button" data-v="office" aria-pressed="false">Small office</button>
+      <button type="button" data-v="storage" aria-pressed="false">Storage unit</button>
+      <button type="button" data-v="lastminute" aria-pressed="false">Last-minute move</button>
     </div>
-    <div class="hero-facts"><div><b>4.9 ★</b>151 Google reviews</div><div><b>Local only</b>Chicago &amp; suburbs</div><div><b>7 AM–8 PM</b>every day</div></div>
-  </div>
-  <div>
-    <div class="calc" id="estimator">
-      <p class="tag" style="color:var(--highlight)">Pick one — it takes seconds</p>
-      <h2 style="color:#fff;font-size:24px">How big is the move?</h2>
-      <div class="pill-row" id="optRow" role="group" aria-label="How big is the move?"><button class="pill" type="button" aria-pressed="true" data-note="Apartment or condo move. Free estimate — tell us about stairs and parking." onclick="pickOpt(this)">Studio / 1-bedroom</button><button class="pill" type="button" aria-pressed="false" data-note="A bigger apartment or small home. Free estimate." onclick="pickOpt(this)">2-bedroom</button><button class="pill" type="button" aria-pressed="false" data-note="A larger home move. Free estimate — tell us about the big pieces." onclick="pickOpt(this)">3-bedroom or larger</button><button class="pill" type="button" aria-pressed="false" data-note="Small office moves and storage-unit moves. Free estimate." onclick="pickOpt(this)">Small office / storage unit</button></div>
-      <p class="big" id="optOut" style="font-size:18px">Apartment or condo move. Free estimate — tell us about stairs and parking.</p>
-      <p class="fine">Pick the closest match, then request a free estimate. Local moves only — Chicago and surrounding suburbs.</p>
-      <a class="btn btn-accent" href="#quote" style="width:100%;margin-top:10px">Get a free estimate →</a>
+    <p class="q">2. What do you need?</p>
+    <div class="opts" id="q2">
+      <button type="button" data-v="full" aria-pressed="true">Full move</button>
+      <button type="button" data-v="labor" aria-pressed="false">Labor-only help</button>
+      <button type="button" data-v="pickup" aria-pressed="false">Pickup &amp; delivery</button>
     </div>
+    <div class="plan-out" id="planOut"></div>
   </div>
-</div></section>
+</section>
 
-<section id="how"><div class="wrap">
-  <p class="eyebrow">How it works</p>
-  <h2>How it works</h2>
-  <div class="grid3" style="margin-top:20px"><div class="card"><p class="tag">Step 1</p><h3>Free estimate</h3><p>Tell us about the move — free estimate.</p></div><div class="card"><p class="tag">Step 2</p><h3>Clear plan</h3><p>Same crew, clear plan, local only.</p></div><div class="card"><p class="tag">Step 3</p><h3>Moving day</h3><p>Open every day 7 AM–8 PM.</p></div></div>
-</div></section>
-
-<section id="services" class="alt"><div class="wrap">
-  <p class="eyebrow">Services</p>
-  <h2>What we do.</h2>
-  <p>Serving Evergreen Park, IL 60805. Serves Chicago and surrounding suburbs, including Palos Hills and Palos Heights. Local moves only.</p>
-  <div class="grid3" style="margin-top:20px"><div class="card"><h3>Apartments &amp; Condos</h3><p>Apartment and condo moves, done by the same crew.</p><ul class="check"><li>Apartment moves</li><li>Condo moves</li></ul></div><div class="card"><h3>Small Offices</h3><p>Small office moves.</p><ul class="check"><li>Small office moves</li></ul></div><div class="card"><h3>Labor &amp; Loading</h3><p>Labor-only help, loading and unloading, pickup and delivery.</p><ul class="check"><li>Labor-only help</li><li>Loading &amp; unloading</li><li>Pickup &amp; delivery</li></ul></div><div class="card"><h3>Storage &amp; Last-Minute</h3><p>Storage-unit moves, furniture rearranging, assembly and disassembly — and last-minute movers.</p><ul class="check"><li>Storage-unit moves</li><li>Furniture rearranging</li><li>Assembly &amp; disassembly</li><li>Last-minute movers</li></ul></div></div>
-</div></section>
-
-<section id="reviews"><div class="wrap">
-  <p class="eyebrow">Reviews</p>
-  <h2><span class="stars">★★★★★</span> 4.9 on Google.</h2>
-  <p>That rating is as shown on the business's own site — see the review highlights space below.</p>
-  <div class="placeholder" style="margin-top:20px">
-    <b>Review highlights go here.</b>
-    <p style="margin:10px 0 0">Space reserved for the business's real reviews, added with their approval. No sample quotes are shown — only the verified overall rating above (4.9 on Google, as shown on its own site.).</p>
+<section>
+  <h2>What the crew does</h2>
+  <div class="svc">
+    <div><h3>Local moving</h3><p>Local moves only — Chicago and the surrounding suburbs.</p></div>
+    <div><h3>Apartment &amp; condo moves</h3><p>Moves in and out of apartments and condos.</p></div>
+    <div><h3>Small office moves</h3><p>Moving a small office without losing a workday.</p></div>
+    <div><h3>Labor-only help</h3><p>Hands for loading and unloading when you have the truck.</p></div>
+    <div><h3>Assembly &amp; disassembly</h3><p>Furniture taken apart and put back together.</p></div>
+    <div><h3>Furniture rearranging</h3><p>Moving furniture around inside the home.</p></div>
   </div>
-</div></section>
-
-<section class="alt"><div class="wrap">
-  <p class="eyebrow">Photos</p>
-  <h2>See the work.</h2>
-  <p>Before-and-after photos of real ShirBak Moving Co jobs go here.</p>
-  <div class="grid3" style="margin-top:20px">
-    <div class="placeholder"><b>Photo 1</b><p style="margin:10px 0 0">Photo to be added by the business.</p></div>
-    <div class="placeholder"><b>Photo 2</b><p style="margin:10px 0 0">Photo to be added by the business.</p></div>
-    <div class="placeholder"><b>Photo 3</b><p style="margin:10px 0 0">Photo to be added by the business.</p></div>
-  </div>
-</div></section>
-
-<section id="quote"><div class="wrap">
-  <p class="eyebrow">Get a quote</p>
-  <h2>Get a free quote today.</h2>
-  <p>Tell us about your job. A simpler, modern site should make it easy to call or get a quote — this preview shows how.</p>
-  <div class="grid2" style="margin-top:20px;align-items:start">
-    <form class="card" id="quoteForm" onsubmit="return submitQuote(event)">
-      <label for="qName">Name</label>
-      <input id="qName" name="name" type="text" autocomplete="name" required>
-      <label for="qPhone">Phone</label>
-      <input id="qPhone" name="phone" type="tel" autocomplete="tel" required>
-      <label for="qEmail">Email</label>
-      <input id="qEmail" name="email" type="email" autocomplete="email">
-      <label for="qService">What do you need?</label>
-      <select id="qService" name="service"><option>Apartment move</option><option>Condo move</option><option>Small office move</option><option>Labor-only help</option><option>Loading / unloading</option><option>Pickup & delivery</option><option>Storage-unit move</option><option>Last-minute move</option><option>Something else</option></select>
-      <label for="qMsg">Tell us about the job</label>
-      <textarea id="qMsg" name="message" placeholder="A few lines about what you need — where, when, and anything unusual."></textarea>
-      <button class="btn btn-accent" type="submit" style="width:100%">Get a free quote →</button>
-      <p class="fine" id="formOut" style="margin-top:12px">Demo form — this preview sends nothing.</p>
-    </form>
-    <div>
-      <div class="card">
-        <h3>Prefer to call or email?</h3>
-        <p><b>Phone:</b> <a href="tel:+7085295570">(708) 529-5570</a><br>
-        <b>Email:</b> <a href="mailto:ShirBakMovingCo@gmail.com">ShirBakMovingCo@gmail.com</a><br>
-        <b>Website:</b> <a href="https://www.shirbakmoving.com/">shirbakmoving.com</a></p>
-        <p class="fine">Evergreen Park, IL 60805. Serves Chicago and surrounding suburbs, including Palos Hills and Palos Heights. Local moves only.</p>
-      </div>
-      <div class="card" style="margin-top:20px">
-        <h3>Why ShirBak Moving</h3>
-        <ul class="check">
-          <li>Local moves only · Open every day 7 AM–8 PM · Chicago &amp; suburbs</li>
-          <li>Free quote — call, or use the form</li>
-          <li>A simpler site that turns a visit into a call</li>
-        </ul>
-      </div>
-    </div>
-  </div>
-</div></section>
-
-<section class="final"><div class="wrap">
-  <h2>Ready when you are.</h2>
-  <p>Get a free quote, or just call and tell us about the job.</p>
-  <div style="display:flex;gap:12px;flex-wrap:wrap;justify-content:center;margin-top:22px">
-    <a class="btn btn-accent" href="#quote">Get a free quote →</a>
-    <a class="btn btn-ghost" href="tel:+7085295570">Call (708) 529-5570</a>
-  </div>
-</div></section>
+  <p class="contact" style="margin-top:26px"><b>Location:</b> Evergreen Park, IL 60805 &middot; <b>Hours:</b> every day, 7 AM&ndash;8 PM<br>
+  <b>Phone:</b> <a href="tel:+17085295570">(708) 529-5570</a> &middot; <b>Email:</b> <a href="mailto:ShirBakMovingCo@gmail.com">ShirBakMovingCo@gmail.com</a></p>
+</section>
 </main>
-
-<footer><div class="wrap">
-  <div class="demo-note" style="margin-bottom:24px">
-    <b>Free concept preview by Clearpage Studio</b> — sample, not the business's official website. ShirBak Moving Co has not endorsed this preview. Built from public information. If you own this business and want this preview removed, email <a href="mailto:clearpageoahu@gmail.com?subject=Remove%20my%20preview">clearpageoahu@gmail.com</a> — removal usually within 2 business days.
-  </div>
-  <p>ShirBak Moving Co · Evergreen Park, IL · <a href="tel:+7085295570">(708) 529-5570</a> · <a href="mailto:ShirBakMovingCo@gmail.com">ShirBakMovingCo@gmail.com</a> · <a href="https://www.shirbakmoving.com/">shirbakmoving.com</a></p>
-  <p>Concept preview built by Clearpage Studio, Ewa Beach, Oahu · <a href="mailto:clearpageoahu@gmail.com">clearpageoahu@gmail.com</a> · (808) 209-0779</p>
-</div></footer>
-
+</div>
+<footer>
+  <b>Free concept preview by Clearpage Studio</b> — sample, not the business's official website. ShirBak Moving Co has not endorsed this preview. Built from public information.<br>
+  If you own this business and want this preview removed, email <a href="mailto:clearpageoahu@gmail.com?subject=Remove%20my%20preview">clearpageoahu@gmail.com</a> — removal usually within 2 business days.<br>
+  Concept preview built by Clearpage Studio, Ewa Beach, Oahu &middot; <a href="mailto:clearpageoahu@gmail.com">clearpageoahu@gmail.com</a> &middot; (808) 209-0779
+</footer>
 <script>
-// Sample rates / ranges in this demo are placeholders only — clearly labelled
-// in the page, NOT the business's price. The real price comes from a free quote.
-function pickOpt(btn){
-  document.querySelectorAll('#optRow .pill').forEach(function(p){ p.setAttribute('aria-pressed','false'); });
-  btn.setAttribute('aria-pressed','true');
-  document.getElementById('optOut').textContent = btn.getAttribute('data-note');
-}
-function submitQuote(e){
-  e.preventDefault();
-  document.getElementById('formOut').innerHTML =
-    '✓ <b>Demo only — nothing was sent.</b> In the live site, this form goes to ShirBak Moving Co.';
-  return false;
-}
+(function(){
+  var move='apartment',need='full',out=document.getElementById('planOut');
+  var moves={apartment:'Apartment move',condo:'Condo move',office:'Small office move',storage:'Storage-unit move',lastminute:'Last-minute move'};
+  var needs={full:['Local moving','Loading & unloading','Assembly & disassembly'],labor:['Labor-only help','Loading & unloading'],pickup:['Pickup & delivery','Loading & unloading']};
+  function render(){
+    var items=needs[need].slice();
+    if(move==='storage')items.push('Storage-unit moves');
+    if(move==='lastminute')items.push('Same crew, every day 7 AM–8 PM');
+    out.innerHTML='<h3>Your move: '+moves[move]+' — '+({full:'full move',labor:'labor-only help',pickup:'pickup & delivery'})[need]+'</h3><ul>'+items.map(function(i){return '<li>'+i+'</li>'}).join('')+'</ul><p style="margin:12px 0 0;color:#3d4f5e">Call <a href="tel:+17085295570">(708) 529-5570</a> for a free estimate — local moves only.</p>';
+  }
+  function wire(id,fn){document.getElementById(id).querySelectorAll('button').forEach(function(b){b.addEventListener('click',function(){document.getElementById(id).querySelectorAll('button').forEach(function(x){x.setAttribute('aria-pressed','false')});b.setAttribute('aria-pressed','true');fn(b.getAttribute('data-v'));render()})})}
+  wire('q1',function(v){move=v});wire('q2',function(v){need=v});
+  render();
+})();
 </script>
 </body>
 </html>

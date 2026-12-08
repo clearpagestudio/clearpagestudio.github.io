@@ -1,198 +1,77 @@
 <!DOCTYPE html>
-<html lang="en">
-<head>
-<meta charset="utf-8">
+<html lang="en"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex">
-<meta name="description" content="Kana’i’s Junk Removal — You call, we haul! Kamaāina-owned, five-star-rated, same-day and next-day service, 7–30-yard dumpsters. Free concept preview by Clearpage Studio.">
-<title>Kana’i’s Junk Removal — Oahu | Free concept preview</title>
+<meta name="description" content="Kana'i's Junk Removal — kama'aina-owned junk removal on Oahu. Same-day and next-day service, 7-30 yard dumpsters. Free concept preview by Clearpage Studio.">
+<title>Kana'i's Junk Removal — Oahu | Free concept preview</title>
 <style>
-:root{
-  --bg:#eef4f2; --bg2:#e2edea; --surface:#ffffff; --ink:#0b1c22; --muted:#3d5560;
-  --teal:#0a7d6c; --teal-bright:#0ba888; --highlight:#2dd4bf; --cyan:#0891b2;
-  --coral:var(--accent); --amber:#b97d0a; --gold:#f5a623;
-  --accent:#c74416; --accent-hover:#a8370f;
-  --hero1:#0b2b33; --hero2:#07332c;
-  --radius:22px; --shadow:0 24px 60px rgba(8,47,44,.16);
-  --wrap:1140px;
-}
-*{box-sizing:border-box}
-html{scroll-behavior:smooth}
-body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;background:var(--bg);color:var(--ink);line-height:1.65;font-size:16px}
-h1,h2,h3{letter-spacing:-.02em;line-height:1.12;margin:0 0 12px}
-h1{font-size:clamp(34px,5vw,54px);font-weight:800}
-h2{font-size:clamp(26px,3.4vw,36px);font-weight:800}
-h3{font-size:20px;font-weight:700}
-p{margin:0 0 14px;color:var(--muted)}
-a{color:var(--teal)}
-:focus-visible{outline:3px solid var(--teal-bright);outline-offset:2px}
-.wrap{max-width:var(--wrap);margin:0 auto;padding:0 20px}
-section{padding:72px 0}
-.mono{font-family:ui-monospace,"SF Mono",Menlo,Consolas,monospace}
-.eyebrow{font-family:ui-monospace,Menlo,Consolas,monospace;text-transform:uppercase;letter-spacing:.12em;font-size:12px;color:var(--teal);font-weight:700;margin-bottom:10px}
-.skip{position:absolute;left:12px;top:-60px;background:#fff;padding:10px 14px;border-radius:8px;font-weight:700;z-index:99}
-.skip:focus{top:12px}
-.preview-bar{background:#fff8e6;border-bottom:1px solid #f0d9a0;color:#5c4a12;font-size:14px;text-align:center;padding:10px 16px}
-.preview-bar b{color:#3d2f00}
-header.nav{position:sticky;top:0;z-index:50;background:rgba(238,244,242,.88);backdrop-filter:blur(12px);border-bottom:1px solid rgba(11,28,34,.08)}
-.nav-in{max-width:var(--wrap);margin:0 auto;padding:14px 20px;display:flex;align-items:center;gap:18px;flex-wrap:wrap}
-.logo{font-weight:800;font-size:18px;color:var(--ink);text-decoration:none}
-.logo span{color:var(--teal)}
-.nav-links{display:flex;gap:18px;flex-wrap:wrap;margin-left:auto}
-.nav-links a{color:var(--muted);text-decoration:none;font-size:14px;font-weight:600}
-.nav-links a:hover{color:var(--ink)}
-.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:12px 22px;border-radius:14px;font-weight:700;font-size:15px;text-decoration:none;border:0;cursor:pointer;transition:transform .12s ease}
-.btn:active{transform:scale(.98)}
-.btn-teal{background:var(--teal-bright);color:#fff}
-.btn-teal:hover{background:var(--teal)}
-.btn-ghost{background:transparent;color:#fff;border:1.5px solid rgba(255,255,255,.4)}
-.btn-dark{background:var(--ink);color:#fff}
-.btn-accent{background:var(--accent);color:#fff}
-.btn-accent:hover{background:var(--accent-hover)}
-.hero{background:linear-gradient(135deg,var(--hero1),var(--hero2));color:#fff;padding:72px 0 80px;position:relative;overflow:hidden}
-.hero::before{content:"";position:absolute;inset:0;background-image:linear-gradient(rgba(45,212,191,.07) 1px,transparent 1px),linear-gradient(90deg,rgba(45,212,191,.07) 1px,transparent 1px);background-size:44px 44px;pointer-events:none}
-.hero::after{content:"";position:absolute;width:520px;height:520px;border-radius:50%;background:radial-gradient(circle,rgba(45,212,191,.28),transparent 65%);top:-160px;right:-80px;pointer-events:none}
-.hero-grid{position:relative;display:grid;grid-template-columns:1.05fr .95fr;gap:48px;align-items:center}
-.badge{display:inline-flex;align-items:center;gap:8px;background:rgba(45,212,191,.14);border:1px solid rgba(45,212,191,.4);color:var(--highlight);border-radius:999px;padding:8px 14px;font-size:13px;font-weight:700;margin-bottom:18px}
-.badge .dot{width:8px;height:8px;border-radius:50%;background:var(--highlight);animation:pulse 2s infinite}
-@keyframes pulse{0%,100%{opacity:1}50%{opacity:.35}}
-.hero h1{color:#fff}
-.hero h1 em{font-style:normal;color:var(--highlight)}
-.hero p.lede{color:rgba(255,255,255,.82);font-size:18px}
-.hero-cta{display:flex;gap:12px;flex-wrap:wrap;margin:22px 0}
-.hero-facts{display:flex;gap:24px;flex-wrap:wrap;font-family:ui-monospace,Menlo,Consolas,monospace;font-size:14px;color:rgba(255,255,255,.85)}
-.hero-facts b{color:#fff;font-size:18px;display:block}
-.stars{color:var(--gold)}
-.alt{background:var(--bg2)}
-.card{background:var(--surface);border-radius:var(--radius);padding:26px;box-shadow:0 10px 30px rgba(8,47,44,.07)}
-.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
-.grid2{display:grid;grid-template-columns:repeat(2,1fr);gap:20px}
-.tag{font-family:ui-monospace,Menlo,Consolas,monospace;text-transform:uppercase;letter-spacing:.1em;font-size:11px;color:var(--teal);font-weight:700}
-.pill{display:inline-flex;padding:9px 16px;border-radius:999px;border:1.5px solid #cbd8d3;background:#fff;font-weight:700;font-size:14px;cursor:pointer;color:var(--muted)}
-.pill[aria-pressed="true"]{background:var(--teal);border-color:var(--teal);color:#fff}
-.pill-row{display:flex;gap:10px;flex-wrap:wrap;margin:14px 0}
-.fine{font-size:13px;color:var(--muted)}
-.calc{background:var(--ink);color:#fff;border-radius:var(--radius);padding:28px}
-.calc .big{font-family:ui-monospace,Menlo,Consolas,monospace;font-size:clamp(26px,4vw,36px);font-weight:700;color:var(--highlight);line-height:1.15}
-.calc label{display:block;font-weight:700;margin:16px 0 6px}
-.calc input[type=range]{width:100%;accent-color:var(--teal-bright)}
-.calc .fine{color:rgba(255,255,255,.6)}
-.calc input[type=number]{width:110px;padding:10px;border-radius:12px;border:1.5px solid #cbd8d3;font:inherit}
-.check{list-style:none;padding:0;margin:16px 0}
-.check li{padding:6px 0 6px 28px;position:relative;color:var(--muted)}
-.check li::before{content:"✓";position:absolute;left:0;color:var(--teal);font-weight:800}
-.placeholder{border:2px dashed #9db8b0;border-radius:16px;padding:32px 20px;text-align:center;color:var(--muted);background:#f7faf9}
-.placeholder b{color:var(--ink)}
-input,select,textarea{width:100%;padding:12px;border-radius:12px;border:1.5px solid #cbd8d3;font:inherit;margin:6px 0 12px;background:#fff;color:var(--ink)}
-textarea{min-height:90px;resize:vertical}
-label{font-weight:700}
-.final{background:linear-gradient(135deg,var(--hero1),var(--hero2));color:#fff;text-align:center}
-.final h2{color:#fff}
-.final p{color:rgba(255,255,255,.8)}
-footer{padding:36px 0 48px;font-size:14px;color:var(--muted)}
-footer a{margin-right:14px;color:var(--muted)}
-.demo-note{background:#fff8e6;border:1px solid #f0d9a0;border-radius:12px;padding:14px 16px;font-size:14px}
-.demo-note b{color:var(--ink)}
-@media (max-width:900px){
-  .hero-grid{grid-template-columns:1fr}
-  .grid3,.grid2{grid-template-columns:1fr}
-  section{padding:56px 0}
-}
-@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto}}
-</style>
-</head>
-<body>
-<a class="skip" href="#main">Skip to main content</a>
-<div class="preview-bar"><b>Free concept preview by Clearpage Studio</b> — sample, not the business's official website. Kana’i’s Junk Removal has not endorsed this preview.</div>
-<header class="nav"><div class="nav-in">
-  <a class="logo" href="#top">Kana’i’s &lt;span&gt;Junk Removal&lt;/span&gt;</a>
-  <nav class="nav-links" aria-label="Main">
-    <a href="#services">Services</a><a href="#reviews">Reviews</a><a href="#quote">Get a Quote</a>
-  </nav>
-  <a class="btn btn-teal" href="tel:+18084359705" style="min-height:44px;padding:10px 18px">808-435-9705</a>
-</div></header>
-<main id="main" tabindex="-1">
-<section class="hero" id="top" style="padding-top:64px"><div class="wrap hero-grid">
-  <div>
-    <span class="badge"><span class="dot"></span>Kamaāina-owned · Five-star-rated · Same-day &amp; next-day</span>
-    <h1>You call, <em style='font-style:normal;color:var(--highlight)'>we haul!</em></h1>
-    <p class="lede">Locally and kamaāina-owned, five-star-rated, with same-day and next-day service and 24/7 office hours. 7–30-yard dumpsters, mattress, light-demolition and house cleanouts — junk sorted for recycling or donation. Book now and save $20.</p>
-    <div class="hero-cta">
-      <a class="btn btn-accent" href="#quote">Request a free estimate →</a>
-      <a class="btn btn-ghost" href="tel:+18084359705">Call 808-435-9705</a>
-    </div>
-    <div class="hero-facts"><div><b>7–30 yd</b>dumpsters</div><div><b>Same-day</b>&amp; next-day service</div><div><b>Save $20</b>book now</div></div>
-  </div>
-  <div><div class="calc"><p class="tag" style="color:var(--highlight)">7–30-yard dumpsters — pick a size and we’ll quote it</p><h2 style="color:#fff;font-size:24px">What size dumpster?</h2><div class="pill-row" id="pickRow"><button class="pill" type="button" aria-pressed="true" data-text="Small dumpster, 7 yards — a small cleanout. Request your free estimate." onclick="pickOpt(this)">Small — 7 yd</button><button class="pill" type="button" aria-pressed="false" data-text="Medium dumpster — a bigger cleanout. Request your free estimate." onclick="pickOpt(this)">Medium</button><button class="pill" type="button" aria-pressed="false" data-text="Large dumpster, 30 yards — the biggest jobs. Request your free estimate." onclick="pickOpt(this)">Large — 30 yd</button></div><p class="big" id="pickOut" style="font-size:20px">Small dumpster, 7 yards — a small cleanout. Request your free estimate.</p><p class="fine">Pick an option above — the summary updates here. Your exact price comes from the business, not from this demo picker.</p><a class="btn btn-accent" href="#quote" style="width:100%;margin-top:10px">Get my quote →</a></div></div>
+*{box-sizing:border-box}body{margin:0;font-family:Arial,Helvetica,sans-serif;background:#141414;color:#fff;line-height:1.6;font-size:16px}
+h1,h2,h3{line-height:1.05;margin:0 0 12px;text-transform:uppercase;letter-spacing:-.01em}
+p{margin:0 0 14px;color:#d8d8d8}
+.bar{background:#ffe9a8;color:#3d2f00;font-size:14px;text-align:center;padding:12px 16px;line-height:1.5}.bar a{color:#3d2f00}
+.wrap{max-width:1080px;margin:0 auto;padding:0 20px}
+header{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;padding:16px 0}
+.logo{font-weight:900;font-size:20px;color:#ffd21f;text-decoration:none}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:13px 26px;font-weight:900;font-size:16px;text-decoration:none;border:0;cursor:pointer;text-transform:uppercase}
+.btn-y{background:#ffd21f;color:#141414}.btn-y:hover{background:#ffe14d}
+.btn-w{background:#fff;color:#141414}
+.hero{background:#ffd21f;color:#141414;padding:52px 0 44px}
+.hero h1{font-size:clamp(46px,9vw,96px);font-weight:900}
+.hero h1 span{display:block;-webkit-text-stroke:2px #141414;color:transparent}
+.hero p{color:#2b2b2b;font-size:19px;font-weight:700;max-width:600px}
+.hero .btn-y{background:#141414;color:#ffd21f}
+.strip{background:#141414;color:#ffd21f;text-align:center;padding:12px 16px;font-weight:900;letter-spacing:.06em;font-size:15px}
+section{padding:44px 0}
+h2{font-size:clamp(28px,4vw,42px);color:#fff}
+h2 span{color:#ffd21f}
+.picker{display:grid;grid-template-columns:repeat(5,1fr);gap:10px;margin:20px 0}
+.pick{background:#222;border:2px solid #444;border-radius:10px;min-height:96px;padding:16px 10px;cursor:pointer;color:#fff;font-weight:900;font-size:18px}
+.pick small{display:block;font-weight:400;color:#bbb;font-size:13px;margin-top:4px}
+.pick.on{background:#ffd21f;color:#141414;border-color:#ffd21f}.pick.on small{color:#2b2b2b}
+#sizeOut{background:#222;border-left:6px solid #ffd21f;border-radius:8px;padding:20px;font-size:17px}
+#sizeOut b{color:#ffd21f}
+.tiles{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.tiles div{background:#222;border-radius:10px;padding:20px}
+.tiles h3{font-size:17px;color:#ffd21f}.tiles p{margin:0}
+.areas{color:#d8d8d8;columns:2}
+.areas span{display:block;padding:4px 0}
+.save{background:#ffd21f;color:#141414;padding:36px 0}
+.save h2{color:#141414}.save p{color:#2b2b2b}
+footer{background:#000;padding:36px 0 0}
+footer p,footer a{color:#d8d8d8}
+.footbar{background:#ffe9a8;color:#3d2f00;font-size:14px;padding:14px 16px;text-align:center;line-height:1.5}.footbar a{color:#3d2f00}
+@media(max-width:640px){.picker{grid-template-columns:repeat(2,1fr)}.tiles{grid-template-columns:1fr}.areas{columns:1}}
+</style></head><body>
+<div class="bar"><b>SAMPLE CONCEPT</b> — Free website concept by Clearpage Studio. Not Kana'i's Junk Removal's official website; Kana'i's has not endorsed this preview. Built from public information. Removal: <a href="mailto:clearpageoahu@gmail.com">clearpageoahu@gmail.com</a>.</div>
+<div class="wrap"><header><a class="logo" href="#top">KANA'I'S JUNK REMOVAL</a><a class="btn btn-y" href="tel:+18084359705">Call 808-435-9705</a></header></div>
+<div class="hero"><div class="wrap"><h1>You call,<span>we haul!</span></h1>
+<p>Kama&#699;&#257;ina-owned junk removal across Oahu. Same-day and next-day service, 24/7 office hours — and junk sorted for recycling or donation.</p>
+<p><a class="btn btn-y" href="tel:+18084359705">Book now — save $20</a> &nbsp;<a class="btn btn-w" href="mailto:info@kanaisrolloff.com">Free estimate</a></p>
+<p style="font-size:14px;margin-top:14px">Book Now and save $20 — as advertised by Kana'i's Junk Removal. Scheduling: 808-215-5006.</p></div></div>
+<div class="strip">7&ndash;30 YARD DUMPSTERS &middot; SAME-DAY &amp; NEXT-DAY &middot; FIVE-STAR-RATED TEAM</div>
+<div class="wrap"><section><h2>Pick your <span>dumpster size</span></h2><p>Tap a size to see what it fits. Dumpsters from 7 to 30 yards.</p>
+<div class="picker" role="group" aria-label="Dumpster sizes">
+<button class="pick" onclick="size(7,this)">7 yd<small>Small cleanouts</small></button>
+<button class="pick" onclick="size(10,this)">10 yd<small>Garage cleanouts</small></button>
+<button class="pick on" onclick="size(15,this)">15 yd<small>Room remodels</small></button>
+<button class="pick" onclick="size(20,this)">20 yd<small>Whole-home cleanouts</small></button>
+<button class="pick" onclick="size(30,this)">30 yd<small>Biggest jobs</small></button>
+</div>
+<div id="sizeOut"><b>15-yard dumpster</b> — a good middle size for room remodels and larger cleanouts. Not sure? Call 808-435-9705 and the team will help you pick.</div></section>
+<section><h2>What we <span>haul away</span></h2><div class="tiles">
+<div><h3>House cleanouts</h3><p>Whole homes and estates, cleared room by room.</p></div>
+<div><h3>Mattresses</h3><p>Mattress removal, hauled away and handled properly.</p></div>
+<div><h3>Light demolition</h3><p>Light-demolition debris removed from your site.</p></div>
+<div><h3>Dumpster rental</h3><p>7&ndash;30-yard dumpsters for your own pace of loading.</p></div>
+<div><h3>Recycling &amp; donation</h3><p>Junk sorted for recycling or donation where possible.</p></div>
+<div><h3>Same-day service</h3><p>Same-day and next-day service across Oahu.</p></div>
 </div></section>
-<section id="services"><div class="wrap">
-  <p class="eyebrow">Services</p>
-  <h2>Junk removal, dumpsters, and cleanouts.</h2>
-  <p>From a single mattress to a full house cleanout.</p>
-  <div class="grid3" style="margin-top:20px"><div class="card"><h3>Junk removal</h3><p>Junk removal, Oahu-wide.</p></div><div class="card"><h3>Dumpsters 7–30 yd</h3><p>7–30-yard dumpsters.</p></div><div class="card"><h3>Mattress removal</h3><p>Mattress removal.</p></div><div class="card"><h3>Light demolition</h3><p>Light demolition.</p></div><div class="card"><h3>House cleanouts</h3><p>House cleanouts.</p></div><div class="card"><h3>Recycling &amp; donation</h3><p>Junk sorted for recycling or donation.</p></div></div>
-</div></section>
-<section><div class="wrap"><p class="eyebrow">About</p><h2>Kamaāina-owned.</h2><p>Kana’i’s Junk Removal is locally and kamaāina-owned, five-star-rated, with same-day and next-day service and 24/7 office hours. Service areas include ʻAiea, Pearl City, Hālawa, Waipahu, Waipiʻo, Waikele, Kapolei, ʻEwa Beach, Makakilo, Mililani Mauka, and Honolulu to North Shore.</p></div></section>
-<section class="alt"><div class="wrap"><p class="eyebrow">Service area</p><h2>Where we work.</h2><p>Oahu-wide service.</p><div class="pill-row" style="margin-top:16px"><span class="pill" style="cursor:default">ʻAiea</span><span class="pill" style="cursor:default">Pearl City</span><span class="pill" style="cursor:default">Hālawa</span><span class="pill" style="cursor:default">Waipahu</span><span class="pill" style="cursor:default">Waipiʻo</span><span class="pill" style="cursor:default">Waikele</span><span class="pill" style="cursor:default">Kapolei</span><span class="pill" style="cursor:default">ʻEwa Beach</span><span class="pill" style="cursor:default">Makakilo</span><span class="pill" style="cursor:default">Mililani Mauka</span><span class="pill" style="cursor:default">Honolulu</span><span class="pill" style="cursor:default">North Shore</span></div></div></section>
-<section id="reviews"><div class="wrap"><p class="eyebrow">Reviews</p><h2>What customers say.</h2><div class="placeholder" style="margin-top:20px"><b>Review highlights go here.</b><p style="margin:10px 0 0">Space reserved for the business’s real reviews, added with their approval. No sample quotes are shown — only verified facts from the business are used elsewhere on this page.</p></div></div></section>
-<section class="alt"><div class="wrap"><p class="eyebrow">Gallery</p><h2>Gallery of real jobs.</h2><p>Photos of real jobs go here, added by the business.</p><div class="grid3" style="margin-top:20px"><div class="placeholder"><b>Photo 1</b><p style="margin:10px 0 0">Photo to be added by the business.</p></div><div class="placeholder"><b>Photo 2</b><p style="margin:10px 0 0">Photo to be added by the business.</p></div><div class="placeholder"><b>Photo 3</b><p style="margin:10px 0 0">Photo to be added by the business.</p></div></div></div></section>
-<section id="quote"><div class="wrap">
-  <p class="eyebrow">Get a quote</p>
-  <h2>Request a free estimate.</h2>
-  <p>Tell us what needs hauling — and ask about booking now to save $20. Scheduling line: 808-215-5006.</p>
-  <div class="grid2" style="margin-top:20px;align-items:start">
-    <form class="card" id="quoteForm" onsubmit="return submitQuote(event)">
-      <label for="qName">Name</label>
-      <input id="qName" name="name" type="text" autocomplete="name" required>
-      <label for="qPhone">Phone</label>
-      <input id="qPhone" name="phone" type="tel" autocomplete="tel" required>
-      <label for="qEmail">Email</label>
-      <input id="qEmail" name="email" type="email" autocomplete="email">
-      <label for="qArea">Area / town on Oahu</label>
-      <input id="qArea" name="area" type="text" placeholder="e.g. Honolulu, Kailua, Ewa Beach">
-      <label for="qType">What do you need?</label>
-      <select id="qType" name="type"><option>Junk removal</option><option>Dumpster rental</option><option>Mattress removal</option><option>Light demolition</option><option>House cleanout</option></select>
-      <label for="qNotes">Tell us a little more</label>
-      <textarea id="qNotes" name="notes" placeholder="Anything that helps us quote the job — size, timing, photos you can send later."></textarea>
-      <p class="fine">In the live site, this form goes straight to Kana’i’s Junk Removal.</p>
-      <button class="btn btn-accent" type="submit" style="width:100%">Request a free estimate →</button>
-      <p class="fine" id="formOut" style="margin-top:12px">Demo form — this preview sends nothing.</p>
-    </form>
-    <div>
-      <div class="card">
-        <h3>Prefer to call or email?</h3>
-        <p><b>Phone:</b> <a href="tel:+18084359705">808-435-9705</a><br>
-        <b>Email:</b> <a href="mailto:info@kanaisrolloff.com">info@kanaisrolloff.com</a><br>
-        <b>Website:</b> <a href="https://kanaisjunkremoval.com">kanaisjunkremoval.com</a><br><b>Location:</b> Oahu-wide</p>
-        <p class="fine">24/7 office hours. Scheduling: 808-215-5006.</p>
-      </div>
-      <div class="card" style="margin-top:20px">
-        <h3>Good to know</h3>
-        <ul class="check"><li>Kamaāina-owned</li><li>Five-star-rated team</li><li>Same-day and next-day service</li><li>24/7 office hours</li><li>7–30-yard dumpsters</li><li>Junk sorted for recycling or donation</li><li>Book now and save $20</li></ul>
-      </div>
-    </div>
-  </div>
-</div></section>
-<section class="final"><div class="wrap">
-  <h2>You call, we haul!</h2>
-  <p>Request a free estimate from Kana’i’s Junk Removal.</p>
-  <div style="display:flex;gap:12px;flex-wrap:wrap;justify-content:center;margin-top:22px">
-    <a class="btn btn-accent" href="#quote">Request a free estimate →</a>
-    <a class="btn btn-ghost" href="tel:+18084359705">Call 808-435-9705</a>
-  </div>
-</div></section>
-</main>
-<footer><div class="wrap">
-  <div class="demo-note" style="margin-bottom:24px">
-    <b>Free concept preview by Clearpage Studio</b> — sample, not the business's official website. Kana’i’s Junk Removal has not endorsed this preview. Built from public information. If you own this business and want this preview removed, email <a href="mailto:clearpageoahu@gmail.com?subject=Remove%20my%20preview">clearpageoahu@gmail.com</a> — removal usually within 2 business days.
-  </div>
-  <p>Kana’i’s Junk Removal · Oahu-wide · <a href="tel:+18084359705">808-435-9705</a> · <a href="mailto:info@kanaisrolloff.com">info@kanaisrolloff.com</a> · <a href="https://kanaisjunkremoval.com">kanaisjunkremoval.com</a></p>
-  <p>Concept preview built by Clearpage Studio, Ewa Beach, Oahu · <a href="mailto:clearpageoahu@gmail.com">clearpageoahu@gmail.com</a> · (808) 209-0779</p>
-</div></footer>
+<section><h2>Service <span>areas</span></h2><p class="areas"><span>&#699;Aiea</span><span>Pearl City</span><span>H&#257;lawa</span><span>Waipahu</span><span>Waipi&#699;o</span><span>Waikele</span><span>Kapolei</span><span>&#699;Ewa Beach</span><span>Makakilo</span><span>Mililani Mauka</span><span>Honolulu to North Shore</span></p></section>
+</div>
+<div class="save"><div class="wrap"><h2>Ready to clear it out?</h2><p>Request a free estimate — call <a href="tel:+18084359705" style="color:#141414;font-weight:900">808-435-9705</a> or email <a href="mailto:info@kanaisrolloff.com" style="color:#141414;font-weight:900">info@kanaisrolloff.com</a>. Website: kanaisjunkremoval.com</p><p><a class="btn" style="background:#141414;color:#ffd21f" href="tel:+18084359705">Call 808-435-9705</a></p></div></div>
+<footer><div class="wrap"><p><b>Kana'i's Junk Removal</b> — Oahu-wide &middot; <a href="tel:+18084359705">808-435-9705</a> &middot; scheduling 808-215-5006 &middot; <a href="mailto:info@kanaisrolloff.com">info@kanaisrolloff.com</a></p></div>
+<div class="footbar"><b>SAMPLE CONCEPT</b> — Free website concept by Clearpage Studio, not Kana'i's Junk Removal's official website. Kana'i's has not endorsed this preview. Removal: <a href="mailto:clearpageoahu@gmail.com">clearpageoahu@gmail.com</a>. Concept by Clearpage Studio, Ewa Beach — (808) 209-0779.</div></footer>
 <script>
-function submitQuote(e){e.preventDefault();document.getElementById('formOut').innerHTML='✓ <b>Demo only — nothing was sent.</b> In the live site, this form goes to Kana’i’s Junk Removal.';return false;}
-
-function pickOpt(btn){document.querySelectorAll('#pickRow .pill').forEach(function(p){p.setAttribute('aria-pressed','false');});btn.setAttribute('aria-pressed','true');document.getElementById('pickOut').textContent=btn.getAttribute('data-text');}
-
-</script>
-</body>
-</html>
+var d={7:'<b>7-yard dumpster</b> — best for small cleanouts and a few bulky items.',10:'<b>10-yard dumpster</b> — best for garage cleanouts and small remodel debris.',15:'<b>15-yard dumpster</b> — a good middle size for room remodels and larger cleanouts. Not sure? Call 808-435-9705 and the team will help you pick.',20:'<b>20-yard dumpster</b> — best for whole-home cleanouts and bigger projects.',30:'<b>30-yard dumpster</b> — the biggest size, for the biggest jobs.'};
+function size(n,el){document.querySelectorAll('.pick').forEach(function(b){b.classList.remove('on')});el.classList.add('on');document.getElementById('sizeOut').innerHTML=d[n];}
+</script></body></html>

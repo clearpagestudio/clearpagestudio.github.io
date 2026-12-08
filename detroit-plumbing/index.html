@@ -4,243 +4,114 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex">
-<meta name="description" content="Detroit Plumbing — Detroit, MI. A 24/7 plumber focused on older Detroit-area homes — mostly built before 1960. Drain cleaning, hydro jetting, sewer line repair, water heate Free concept preview by Clearpage Studio.">
+<meta name="description" content="Detroit Plumbing — Detroit, MI. 24/7 plumber focused on older Detroit-area homes, mostly built before 1960. Drains, sewers, water heaters, sump pumps, leaks. Diagnosis first, price on site before work starts. Free concept preview by Clearpage Studio.">
 <title>Detroit Plumbing — Detroit, MI | Free concept preview</title>
 <style>
-:root{
-  --bg:#eef4f2; --bg2:#e2edea; --surface:#ffffff; --ink:#0b1c22; --muted:#3d5560;
-  --teal:#0a7d6c; --teal-bright:#0ba888; --highlight:#2dd4bf; --cyan:#0891b2;
-  --coral:var(--accent); --amber:#b97d0a; --gold:#f5a623;
-  --accent:#c74416; --accent-hover:#a8370f;
-  --hero1:#0b2b33; --hero2:#07332c;
-  --radius:22px; --shadow:0 24px 60px rgba(8,47,44,.16);
-  --wrap:1140px;
-}
 *{box-sizing:border-box}
-html{scroll-behavior:smooth}
-body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;background:var(--bg);color:var(--ink);line-height:1.65;font-size:16px}
-h1,h2,h3{letter-spacing:-.02em;line-height:1.12;margin:0 0 12px}
-h1{font-size:clamp(34px,5vw,54px);font-weight:800}
-h2{font-size:clamp(26px,3.4vw,36px);font-weight:800}
-h3{font-size:20px;font-weight:700}
-p{margin:0 0 14px;color:var(--muted)}
-a{color:var(--teal)}
-:focus-visible{outline:3px solid var(--teal-bright);outline-offset:2px}
-.wrap{max-width:var(--wrap);margin:0 auto;padding:0 20px}
-section{padding:72px 0}
-.mono{font-family:ui-monospace,"SF Mono",Menlo,Consolas,monospace}
-.eyebrow{font-family:ui-monospace,Menlo,Consolas,monospace;text-transform:uppercase;letter-spacing:.12em;font-size:12px;color:var(--teal);font-weight:700;margin-bottom:10px}
-.skip{position:absolute;left:12px;top:-60px;background:#fff;padding:10px 14px;border-radius:8px;font-weight:700;z-index:99}
-.skip:focus{top:12px}
-.preview-bar{background:#fff8e6;border-bottom:1px solid #f0d9a0;color:#5c4a12;font-size:14px;text-align:center;padding:10px 16px}
-.preview-bar b{color:#3d2f00}
-header.nav{position:sticky;top:0;z-index:50;background:rgba(238,244,242,.88);backdrop-filter:blur(12px);border-bottom:1px solid rgba(11,28,34,.08)}
-.nav-in{max-width:var(--wrap);margin:0 auto;padding:14px 20px;display:flex;align-items:center;gap:18px;flex-wrap:wrap}
-.logo{font-weight:800;font-size:18px;color:var(--ink);text-decoration:none}
-.logo span{color:var(--teal)}
-.nav-links{display:flex;gap:18px;flex-wrap:wrap;margin-left:auto}
-.nav-links a{color:var(--muted);text-decoration:none;font-size:14px;font-weight:600}
-.nav-links a:hover{color:var(--ink)}
-.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:12px 22px;border-radius:14px;font-weight:700;font-size:15px;text-decoration:none;border:0;cursor:pointer;transition:transform .12s ease}
-.btn:active{transform:scale(.98)}
-.btn-teal{background:var(--teal-bright);color:#fff}
-.btn-teal:hover{background:var(--teal)}
-.btn-ghost{background:transparent;color:#fff;border:1.5px solid rgba(255,255,255,.4)}
-.btn-dark{background:var(--ink);color:#fff}
-.btn-accent{background:var(--accent);color:#fff}
-.btn-accent:hover{background:var(--accent-hover)}
-.hero{background:linear-gradient(135deg,var(--hero1),var(--hero2));color:#fff;padding:72px 0 80px;position:relative;overflow:hidden}
-.hero::before{content:"";position:absolute;inset:0;background-image:linear-gradient(rgba(45,212,191,.07) 1px,transparent 1px),linear-gradient(90deg,rgba(45,212,191,.07) 1px,transparent 1px);background-size:44px 44px;pointer-events:none}
-.hero::after{content:"";position:absolute;width:520px;height:520px;border-radius:50%;background:radial-gradient(circle,rgba(45,212,191,.28),transparent 65%);top:-160px;right:-80px;pointer-events:none}
-.hero-grid{position:relative;display:grid;grid-template-columns:1.05fr .95fr;gap:48px;align-items:center}
-.badge{display:inline-flex;align-items:center;gap:8px;background:rgba(45,212,191,.14);border:1px solid rgba(45,212,191,.4);color:var(--highlight);border-radius:999px;padding:8px 14px;font-size:13px;font-weight:700;margin-bottom:18px}
-.badge .dot{width:8px;height:8px;border-radius:50%;background:var(--highlight);animation:pulse 2s infinite}
-@keyframes pulse{0%,100%{opacity:1}50%{opacity:.35}}
-.hero h1{color:#fff}
-.hero h1 em{font-style:normal;color:var(--highlight)}
-.hero p.lede{color:rgba(255,255,255,.82);font-size:18px}
-.hero-cta{display:flex;gap:12px;flex-wrap:wrap;margin:22px 0}
-.hero-facts{display:flex;gap:24px;flex-wrap:wrap;font-family:ui-monospace,Menlo,Consolas,monospace;font-size:14px;color:rgba(255,255,255,.85)}
-.hero-facts b{color:#fff;font-size:18px;display:block}
-.stars{color:var(--gold)}
-.alt{background:var(--bg2)}
-.card{background:var(--surface);border-radius:var(--radius);padding:26px;box-shadow:0 10px 30px rgba(8,47,44,.07)}
-.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
-.grid2{display:grid;grid-template-columns:repeat(2,1fr);gap:20px}
-.tag{font-family:ui-monospace,Menlo,Consolas,monospace;text-transform:uppercase;letter-spacing:.1em;font-size:11px;color:var(--teal);font-weight:700}
-.pill{display:inline-flex;padding:9px 16px;border-radius:999px;border:1.5px solid #cbd8d3;background:#fff;font-weight:700;font-size:14px;cursor:pointer;color:var(--muted)}
-.pill[aria-pressed="true"]{background:var(--teal);border-color:var(--teal);color:#fff}
-.pill-row{display:flex;gap:10px;flex-wrap:wrap;margin:14px 0}
-.fine{font-size:13px;color:var(--muted)}
-.calc{background:var(--ink);color:#fff;border-radius:var(--radius);padding:28px}
-.calc .big{font-family:ui-monospace,Menlo,Consolas,monospace;font-size:clamp(26px,4vw,36px);font-weight:700;color:var(--highlight);line-height:1.15}
-.calc label{display:block;font-weight:700;margin:16px 0 6px}
-.calc input[type=range]{width:100%;accent-color:var(--teal-bright)}
-.calc .fine{color:rgba(255,255,255,.6)}
-.calc input[type=number]{width:110px;padding:10px;border-radius:12px;border:1.5px solid #cbd8d3;font:inherit}
-.check{list-style:none;padding:0;margin:16px 0}
-.check li{padding:6px 0 6px 28px;position:relative;color:var(--muted)}
-.check li::before{content:"✓";position:absolute;left:0;color:var(--teal);font-weight:800}
-.placeholder{border:2px dashed #9db8b0;border-radius:16px;padding:32px 20px;text-align:center;color:var(--muted);background:#f7faf9}
-.placeholder b{color:var(--ink)}
-input,select,textarea{width:100%;padding:12px;border-radius:12px;border:1.5px solid #cbd8d3;font:inherit;margin:6px 0 12px;background:#fff;color:var(--ink)}
-textarea{min-height:90px;resize:vertical}
-label{font-weight:700}
-.final{background:linear-gradient(135deg,var(--hero1),var(--hero2));color:#fff;text-align:center}
-.final h2{color:#fff}
-.final p{color:rgba(255,255,255,.8)}
-footer{padding:36px 0 48px;font-size:14px;color:var(--muted)}
-footer a{margin-right:14px;color:var(--muted)}
-.demo-note{background:#fff8e6;border:1px solid #f0d9a0;border-radius:12px;padding:14px 16px;font-size:14px}
-.demo-note b{color:var(--ink)}
-@media (max-width:900px){
-  .hero-grid{grid-template-columns:1fr}
-  .grid3,.grid2{grid-template-columns:1fr}
-  section{padding:56px 0}
-}
-@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto}}
+body{margin:0;font-family:Georgia,"Times New Roman",serif;background:#f6f1e7;color:#1f1a16;line-height:1.65;font-size:17px}
+h1,h2,h3{margin:0 0 12px;line-height:1.12;color:#1f1a16}
+h1{font-size:clamp(36px,6vw,58px);font-weight:700}
+h2{font-size:clamp(26px,4vw,34px);font-weight:700}
+h3{font-size:20px}
+p{margin:0 0 14px;color:#4a423a}
+a{color:#8c2f1b}
+:focus-visible{outline:3px solid #8c2f1b;outline-offset:2px}
+.bar{background:#fff3cd;border-bottom:2px solid #c9a227;color:#4a3500;font-size:14px;text-align:center;padding:12px 16px;font-family:system-ui,Arial,sans-serif}
+.bar b{color:#241a12}
+.masthead{border-bottom:3px double #1f1a16;max-width:1080px;margin:0 auto;padding:18px 20px 12px;text-align:center}
+.masthead .name{font-size:clamp(30px,5vw,44px);font-weight:700;letter-spacing:.02em}
+.masthead .tag{font-family:system-ui,Arial,sans-serif;font-size:13px;text-transform:uppercase;letter-spacing:.18em;color:#8c2f1b;font-weight:700}
+.masthead .meta{font-family:system-ui,Arial,sans-serif;font-size:13px;color:#4a423a;display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px;border-top:1px solid #c9bda6;margin-top:12px;padding-top:10px}
+.wrap{max-width:1080px;margin:0 auto;padding:0 20px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:12px 22px;border-radius:6px;font-weight:700;font-size:15px;text-decoration:none;border:0;cursor:pointer;font-family:system-ui,Arial,sans-serif}
+.btn-red{background:#8c2f1b;color:#fff}
+.btn-red:hover{background:#6d2213}
+.btn-line{background:transparent;color:#1f1a16;border:2px solid #1f1a16}
+.hero{padding:48px 0 40px;text-align:center}
+.hero h1{max-width:820px;margin:0 auto 14px}
+.hero p.lede{font-size:20px;max-width:680px;margin:0 auto 22px}
+.rule{border-top:1px solid #c9bda6;margin:0}
+section{padding:48px 0}
+.cols{display:grid;grid-template-columns:2fr 1fr;gap:40px;align-items:start}
+.news{column-count:2;column-gap:32px}
+.news p{font-size:16px}
+.news h3{column-span:all}
+aside{background:#fff;border:1px solid #c9bda6;padding:22px;border-radius:4px;font-family:system-ui,Arial,sans-serif}
+aside h3{font-family:Georgia,serif}
+aside p{font-size:15px}
+.steps h2{text-align:center}
+.stepper{max-width:680px;margin:28px auto 0}
+.step{display:none;background:#fff;border:1px solid #c9bda6;border-radius:6px;padding:28px}
+.step.show{display:block}
+.step .num{font-size:44px;color:#8c2f1b;font-weight:700;line-height:1}
+.step h3{margin-top:8px}
+.stepnav{display:flex;gap:10px;justify-content:center;margin-top:18px;flex-wrap:wrap}
+.stepnav button{min-height:48px;padding:12px 22px;border-radius:6px;font-weight:700;font-size:15px;cursor:pointer;font-family:system-ui,Arial,sans-serif;border:2px solid #1f1a16;background:transparent;color:#1f1a16}
+.stepnav button.primary{background:#8c2f1b;border-color:#8c2f1b;color:#fff}
+.dots{text-align:center;margin-top:14px;font-family:system-ui,Arial,sans-serif;font-size:14px;color:#4a423a}
+.svc{display:grid;grid-template-columns:repeat(3,1fr);gap:0;border:1px solid #c9bda6;background:#fff}
+.svc div{padding:24px;border-right:1px solid #c9bda6;border-bottom:1px solid #c9bda6}
+.svc div:nth-child(3n){border-right:0}
+.svc h3{font-size:18px}
+.svc p{font-size:15px}
+.areas{font-family:system-ui,Arial,sans-serif;font-size:15px}
+.contact{background:#1f1a16;color:#f6f1e7;text-align:center;padding:56px 0}
+.contact h2{color:#fff}
+.contact p{color:#d8cfc0}
+.contact .btn-red{background:#d8a03c;color:#1f1a16}
+footer{background:#fff3cd;border-top:2px solid #c9a227;color:#4a3500;font-size:14px;text-align:center;padding:22px 16px;font-family:system-ui,Arial,sans-serif}
+@media(max-width:760px){.cols{grid-template-columns:1fr}.news{column-count:1}.svc{grid-template-columns:1fr}.svc div{border-right:0}}
 </style>
 </head>
 <body>
-<a class="skip" href="#main">Skip to main content</a>
-<div class="preview-bar"><b>Free concept preview by Clearpage Studio</b> — sample, not the business's official website. Detroit Plumbing has not endorsed this preview.</div>
-<header class="nav"><div class="nav-in">
-  <a class="logo" href="#top">Detroit Plumbing</a>
-  <nav class="nav-links" aria-label="Main">
-    <a href="#services">Services</a><a href="#how">How it works</a><a href="#reviews">Reviews</a><a href="#quote">Get a Quote</a>
-  </nav>
-  <a class="btn btn-teal" href="tel:+3134747729" style="min-height:44px;padding:10px 18px">(313) 474-7729</a>
-</div></header>
-
-<main id="main" tabindex="-1">
-<section class="hero" id="top" style="padding-top:64px"><div class="wrap hero-grid">
-  <div>
-    <span class="badge"><span class="dot"></span>24/7 plumber · Detroit's older homes are our specialty</span>
-    <h1>Detroit's older homes, <em>fixed right — 24/7.</em></h1>
-    <p class="lede">A 24/7 plumber focused on older Detroit-area homes — mostly built before 1960. Drain cleaning, hydro jetting, sewer line repair, water heater repair and replacement, tankless installation, sump pumps and leak repair. Diagnosis first, price given on site before work starts, no work without your approval.</p>
-    <div class="hero-cta">
-      <a class="btn btn-accent" href="#quote">Get a free quote →</a>
-      <a class="btn btn-ghost" href="tel:+3134747729">Call (313) 474-7729</a>
-    </div>
-    <div class="hero-facts"><div><b>24/7</b>emergency service</div><div><b>Pre-1960 homes</b>our specialty</div><div><b>Price on site</b>before work starts</div></div>
-  </div>
-  <div>
-    <div class="calc" id="estimator">
-      <p class="tag" style="color:var(--highlight)">Pick one — it takes seconds</p>
-      <h2 style="color:#fff;font-size:24px">Tell us what's happening</h2>
-      <div class="pill-row" id="optRow" role="group" aria-label="Tell us what's happening"><button class="pill" type="button" aria-pressed="true" data-note="Drain cleaning or hydro jetting usually clears it. Diagnosis first, price on site before work starts." onclick="pickOpt(this)">Drain is slow or blocked</button><button class="pill" type="button" aria-pressed="false" data-note="Repair or replacement — including tankless installation. Tell us if you have no hot water, or not enough." onclick="pickOpt(this)">Water heater problem</button><button class="pill" type="button" aria-pressed="false" data-note="Note where the water is and call now if it&#x27;s spreading — emergency help is available 24/7." onclick="pickOpt(this)">Leak or water where it shouldn't be</button><button class="pill" type="button" aria-pressed="false" data-note="Sewer line trouble needs a look in person. Diagnosis first, then a price on site before any work." onclick="pickOpt(this)">Sewer smell or backup</button></div>
-      <p class="big" id="optOut" style="font-size:18px">Drain cleaning or hydro jetting usually clears it. Diagnosis first, price on site before work starts.</p>
-      <p class="fine">Pick the closest match — it tells you what happens next. For an emergency, call now: help is available 24/7.</p>
-      <a class="btn btn-accent" href="#quote" style="width:100%;margin-top:10px">Tell us what's happening →</a>
-    </div>
-  </div>
+<div class="bar"><b>Sample concept preview</b> — not the official website of Detroit Plumbing and not endorsed by them. Made by Clearpage Studio. Removal: clearpageoahu@gmail.com</div>
+<div class="masthead"><div class="name">Detroit Plumbing</div><div class="tag">24/7 · Detroit &amp; 19 nearby cities</div><div class="meta"><span>13447 Dean St, Detroit, MI 48212</span><span>(313) 474-7729</span><span>info@calldetroitplumbing.com</span></div></div>
+<main>
+<div class="hero"><div class="wrap">
+<h1>Detroit's older homes, fixed right — 24/7.</h1>
+<p class="lede">A 24/7 plumber focused on older Detroit-area homes — mostly built before 1960 — across Detroit and 19 nearby cities in Oakland, Macomb and Wayne counties.</p>
+<p><a class="btn btn-red" href="tel:+13134747729">Call (313) 474-7729</a> <a class="btn btn-line" href="#visit">How a visit goes ↓</a></p>
+</div></div>
+<hr class="rule">
+<section><div class="wrap cols">
+<div class="news">
+<h3>Built for houses with history</h3>
+<p>Older homes have their own plumbing — old drains, old sewer lines, old water heaters. Detroit Plumbing works on those systems every day, not as a side job.</p>
+<p>Drain cleaning, hydro jetting, sewer line repair, water heater repair and replacement, tankless installation, sump pumps and leak repair.</p>
+<p>Diagnosis comes first. The price is given on site before work starts — and no work happens without your approval.</p>
+</div>
+<aside><h3>The promise, in one line</h3><p><b>Diagnosis first. Price on site. No work without approval.</b></p><p>Website: calldetroitplumbing.com</p><p>Email: info@calldetroitplumbing.com</p></aside>
 </div></section>
-
-<section id="how"><div class="wrap">
-  <p class="eyebrow">How it works</p>
-  <h2>How a visit goes</h2>
-  <div class="grid3" style="margin-top:20px"><div class="card"><p class="tag">Step 1</p><h3>Diagnosis first</h3><p>We find the problem before anything is fixed.</p></div><div class="card"><p class="tag">Step 2</p><h3>Price on site</h3><p>You get the price before work starts.</p></div><div class="card"><p class="tag">Step 3</p><h3>Your approval</h3><p>No work without your approval.</p></div></div>
+<section class="steps" id="visit" style="background:#fff;border-top:1px solid #c9bda6;border-bottom:1px solid #c9bda6"><div class="wrap">
+<h2>How a visit goes</h2>
+<div class="stepper">
+<div class="step show"><p class="num">1</p><h3>You call — any hour</h3><p>24/7. Tell us what's happening: a leak, a clog, no hot water, a sump pump problem.</p></div>
+<div class="step"><p class="num">2</p><h3>We diagnose first</h3><p>We find the cause before talking about fixes — especially in older homes, where the obvious problem isn't always the real one.</p></div>
+<div class="step"><p class="num">3</p><h3>Price given on site</h3><p>You get the price before work starts, so there are no surprises mid-job.</p></div>
+<div class="step"><p class="num">4</p><h3>Nothing without approval</h3><p>No work without your approval. You say yes, we fix it.</p></div>
+<div class="stepnav"><button id="prev" type="button">← Back</button><button id="next" type="button" class="primary">Next step →</button></div>
+<p class="dots" id="dots">Step 1 of 4</p>
+</div></div></section>
+<section><div class="wrap">
+<h2>Services</h2>
+<div class="svc">
+<div><h3>Drains &amp; sewers</h3><p>Drain cleaning, hydro jetting and sewer line repair.</p></div>
+<div><h3>Water heaters</h3><p>Water heater repair and replacement, plus tankless installation.</p></div>
+<div><h3>Emergency leaks</h3><p>Leak repair, day or night — 24/7.</p></div>
+<div><h3>Sump pumps</h3><p>Sump pump service for basements that need to stay dry.</p></div>
+<div><h3>Older homes</h3><p>Focused on Detroit-area homes mostly built before 1960.</p></div>
+<div><h3>19 nearby cities</h3><p>Detroit plus 19 nearby cities across Oakland, Macomb and Wayne counties.</p></div>
+</div>
+<p class="areas" style="margin-top:24px">Address: 13447 Dean St, Detroit, MI 48212 · Phone: (313) 474-7729 · Email: info@calldetroitplumbing.com</p>
 </div></section>
-
-<section id="services" class="alt"><div class="wrap">
-  <p class="eyebrow">Services</p>
-  <h2>What we do.</h2>
-  <p>Serving Detroit, MI — 13447 Dean St, Detroit, MI 48212. Detroit and 19 nearby cities in Oakland, Macomb and Wayne counties.</p>
-  <div class="grid3" style="margin-top:20px"><div class="card"><h3>Drains &amp; Sewers</h3><p>Drain cleaning, hydro jetting and sewer line repair for older lines.</p><ul class="check"><li>Drain cleaning</li><li>Hydro jetting</li><li>Sewer line repair</li></ul></div><div class="card"><h3>Water Heaters</h3><p>Repair, replacement and tankless installation.</p><ul class="check"><li>Water heater repair / replacement</li><li>Tankless installation</li></ul></div><div class="card"><h3>Emergency Leaks</h3><p>Leaks and sump pump problems, day or night.</p><ul class="check"><li>Leak repair</li><li>Sump pumps</li></ul></div></div>
-</div></section>
-
-<section id="reviews"><div class="wrap">
-  <p class="eyebrow">Reviews</p>
-  <h2>Reviews.</h2>
-  <p>Review highlights from the business's real customers go here, added with their approval.</p>
-  <div class="placeholder" style="margin-top:20px">
-    <b>Review highlights go here.</b>
-    <p style="margin:10px 0 0">Space reserved for the business's real reviews, added with their approval. No sample quotes are shown.</p>
-  </div>
-</div></section>
-
-<section class="alt"><div class="wrap">
-  <p class="eyebrow">Photos</p>
-  <h2>See the work.</h2>
-  <p>Before-and-after photos of real Detroit Plumbing jobs go here.</p>
-  <div class="grid3" style="margin-top:20px">
-    <div class="placeholder"><b>Photo 1</b><p style="margin:10px 0 0">Photo to be added by the business.</p></div>
-    <div class="placeholder"><b>Photo 2</b><p style="margin:10px 0 0">Photo to be added by the business.</p></div>
-    <div class="placeholder"><b>Photo 3</b><p style="margin:10px 0 0">Photo to be added by the business.</p></div>
-  </div>
-</div></section>
-
-<section id="quote"><div class="wrap">
-  <p class="eyebrow">Get a quote</p>
-  <h2>Get a free quote today.</h2>
-  <p>Tell us about your job. A simpler, modern site should make it easy to call or get a quote — this preview shows how.</p>
-  <div class="grid2" style="margin-top:20px;align-items:start">
-    <form class="card" id="quoteForm" onsubmit="return submitQuote(event)">
-      <label for="qName">Name</label>
-      <input id="qName" name="name" type="text" autocomplete="name" required>
-      <label for="qPhone">Phone</label>
-      <input id="qPhone" name="phone" type="tel" autocomplete="tel" required>
-      <label for="qEmail">Email</label>
-      <input id="qEmail" name="email" type="email" autocomplete="email">
-      <label for="qService">What do you need?</label>
-      <select id="qService" name="service"><option>Drain problem</option><option>Sewer line problem</option><option>Water heater problem</option><option>Tankless installation</option><option>Sump pump</option><option>Leak</option><option>Something else</option></select>
-      <label for="qMsg">Tell us about the job</label>
-      <textarea id="qMsg" name="message" placeholder="A few lines about what you need — where, when, and anything unusual."></textarea>
-      <button class="btn btn-accent" type="submit" style="width:100%">Get a free quote →</button>
-      <p class="fine" id="formOut" style="margin-top:12px">Demo form — this preview sends nothing.</p>
-    </form>
-    <div>
-      <div class="card">
-        <h3>Prefer to call or email?</h3>
-        <p><b>Phone:</b> <a href="tel:+3134747729">(313) 474-7729</a><br>
-        <b>Email:</b> <a href="mailto:info@calldetroitplumbing.com">info@calldetroitplumbing.com</a><br>
-        <b>Website:</b> <a href="https://calldetroitplumbing.com/">calldetroitplumbing.com</a></p>
-        <p class="fine">Detroit, MI — 13447 Dean St, Detroit, MI 48212. Detroit and 19 nearby cities in Oakland, Macomb and Wayne counties.</p>
-      </div>
-      <div class="card" style="margin-top:20px">
-        <h3>Why Detroit Plumbing</h3>
-        <ul class="check">
-          <li>24/7 plumber · Detroit's older homes are our specialty</li>
-          <li>Free quote — call, or use the form</li>
-          <li>A simpler site that turns a visit into a call</li>
-        </ul>
-      </div>
-    </div>
-  </div>
-</div></section>
-
-<section class="final"><div class="wrap">
-  <h2>Ready when you are.</h2>
-  <p>Get a free quote, or just call and tell us about the job.</p>
-  <div style="display:flex;gap:12px;flex-wrap:wrap;justify-content:center;margin-top:22px">
-    <a class="btn btn-accent" href="#quote">Get a free quote →</a>
-    <a class="btn btn-ghost" href="tel:+3134747729">Call (313) 474-7729</a>
-  </div>
-</div></section>
+<div class="contact"><div class="wrap"><h2>Tell us what's happening.</h2><p>Call (313) 474-7729 — 24/7 — or email info@calldetroitplumbing.com.</p><p><a class="btn btn-red" href="tel:+13134747729">Call (313) 474-7729</a></p></div></div>
 </main>
-
-<footer><div class="wrap">
-  <div class="demo-note" style="margin-bottom:24px">
-    <b>Free concept preview by Clearpage Studio</b> — sample, not the business's official website. Detroit Plumbing has not endorsed this preview. Built from public information. If you own this business and want this preview removed, email <a href="mailto:clearpageoahu@gmail.com?subject=Remove%20my%20preview">clearpageoahu@gmail.com</a> — removal usually within 2 business days.
-  </div>
-  <p>Detroit Plumbing · Detroit, MI · <a href="tel:+3134747729">(313) 474-7729</a> · <a href="mailto:info@calldetroitplumbing.com">info@calldetroitplumbing.com</a> · <a href="https://calldetroitplumbing.com/">calldetroitplumbing.com</a></p>
-  <p>Concept preview built by Clearpage Studio, Ewa Beach, Oahu · <a href="mailto:clearpageoahu@gmail.com">clearpageoahu@gmail.com</a> · (808) 209-0779</p>
-</div></footer>
-
+<footer><b>Sample concept preview</b> — not the official website of Detroit Plumbing and not endorsed by them. Free concept by Clearpage Studio, Ewa Beach, HI — (808) 209-0779. To have this preview removed, email clearpageoahu@gmail.com.</footer>
 <script>
-// Sample rates / ranges in this demo are placeholders only — clearly labelled
-// in the page, NOT the business's price. The real price comes from a free quote.
-function pickOpt(btn){
-  document.querySelectorAll('#optRow .pill').forEach(function(p){ p.setAttribute('aria-pressed','false'); });
-  btn.setAttribute('aria-pressed','true');
-  document.getElementById('optOut').textContent = btn.getAttribute('data-note');
-}
-function submitQuote(e){
-  e.preventDefault();
-  document.getElementById('formOut').innerHTML =
-    '✓ <b>Demo only — nothing was sent.</b> In the live site, this form goes to Detroit Plumbing.';
-  return false;
-}
+var steps=document.querySelectorAll('.step'),i=0,dots=document.getElementById('dots');
+function show(n){i=(n+steps.length)%steps.length;steps.forEach(function(s,k){s.classList.toggle('show',k===i)});dots.textContent='Step '+(i+1)+' of '+steps.length;}
+document.getElementById('next').addEventListener('click',function(){show(i+1)});
+document.getElementById('prev').addEventListener('click',function(){show(i-1)});
 </script>
 </body>
 </html>
