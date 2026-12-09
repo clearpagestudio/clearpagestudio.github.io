@@ -32,7 +32,10 @@ a{color:#0b5f8a}
 .badges{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin:20px 0 0}
 .badges span{background:#fff;border:1px solid #b8d4e6;border-radius:999px;padding:10px 16px;font-weight:700;font-size:14px;color:#0d2436}
 .ba{position:relative;max-width:880px;margin:36px auto 8px;border-radius:20px;overflow:hidden;border:4px solid #fff;box-shadow:0 20px 50px rgba(13,36,54,.2);height:340px}
-.ba .before,.ba .after{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;flex-direction:column;text-align:center;padding:20px}
+.ba .before,.ba .after{position:absolute;inset:0;display:flex;justify-content:center;flex-direction:column;padding:20px}
+.ba .before{align-items:flex-start;text-align:left}
+.ba .after{align-items:flex-end;text-align:right}
+.ba .before h3,.ba .before p,.ba .after h3,.ba .after p{max-width:42%}
 .ba .before{background:repeating-linear-gradient(45deg,#8a7a5c 0 26px,#7d6e52 26px 52px);color:#fff}
 .ba .after{background:linear-gradient(135deg,#7ec8ee,#eaf7ff);color:#0d2436;clip-path:inset(0 0 0 50%)}
 .ba .before h3,.ba .after h3{font-size:30px;margin:0}

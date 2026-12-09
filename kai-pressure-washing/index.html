@@ -13,11 +13,13 @@
 .call{display:inline-block;min-height:48px;line-height:48px;padding:0 26px;background:#ffe600;color:#111;text-decoration:none;border-radius:6px;font-weight:900;font-size:18px;margin:8px 8px 8px 0}
 .call.ghost{background:transparent;color:#fff;border:2px solid #fff}
 .ba{position:relative;overflow:hidden;border-radius:12px;border:3px solid #ffe600;aspect-ratio:16/9;background:#333}
-.ba .after{position:absolute;inset:0;background:#d9d9d9;color:#111;display:flex;align-items:center;justify-content:center;font-weight:900;font-size:22px;text-align:center;padding:20px}
-.ba .before{position:absolute;inset:0;background:#4a4a4a;color:#fff;display:flex;align-items:center;justify-content:center;font-weight:900;font-size:22px;text-align:center;padding:20px;width:50%;overflow:hidden;border-right:4px solid #ffe600}
-.ba .before span{white-space:nowrap}
+.ba .after{position:absolute;inset:0;background:#d9d9d9;color:#111;font-weight:900;font-size:22px;padding:20px}
+.ba .before{position:absolute;inset:0;background:#4a4a4a;color:#fff;font-weight:900;font-size:22px;padding:20px;width:50%;overflow:hidden;border-right:4px solid #ffe600}
+.ba .bl{position:absolute;top:12px;max-width:46%;padding:8px 12px;border-radius:999px;font-size:14px;font-weight:800;line-height:1.35;white-space:normal;text-align:left}
+.ba .before .bl{left:12px;background:#111;color:#fff}
+.ba .after .bl{right:12px;background:#fff;color:#111}
 .ba input{position:absolute;inset:0;width:100%;opacity:0;cursor:ew-resize;margin:0;height:100%}
-.ba .hint{position:absolute;bottom:10px;left:0;right:0;text-align:center;color:#111;font-weight:700;font-size:13px;pointer-events:none}
+.ba .hint{position:absolute;bottom:10px;left:50%;transform:translateX(-50%);background:rgba(255,255,255,.92);color:#111;font-weight:700;font-size:13px;pointer-events:none;padding:6px 12px;border-radius:999px;white-space:nowrap}
 h2{font-size:24px;margin:28px 0 8px;text-transform:uppercase}
 ul{padding-left:20px}li{margin:8px 0}
 .note{border:2px solid #ffe600;padding:14px;border-radius:8px;font-size:15px}
@@ -36,8 +38,8 @@ ul{padding-left:20px}li{margin:8px 0}
 <h2>Drag the line — before / after</h2>
 <p>This is a sample slider. Kai&rsquo;s real ad showed a stained concrete driveway cleaned to light gray; a Dec 4, 2026 reel shows its surface cleaner visibly stripping dark grime from pavement.</p>
 <div class="ba">
-<div class="after">AFTER — clean, light gray concrete</div>
-<div class="before" id="bef"><span>BEFORE — stained, dark grime</span></div>
+<div class="after"><span class="bl">AFTER — clean, light gray concrete</span></div>
+<div class="before" id="bef"><span class="bl">BEFORE — stained, dark grime</span></div>
 <input type="range" min="0" max="100" value="50" aria-label="Before and after slider" id="rng">
 <div class="hint">Drag to compare</div>
 </div>
